@@ -19,6 +19,8 @@
     background:var(--paper-2); color:var(--ink); min-height:100vh;
   }
   .wrap{max-width:1320px;margin:0 auto;padding:32px 24px 80px;}
+  /* inside the admin side menu's full-window layout: use the whole width */
+  .ipab-host .wrap{max-width:none;padding:24px 28px 80px;}
   h1{font-size:20px;font-weight:800;margin:0;}
   .topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;}
   .topbar-sub{font-size:12.5px;color:var(--grey);margin-top:2px;}
@@ -434,56 +436,200 @@
 </head>
 <body>
 <!-- ================= INK PUSHER ADMIN BAR (shared) =================
-     Paste this same block at the very top of EVERY admin page's Code Block.
-     Keep the copies identical; the master copy lives in
-     Ink Pusher Digital Print/site/admin-bar.html.
-     To add a future admin tool: add one line to ADMIN_PAGES below, then paste the
-     updated block into every admin page.
-     Each page says which entry it is with data-current="..." on the script tag
-     (the master copy says "print"; the print admin page uses "print-admin").
-     All admin pages share one sign-in (same Supabase project, same inkpusher.com site). -->
+     The admin's side menu. The same block sits at the top of every admin page; the master copy is
+     Ink Pusher Digital Print/site/admin-bar.html. After changing it run
+       python3 scripts/sync_admin_bar.py site/admin.html=print ~/Developer/Mockup-Creator/squarespace/admin.html=apparel
+     then republish both pages: python3 scripts/publish_squarespace_pages.py admin product-admin
+     - To add a page: add a line to MENU below.
+     - The script tag's data-current says which admin page this is ("print" or "apparel").
+     - Links to the page you're on switch in place: the page gets a cancelable "ipab:go" event
+       (detail: key, view, part, tool) and the menu marks it. Pages call window.IPAB.mark(key) when
+       they switch on their own, and window.IPAB.count(key, n) to show a number beside an item.
+     - The admin takes over the whole window (no site header, footer or page padding).
+     - All admin pages share one sign-in (Supabase storage key "ipp-customer-auth").
+     Plain ASCII only. -->
 <div id="ipab" class="ipab"></div>
 <style>
-  .ipab{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0d0d0d;color:#fff;
-    display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:8px 16px;margin:0;box-sizing:border-box;
-    position:relative;z-index:5;}
-  .ipab *{box-sizing:border-box;}
-  .ipab-title{font-family:Poppins,-apple-system,sans-serif;font-weight:800;font-size:14px;letter-spacing:.01em;
-    color:#8FF0C8;white-space:nowrap;margin:0;}
-  .ipab-links{display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:0;list-style:none;}
-  .ipab-links li{margin:0;padding:0;list-style:none;}
-  .ipab a.ipab-link{display:inline-block;color:#fff !important;text-decoration:none !important;font-size:13.5px;
-    font-weight:700;line-height:1.2;padding:7px 12px;border-radius:999px;border:0;background:transparent;}
-  .ipab a.ipab-link:hover{background:rgba(255,255,255,.14);}
-  .ipab a.ipab-link.is-on{background:#8FF0C8;color:#0d0d0d !important;}
-  .ipab a.ipab-link:focus-visible{outline:3px solid #5FE0AE;outline-offset:2px;}
+  html.ipab-on, html.ipab-on body { overflow: hidden !important; }
+  .ipab-host { position: fixed !important; inset: 0 !important; z-index: 2147483000 !important; overflow: auto !important;
+    margin: 0 !important; padding: 0 0 0 252px !important; background: #f6f6f2 !important; max-width: none !important; width: auto !important; }
+  html.ipab-on .ipq-fab, html.ipab-on .ipq-shade, html.ipab-on .ipq-panel { display: none !important; }
+  .ipab { position: fixed; top: 0; bottom: 0; left: 0; width: 252px; z-index: 50; background: #0d0d0d; color: #fff;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; display: flex; flex-direction: column;
+    padding: 18px 12px 14px; box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; margin: 0; }
+  .ipab * { box-sizing: border-box; }
+  .ipab-logo { display: block; padding: 2px 10px 18px; font: 900 19px/1 Poppins, -apple-system, sans-serif; color: #8ff0c8 !important;
+    text-decoration: none !important; letter-spacing: -.01em; }
+  .ipab-logo small { display: block; margin-top: 4px; font: 700 10px Inter, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #a9a9a2; }
+  .ipab-nav { display: flex; flex-direction: column; gap: 2px; }
+  .ipab-grp, .ipab-solo { all: unset; box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 8px; cursor: pointer;
+    color: #fff !important; font: 700 15px Poppins, -apple-system, sans-serif; padding: 10px 10px; border-radius: 10px; text-decoration: none !important;
+    text-transform: none; letter-spacing: normal; }
+  .ipab-grp:hover, .ipab-solo:hover { background: #262624; }
+  .ipab-solo.is-on { background: #8ff0c8; color: #0d0d0d !important; }
+  .ipab-grp .ipab-chev { margin-left: auto; font-size: 9px; opacity: .7; transition: transform .15s; }
+  .ipab-grp[aria-expanded="true"] .ipab-chev { transform: rotate(90deg); }
+  .ipab-grp.has-on { color: #8ff0c8 !important; }
+  .ipab-items { list-style: none; margin: 0 0 6px 18px; padding: 0 0 0 10px; border-left: 2px solid #2e2e2b; display: grid; gap: 1px; }
+  .ipab-items[hidden] { display: none !important; }
+  .ipab-items li { margin: 0; padding: 0; list-style: none; }
+  .ipab-items li::before { content: none !important; }
+  .ipab-items a { display: flex; align-items: center; gap: 8px; color: #cfcfc8 !important; text-decoration: none !important; font: 600 13.5px Inter, sans-serif;
+    padding: 7px 10px; border-radius: 8px; line-height: 1.25; }
+  .ipab-items a:hover { background: #262624; color: #fff !important; }
+  .ipab-items a.is-on { background: #8ff0c8; color: #0d0d0d !important; }
+  .ipab-hd { font: 800 10px Poppins, sans-serif !important; letter-spacing: .12em; text-transform: uppercase; color: #8a8a83; padding: 9px 10px 3px !important; }
+  .ipab-count { margin-left: auto; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: #e5484d; color: #fff;
+    font: 700 11px/20px Inter, sans-serif; text-align: center; }
+  .ipab-count[hidden] { display: none !important; }
+  .ipab-grp .ipab-count { margin-left: 4px; }
+  .ipab-grp[aria-expanded="true"] .ipab-count { display: none !important; }
+  .ipab a:focus-visible, .ipab button:focus-visible, .ipab-top button:focus-visible { outline: 3px solid #5fe0ae; outline-offset: 1px; }
+  .ipab-foot { margin-top: auto; padding: 14px 10px 0; border-top: 1px solid #2e2e2b; font-size: 12px; color: #8a8a83; line-height: 1.5; }
+  .ipab-top { display: none; }
+  @media (max-width: 900px) {
+    .ipab-host { padding: 58px 0 0 !important; }
+    .ipab { top: 58px; width: min(300px, 86vw); transform: translateX(-100%); transition: transform .2s; }
+    .ipab.is-open { transform: none; box-shadow: 0 0 0 100vmax rgba(13,13,13,.45); }
+    .ipab .ipab-logo { display: none; }
+    .ipab-top { display: flex; position: fixed; top: 0; left: 0; right: 0; height: 58px; z-index: 51; align-items: center; gap: 12px;
+      padding: 0 16px; background: #0d0d0d; color: #8ff0c8; font: 900 17px Poppins, sans-serif; box-sizing: border-box; }
+    .ipab-top button { all: unset; cursor: pointer; color: #0d0d0d; background: #8ff0c8; border-radius: 999px; padding: 7px 14px; font: 800 13px Poppins, sans-serif; }
+    .ipab-top span { margin-left: auto; color: #cfcfc8; font: 600 13px Inter, sans-serif; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  }
+  @media (prefers-reduced-motion: reduce) { .ipab, .ipab-chev { transition: none !important; } }
 </style>
 <script data-current="apparel">
 (function () {
-  // ---- ADMIN_PAGES: one entry per admin tool (key, label, page address on inkpusher.com) ----
-  // The print admin page holds three sections (?section=print / orders / website); it says
-  // data-current="print-admin" and the section comes from the address (default: orders).
-  var ADMIN_PAGES = [
-    { key: "apparel", label: "Apparel catalog",    href: "/product-admin" },                // inkpusher.com/product-admin
-    { key: "print",   label: "Digital print",      href: "/print-admin?section=print" },    // products + photos
-    { key: "orders",  label: "Customers & orders", href: "/print-admin?section=orders" },   // requests, customers, proofs, builder, designers
-    { key: "website", label: "Website",            href: "/print-admin?section=website" }   // header, homepage hero, bands
+  // ---- MENU: groups of links. page = which admin page the link opens ("print" = /print-admin, "apparel" = /product-admin)
+  var P = "/print-admin", A = "/product-admin";
+  var web = function (part, label) { return { key: "print:website:" + part, label: label, page: "print", href: P + "?view=website&part=" + part, view: "website", part: part }; };
+  var MENU = [
+    { group: "Orders", items: [
+      { key: "print:requests", label: "Quote requests", page: "print", href: P + "?view=requests", view: "requests" },
+      { key: "print:proofs", label: "Proof sheets", page: "print", href: P + "?view=proofs", view: "proofs" },
+      { key: "print:builder", label: "Order builder", page: "print", href: P + "?view=builder", view: "builder" } ] },
+    { solo: { key: "print:customers", label: "Customers", page: "print", href: P + "?view=customers", view: "customers" } },
+    { group: "Products", items: [
+      { head: "Apparel" },
+      { key: "apparel:products", label: "Apparel products", page: "apparel", href: A + "?view=products", view: "products" },
+      { key: "apparel:landing", label: "Featured page", page: "apparel", href: A + "?view=landing", view: "landing" },
+      { key: "apparel:bulk", label: "Bulk tools", page: "apparel", href: A + "?view=products&tool=bulk", view: "products", tool: "bulk" },
+      { head: "Digital print" },
+      { key: "print:products", label: "Print products", page: "print", href: P + "?view=products", view: "products" } ] },
+    { group: "Website", items: [
+      web("menu", "Header menu"), web("home_hero", "Homepage slider"),
+      { head: "Homepage bands" },
+      web("designer_band", "Designer Network"), web("trust_band", "Icons"), web("mockup_band", "Mockup Studio"), web("work_band", "Our work"),
+      web("deal_band", "Deal"), web("pod_band", "Print on demand"), web("reviews", "Reviews"),
+      { head: "Every page" },
+      web("footer", "Footer"), web("search", "Search"),
+      { head: "Marketing and people" },
+      { key: "print:coupons", label: "Coupon codes", page: "print", href: P + "?view=coupons", view: "coupons" },
+      { key: "print:designers", label: "Designers", page: "print", href: P + "?view=designers", view: "designers" } ] }
   ];
   // -------------------------------------------------------------------------------------------
   var script = document.currentScript;
   var current = (script && script.getAttribute("data-current")) || "";
-  if (current === "print-admin") { var sm = /[?&]section=(print|website)\b/.exec(location.search); current = sm ? sm[1] : "orders"; }
   var bar = document.getElementById("ipab");
   if (!bar) return;
-  var html = '<p class="ipab-title">Ink Pusher Admin</p><ul class="ipab-links">';
-  for (var i = 0; i < ADMIN_PAGES.length; i++) {
-    var p = ADMIN_PAGES[i], on = p.key === current;
-    html += '<li><a class="ipab-link' + (on ? ' is-on' : '') + '" href="' + p.href + '"' +
-      (on ? ' aria-current="page"' : '') + '>' + p.label + '</a></li>';
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var byKey = {}, store = {};
+  try { store = JSON.parse(localStorage.getItem("ipab-open") || "{}") || {}; } catch (e) { store = {}; }
+  var link = function (it, cls) {
+    byKey[it.key] = it;
+    return '<a' + (cls ? ' class="' + cls + '"' : '') + ' href="' + esc(it.href) + '" data-key="' + esc(it.key) + '">' + esc(it.label) + '<span class="ipab-count" hidden></span></a>';
+  };
+  var html = '<a class="ipab-logo" href="' + P + '">Ink Pusher<small>Admin</small></a><nav class="ipab-nav" aria-label="Admin">';
+  MENU.forEach(function (g, gi) {
+    if (g.solo) { html += link(g.solo, "ipab-solo"); return; }
+    html += '<button type="button" class="ipab-grp" aria-expanded="false" aria-controls="ipab-g' + gi + '" data-g="' + esc(g.group) + '">' + esc(g.group) +
+      '<span class="ipab-count" hidden></span><span class="ipab-chev" aria-hidden="true">&#9654;</span></button><ul class="ipab-items" id="ipab-g' + gi + '" hidden>';
+    g.items.forEach(function (it) { html += it.head ? '<li class="ipab-hd">' + esc(it.head) + '</li>' : '<li>' + link(it) + '</li>'; });
+    html += '</ul>';
+  });
+  html += '</nav><div class="ipab-foot">One sign-in covers every admin page.</div>';
+  bar.innerHTML = html;
+  var top = document.createElement("div");
+  top.className = "ipab-top";
+  top.innerHTML = '<button type="button" aria-controls="ipab" aria-expanded="false">Menu</button>Ink Pusher<span></span>';
+  bar.parentNode.insertBefore(top, bar);
+
+  // take over the whole window: the page's own spot sits inside Squarespace sections (padding, maybe transforms)
+  var host = bar.parentNode;
+  if (host !== document.body) document.body.appendChild(host);
+  host.classList.add("ipab-host");
+  document.documentElement.classList.add("ipab-on");
+
+  var groups = Array.prototype.slice.call(bar.querySelectorAll(".ipab-grp"));
+  var listOf = function (b) { return document.getElementById(b.getAttribute("aria-controls")); };
+  var setOpen = function (b, on, remember) {
+    b.setAttribute("aria-expanded", on ? "true" : "false");
+    listOf(b).hidden = !on;
+    if (remember) { store[b.dataset.g] = on; try { localStorage.setItem("ipab-open", JSON.stringify(store)); } catch (e) {} }
+  };
+  groups.forEach(function (b) { if (store[b.dataset.g]) setOpen(b, true); });
+
+  var mark = function (key) {
+    var it = byKey[key];
+    Array.prototype.forEach.call(bar.querySelectorAll("[data-key]"), function (a) {
+      var on = a.dataset.key === key;
+      a.classList.toggle("is-on", on);
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    groups.forEach(function (b) {
+      var has = !!listOf(b).querySelector(".is-on");
+      b.classList.toggle("has-on", has);
+      if (has && b.getAttribute("aria-expanded") !== "true") setOpen(b, true);
+    });
+    top.querySelector("span").textContent = it ? it.label : "";
+  };
+  var count = function (key, n) {
+    var el = bar.querySelector('[data-key="' + key + '"] .ipab-count');
+    if (!el) return;
+    n = Number(n) || 0;
+    el.textContent = n ? String(n) : ""; el.hidden = !n;
+    groups.forEach(function (b) {
+      var sum = 0;
+      Array.prototype.forEach.call(listOf(b).querySelectorAll(".ipab-count"), function (c) { sum += Number(c.textContent) || 0; });
+      var gc = b.querySelector(".ipab-count"); gc.textContent = sum ? String(sum) : ""; gc.hidden = !sum;
+    });
+  };
+  var drawer = function (on) {
+    bar.classList.toggle("is-open", on);
+    top.querySelector("button").setAttribute("aria-expanded", on ? "true" : "false");
+  };
+  top.querySelector("button").addEventListener("click", function () { drawer(!bar.classList.contains("is-open")); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") drawer(false); });
+  document.addEventListener("click", function (e) { if (bar.classList.contains("is-open") && !bar.contains(e.target) && !top.contains(e.target)) drawer(false); });
+
+  bar.addEventListener("click", function (e) {
+    var g = e.target.closest(".ipab-grp");
+    if (g) { setOpen(g, g.getAttribute("aria-expanded") !== "true", true); return; }
+    var a = e.target.closest("[data-key]");
+    if (!a) return;
+    var it = byKey[a.dataset.key];
+    if (!it || it.page !== current || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;   // another admin page: a normal link
+    e.preventDefault();
+    var ev = new CustomEvent("ipab:go", { cancelable: true, detail: { key: it.key, view: it.view, part: it.part || "", tool: it.tool || "" } });
+    if (!window.dispatchEvent(ev)) return;   // the page said no (e.g. it kept unsaved changes)
+    try { history.replaceState(null, "", location.pathname + it.href.slice(it.href.indexOf("?"))); } catch (err) {}
+    mark(it.key);
+    drawer(false);
+    host.scrollTop = 0;
+  });
+
+  // where we are, from the address (pages correct it with IPAB.mark once they know better)
+  var q = new URLSearchParams(location.search), view = q.get("view"), part = q.get("part") || "", tool = q.get("tool") || "";
+  var start = null, loose = null;
+  for (var k in byKey) {
+    var c = byKey[k];
+    if (c.page !== current || c.view !== view) continue;
+    if ((c.part || "") === part && (c.tool || "") === tool) { start = k; break; }
+    if (!loose && !c.tool) loose = k;
   }
-  bar.innerHTML = html + '</ul>';
-  bar.setAttribute("role", "navigation");
-  bar.setAttribute("aria-label", "Admin pages");
+  window.IPAB = { mark: mark, count: count, current: current, items: byKey };
+  if (start || loose) mark(start || loose);
 })();
 </script>
 <!-- =============== end INK PUSHER ADMIN BAR =============== -->
@@ -785,7 +931,10 @@ async function init(){
     document.getElementById("configWarning").style.display = "block";
     return;
   }
-  supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  // the one sign-in shared by every admin page (print admin, website, designers) and the site's account menu
+  supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+    auth: { storageKey: "ipp-customer-auth", persistSession: true, autoRefreshToken: true }
+  });
   const { data: { session } } = await supabaseClient.auth.getSession();
   if(session){
     showAdmin();
@@ -824,6 +973,8 @@ async function showAdmin(){
   document.getElementById("loginScreen").style.display = "none";
   document.getElementById("adminApp").style.display = "block";
   await loadEverything();
+  // the side menu's Bulk tools link (?tool=bulk) opens the bulk tools once everything has loaded
+  if (new URLSearchParams(location.search).get("tool") === "bulk") document.getElementById("bulkToolsBtn").click();
 }
 
 async function loadEverything(){
@@ -1954,8 +2105,23 @@ document.querySelectorAll(".view-toggle-btn").forEach(btn=>{
     const landing = btn.dataset.view === "landing";
     document.querySelector(".admin-layout").style.display = landing ? "none" : "";
     document.getElementById("landingEditor").style.display = landing ? "block" : "none";
+    if (window.IPAB) {
+      window.IPAB.mark(landing ? "apparel:landing" : "apparel:products");
+      try { history.replaceState(null, "", location.pathname + "?view=" + btn.dataset.view); } catch (e) {}
+    }
   };
 });
+// the side menu (INK PUSHER ADMIN BAR above): Apparel products / Featured page / Bulk tools switch in place
+window.addEventListener("ipab:go", (e)=>{
+  const btn = document.querySelector('.view-toggle-btn[data-view="' + e.detail.view + '"]');
+  if (btn) btn.click();
+  if (e.detail.tool === "bulk" && document.getElementById("adminApp").style.display !== "none") document.getElementById("bulkToolsBtn").click();
+});
+{
+  const v = new URLSearchParams(location.search).get("view");
+  const btn = document.querySelector('.view-toggle-btn[data-view="' + (v === "landing" ? "landing" : "products") + '"]');
+  if (btn) btn.click();
+}
 
 document.querySelectorAll(".bulk-tab").forEach(tab=>{
   tab.onclick = ()=>{

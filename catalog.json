@@ -63815,6 +63815,52 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mv-sport-26424",
+      "name": "Men's Clyde Ringer Tank Top",
+      "brand": "MV Sport",
+      "style": "26424",
+      "kind": "tank",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Charcoal/Vintage White",
+          "hex": "#494952",
+          "front": "catalog_images/mv-sport-26424/charcoal-vintage-white_front.jpg",
+          "back": "catalog_images/mv-sport-26424/charcoal-vintage-white_back.jpg",
+          "hexes": [
+            "#4c4b4c",
+            "#e8e5e0"
+          ]
+        },
+        {
+          "name": "Ginger/Navy",
+          "hex": "#edb755",
+          "front": "catalog_images/mv-sport-26424/ginger-navy_front.jpg",
+          "back": "catalog_images/mv-sport-26424/ginger-navy_back.jpg",
+          "hexes": [
+            "#dca541",
+            "#263041"
+          ]
+        },
+        {
+          "name": "Light Denim Heather/Navy Heather",
+          "hex": "#6a97b3",
+          "front": "catalog_images/mv-sport-26424/light-denim-heather-navy-heather_front.jpg",
+          "back": "catalog_images/mv-sport-26424/light-denim-heather-navy-heather_back.jpg"
+        },
+        {
+          "name": "Navy Heather/Vintage White",
+          "hex": "#494e64",
+          "front": "catalog_images/mv-sport-26424/navy-heather-vintage-white_front.jpg",
+          "back": "catalog_images/mv-sport-26424/navy-heather-vintage-white_back.jpg",
+          "hexes": [
+            "#3f4858",
+            "#e8e5e0"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -66832,6 +66832,48 @@
           "back": "catalog_images/dri-duck-5037/model_field-khaki_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dri-duck-5089",
+      "name": "Men's Horizon Boulder Cloth Canvas Jacket",
+      "brand": "DRI DUCK",
+      "style": "5089",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black/Charcoal",
+          "hex": "#272126",
+          "front": "catalog_images/dri-duck-5089/black-charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5089/black-charcoal_back.jpg",
+          "hexes": [
+            "#232223",
+            "#4d4c4c"
+          ]
+        },
+        {
+          "name": "Tobacco/Field Khaki",
+          "hex": "#40342b",
+          "front": "catalog_images/dri-duck-5089/tobacco-field-khaki_front.jpg",
+          "back": "catalog_images/dri-duck-5089/tobacco-field-khaki_back.jpg",
+          "hexes": [
+            "#5c483d",
+            "#8e6b54"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Black/Charcoal",
+          "front": "catalog_images/dri-duck-5089/model_black-charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5089/model_black-charcoal_back.jpg"
+        },
+        {
+          "color": "Tobacco/Field Khaki",
+          "front": "catalog_images/dri-duck-5089/model_tobacco-field-khaki_front.jpg",
+          "back": "catalog_images/dri-duck-5089/model_tobacco-field-khaki_back.jpg"
+        }
+      ]
     }
   ]
 }

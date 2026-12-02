@@ -64700,7 +64700,11 @@
           "name": "White/Scarlet",
           "hex": "#f6f6f9",
           "front": "catalog_images/champion-t137/white-scarlet_front.jpg",
-          "back": "catalog_images/champion-t137/white-scarlet_back.jpg"
+          "back": "catalog_images/champion-t137/white-scarlet_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#b6182b"
+          ]
         }
       ],
       "models": [
@@ -67498,7 +67502,7 @@
           "back": "catalog_images/independent-trading-co-exp54lwz/black-graphite_back.jpg",
           "hexes": [
             "#232223",
-            "#4a484b"
+            "#4b4c4c"
           ]
         },
         {
@@ -67837,6 +67841,58 @@
           "color": "Navy",
           "front": "catalog_images/champion-co126/model_navy_front.jpg",
           "back": "catalog_images/champion-co126/model_navy_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "champion-co125",
+      "name": "Unisex Full-Zip Anorak Jacket",
+      "brand": "Champion",
+      "style": "CO125",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#202020",
+          "front": "catalog_images/champion-co125/black_front.jpg",
+          "back": "catalog_images/champion-co125/black_back.jpg"
+        },
+        {
+          "name": "Graphite",
+          "hex": "#656565",
+          "front": "catalog_images/champion-co125/graphite_front.jpg",
+          "back": "catalog_images/champion-co125/graphite_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1a2330",
+          "front": "catalog_images/champion-co125/navy_front.jpg",
+          "back": "catalog_images/champion-co125/navy_back.jpg"
+        },
+        {
+          "name": "Royal Blue",
+          "hex": "#2056b8",
+          "front": "catalog_images/champion-co125/royal-blue_front.jpg",
+          "back": "catalog_images/champion-co125/royal-blue_back.jpg"
+        },
+        {
+          "name": "Scarlet",
+          "hex": "#b6182b",
+          "front": "catalog_images/champion-co125/scarlet_front.jpg",
+          "back": "catalog_images/champion-co125/scarlet_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/champion-co125/model_black_front.jpg",
+          "back": "catalog_images/champion-co125/model_black_back.jpg"
+        },
+        {
+          "color": "Graphite",
+          "front": "catalog_images/champion-co125/model_graphite_front.jpg",
+          "back": "catalog_images/champion-co125/model_graphite_back.jpg"
         }
       ]
     }

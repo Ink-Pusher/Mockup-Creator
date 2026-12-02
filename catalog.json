@@ -67334,6 +67334,40 @@
           "back": "catalog_images/dri-duck-5318/model_black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "independent-trading-co-exp550z",
+      "name": "Men's Insulated Canvas Workwear Jacket",
+      "brand": "Independent Trading Co",
+      "style": "EXP550Z",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#2f3135",
+          "front": "catalog_images/independent-trading-co-exp550z/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp550z/black_back.jpg"
+        },
+        {
+          "name": "Saddle",
+          "hex": "#a16d3f",
+          "front": "catalog_images/independent-trading-co-exp550z/saddle_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp550z/saddle_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-exp550z/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp550z/model_black_back.jpg"
+        },
+        {
+          "color": "Saddle",
+          "front": "catalog_images/independent-trading-co-exp550z/model_saddle_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp550z/model_saddle_back.jpg"
+        }
+      ]
     }
   ]
 }

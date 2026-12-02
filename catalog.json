@@ -820,7 +820,7 @@
           "front": "catalog_images/independent-trading-co-ind4000/charcoal-heather-black_front.jpg",
           "back": "catalog_images/independent-trading-co-ind4000/charcoal-heather-black_back.jpg",
           "hexes": [
-            "#3a3e41",
+            "#3e3e42",
             "#232223"
           ]
         },
@@ -17518,7 +17518,7 @@
           "back": "catalog_images/tultex-246/heather-grey-heather-charcoal_back.jpg",
           "hexes": [
             "#b4b2b3",
-            "#3a3e41"
+            "#3e3e42"
           ]
         },
         {
@@ -31620,7 +31620,7 @@
           "hexes": [
             "#252525",
             "#91242b",
-            "#3a3e41"
+            "#3e3e42"
           ]
         },
         {
@@ -31650,7 +31650,7 @@
           "hexes": [
             "#565959",
             "#f1f1e9",
-            "#3a3e41"
+            "#3e3e42"
           ]
         }
       ]
@@ -59035,7 +59035,7 @@
           "front": "catalog_images/richardson-511/heather-charcoal-white_front.jpg",
           "back": "catalog_images/richardson-511/heather-charcoal-white_back.jpg",
           "hexes": [
-            "#3a3e41",
+            "#3e3e42",
             "#ededef"
           ]
         },
@@ -61025,7 +61025,7 @@
           "back": "catalog_images/tultex-245/black-heather-charcoal_back.jpg",
           "hexes": [
             "#232223",
-            "#3a3e41"
+            "#3e3e42"
           ]
         },
         {
@@ -61085,7 +61085,7 @@
           "back": "catalog_images/tultex-245/heather-grey-heather-charcoal_back.jpg",
           "hexes": [
             "#b4b2b3",
-            "#3a3e41"
+            "#3e3e42"
           ]
         },
         {
@@ -61173,7 +61173,7 @@
           "back": "catalog_images/tultex-245/white-heather-charcoal_back.jpg",
           "hexes": [
             "#ededef",
-            "#3a3e41"
+            "#3e3e42"
           ]
         },
         {
@@ -64746,7 +64746,7 @@
           "front": "catalog_images/american-apparel-2003cvc/heather-charcoal-black_front.jpg",
           "back": "catalog_images/american-apparel-2003cvc/heather-charcoal-black_back.jpg",
           "hexes": [
-            "#3a3e41",
+            "#3e3e42",
             "#232223"
           ]
         },
@@ -65405,7 +65405,7 @@
           "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-army-heather_front.jpg",
           "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-army-heather_back.jpg",
           "hexes": [
-            "#3a3e41",
+            "#3e3e42",
             "#544f3c"
           ]
         },
@@ -65415,7 +65415,7 @@
           "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-black_front.jpg",
           "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-black_back.jpg",
           "hexes": [
-            "#3a3e41",
+            "#3e3e42",
             "#232223"
           ]
         },
@@ -65425,7 +65425,7 @@
           "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-burgundy-heather_front.jpg",
           "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-burgundy-heather_back.jpg",
           "hexes": [
-            "#3a3e41",
+            "#3e3e42",
             "#974b55"
           ]
         },
@@ -65466,7 +65466,7 @@
           "back": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-charcoal-heather_back.jpg",
           "hexes": [
             "#858789",
-            "#3a3e41"
+            "#3e3e42"
           ]
         },
         {
@@ -67769,6 +67769,40 @@
           "color": "Graphite",
           "front": "catalog_images/independent-trading-co-exp94naw/model_graphite_front.jpg",
           "back": "catalog_images/independent-trading-co-exp94naw/model_graphite_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "champion-co100",
+      "name": "Unisex Bomber Jacket",
+      "brand": "Champion",
+      "style": "CO100",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Charcoal Heather",
+          "hex": "#534e54",
+          "front": "catalog_images/champion-co100/charcoal-heather_front.jpg",
+          "back": "catalog_images/champion-co100/charcoal-heather_back.jpg"
+        },
+        {
+          "name": "Oxford Grey/Charcoal Heather",
+          "hex": "#b8b6be",
+          "front": "catalog_images/champion-co100/oxford-grey-charcoal-heather_front.jpg",
+          "back": "catalog_images/champion-co100/oxford-grey-charcoal-heather_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Charcoal Heather",
+          "front": "catalog_images/champion-co100/model_charcoal-heather_front.jpg",
+          "back": "catalog_images/champion-co100/model_charcoal-heather_back.jpg"
+        },
+        {
+          "color": "Oxford Grey/Charcoal Heather",
+          "front": "catalog_images/champion-co100/model_oxford-grey-charcoal-heather_front.jpg",
+          "back": "catalog_images/champion-co100/model_oxford-grey-charcoal-heather_back.jpg"
         }
       ]
     }

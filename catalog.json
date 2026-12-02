@@ -18700,7 +18700,7 @@
           "back": "catalog_images/bella-canvas-3200/white-denim_back.jpg",
           "hexes": [
             "#ededef",
-            "#4d5e70"
+            "#3f4452"
           ]
         },
         {
@@ -63899,7 +63899,7 @@
           "back": "catalog_images/bella-canvas-3200y/white-denim_back.jpg",
           "hexes": [
             "#ededef",
-            "#4d5e70"
+            "#3f4452"
           ]
         },
         {
@@ -68308,6 +68308,29 @@
         {
           "color": "Black/ Chrome",
           "front": "catalog_images/port-authority-j790/model_black-chrome_front.jpg"
+        }
+      ]
+    },
+    {
+      "id": "port-authority-j7620",
+      "name": "Denim Jacket",
+      "brand": "Port Authority",
+      "style": "J7620",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Denim",
+          "hex": "#3f4452",
+          "front": "catalog_images/port-authority-j7620/denim_front.jpg",
+          "back": "catalog_images/port-authority-j7620/denim_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Denim",
+          "front": "catalog_images/port-authority-j7620/model_denim_front.jpg",
+          "back": "catalog_images/port-authority-j7620/model_denim_back.jpg"
         }
       ]
     }

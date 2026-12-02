@@ -68485,7 +68485,7 @@
           "back": "catalog_images/port-authority-j335/black-battleship-grey_back.jpg",
           "hexes": [
             "#232223",
-            "#434447"
+            "#3e3f41"
           ]
         },
         {
@@ -68500,8 +68500,8 @@
           "front": "catalog_images/port-authority-j335/dress-blue-navy-battleship-grey_front.jpg",
           "back": "catalog_images/port-authority-j335/dress-blue-navy-battleship-grey_back.jpg",
           "hexes": [
-            "#3a4b5a",
-            "#434447"
+            "#232f46",
+            "#3e3f41"
           ]
         }
       ],
@@ -68515,6 +68515,52 @@
           "color": "Night Sky Blue/Dress Blue Navy",
           "front": "catalog_images/port-authority-j335/model_night-sky-blue-dress-blue-navy_front.jpg",
           "back": "catalog_images/port-authority-j335/model_night-sky-blue-dress-blue-navy_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "port-authority-j325",
+      "name": "Core Soft Shell Vest",
+      "brand": "Port Authority",
+      "style": "J325",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Battleship Grey",
+          "hex": "#363640",
+          "front": "catalog_images/port-authority-j325/battleship-grey_front.jpg",
+          "back": "catalog_images/port-authority-j325/battleship-grey_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#232323",
+          "front": "catalog_images/port-authority-j325/black_front.jpg",
+          "back": "catalog_images/port-authority-j325/black_back.jpg"
+        },
+        {
+          "name": "Dress Blue Navy",
+          "hex": "#232d46",
+          "front": "catalog_images/port-authority-j325/dress-blue-navy_front.jpg",
+          "back": "catalog_images/port-authority-j325/dress-blue-navy_back.jpg"
+        },
+        {
+          "name": "Black Charcoal Heather",
+          "hex": "#3d3b3e",
+          "front": "catalog_images/port-authority-j325/black-charcoal-heather_front.jpg",
+          "back": "catalog_images/port-authority-j325/black-charcoal-heather_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/port-authority-j325/model_black_front.jpg",
+          "back": "catalog_images/port-authority-j325/model_black_back.jpg"
+        },
+        {
+          "color": "Dress Blue Navy",
+          "front": "catalog_images/port-authority-j325/model_dress-blue-navy_front.jpg",
+          "back": "catalog_images/port-authority-j325/model_dress-blue-navy_back.jpg"
         }
       ]
     }

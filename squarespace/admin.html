@@ -861,7 +861,7 @@ const CATALOG_BASE_URL = "https://raw.githubusercontent.com/Ink-Pusher/Mockup-Cr
 // (database rule on apparel_blank_costs). Garment price = vendor price rounded UP to the next
 // $0.05, + $1 (+ $2 for fleece) -- the same formula as the estimator (apparel/pricing.js) and
 // fetch_prices.py. An override price replaces that result entirely.
-const PRICE_CONFIG = { roundStep: 0.05, markup: 1.00, fleeceMarkup: 2.00, fleeceKinds: ["hoodie", "sweatshirt"] };
+const PRICE_CONFIG = { roundStep: 0.05, markup: 1.00, fleeceMarkup: 2.00, fleeceKinds: ["hoodie", "sweatshirt", "jacket"] };   // jackets priced like hoodies (Timm 2026-12-02)
 function garmentPrice(vendorPrice, kind){
   if(!(vendorPrice > 0)) return null;
   const cents = Math.ceil(vendorPrice * 100 - 1e-6), step = Math.round(PRICE_CONFIG.roundStep * 100);
@@ -875,6 +875,7 @@ const CATEGORY_DEFS = [
   { id:"all",    label:"All",                   kinds:null },
   { id:"tee",    label:"T-Shirts / Tanks",      kinds:["tee","longsleeve","tank"] },
   { id:"hoodie", label:"Sweatshirts / Hoodies",  kinds:["hoodie","sweatshirt"] },
+  { id:"jacket", label:"Jackets / Outerwear",  kinds:["jacket"] },
   { id:"cap",    label:"Headware",               kinds:["cap","hat","beanie"] },
   { id:"tote",   label:"Tote Bags",              kinds:["tote"] },
 ];
@@ -898,6 +899,8 @@ const STYLE_TAGS = [
   { id:"tee",         label:"Tees",         test:(p)=> (p.kind==="tee"||p.kind==="longsleeve") && !/\bcrop\b/i.test(p.name) },
   { id:"hoodie",      label:"Hoodies",      test:(p)=> p.kind==="hoodie" },
   { id:"sweatshirt",  label:"Sweatshirts",  test:(p)=> p.kind==="sweatshirt" },
+  { id:"jacket",      label:"Jackets",      test:(p)=> p.kind==="jacket" && !/\bvest\b/i.test(p.name) },
+  { id:"vest",        label:"Vests",        test:(p)=> p.kind==="jacket" && /\bvest\b/i.test(p.name) },
   { id:"tote",        label:"Totes",        test:(p)=> p.kind==="tote" },
   { id:"trucker-hat", label:"Trucker Hats", test:(p)=> /trucker/i.test(p.name) },
   { id:"dad-hat",     label:"Dad Hats",     test:(p)=> /dad\s*(hat|cap)|low[\s-]?profile/i.test(p.name) },

@@ -67671,6 +67671,29 @@
           "back": "catalog_images/independent-trading-co-exp100pfz/model_black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "independent-trading-co-exp200pfz",
+      "name": "Women's Puffer Jacket",
+      "brand": "Independent Trading Co",
+      "style": "EXP200PFZ",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#3c373d",
+          "front": "catalog_images/independent-trading-co-exp200pfz/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp200pfz/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-exp200pfz/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp200pfz/model_black_back.jpg"
+        }
+      ]
     }
   ]
 }

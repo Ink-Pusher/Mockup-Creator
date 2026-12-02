@@ -64379,6 +64379,28 @@
           "back": "catalog_images/jerzees-601rr/oxford-true-blue-heather_back.jpg"
         }
       ]
+    },
+    {
+      "id": "jerzees-96cr",
+      "name": "Unisex Nublend Colorblocked Raglan Hooded Sweatshirt",
+      "brand": "Jerzees",
+      "style": "96CR",
+      "kind": "hoodie",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Oxford/J. Navy",
+          "hex": "#a7a8a6",
+          "front": "catalog_images/jerzees-96cr/oxford-j-navy_front.jpg",
+          "back": "catalog_images/jerzees-96cr/oxford-j-navy_back.jpg"
+        },
+        {
+          "name": "Oxford/Royal",
+          "hex": "#9da1a0",
+          "front": "catalog_images/jerzees-96cr/oxford-royal_front.jpg",
+          "back": "catalog_images/jerzees-96cr/oxford-royal_back.jpg"
+        }
+      ]
     }
   ]
 }

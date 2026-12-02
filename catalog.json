@@ -65153,6 +65153,118 @@
           ]
         }
       ]
+    },
+    {
+      "id": "port-co-pc55rs",
+      "name": "Core Blend 3/4-Sleeve Raglan Tee",
+      "brand": "Port & Co",
+      "style": "PC55RS",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Athletic Heather/Jet Black",
+          "hex": "#95969a",
+          "front": "catalog_images/port-co-pc55rs/athletic-heather-jet-black_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/athletic-heather-jet-black_back.jpg",
+          "hexes": [
+            "#a5a7ad",
+            "#1d1e1d"
+          ]
+        },
+        {
+          "name": "Athletic Heather/Navy",
+          "hex": "#95969a",
+          "front": "catalog_images/port-co-pc55rs/athletic-heather-navy_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/athletic-heather-navy_back.jpg",
+          "hexes": [
+            "#a5a7ad",
+            "#263041"
+          ]
+        },
+        {
+          "name": "White/Athletic Maroon",
+          "hex": "#e9e9e9",
+          "front": "catalog_images/port-co-pc55rs/white-athletic-maroon_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/white-athletic-maroon_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#4b212a"
+          ]
+        },
+        {
+          "name": "White/Dark Green",
+          "hex": "#e9e9e9",
+          "front": "catalog_images/port-co-pc55rs/white-dark-green_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/white-dark-green_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#253f38"
+          ]
+        },
+        {
+          "name": "White/Jet Black",
+          "hex": "#e9e9e9",
+          "front": "catalog_images/port-co-pc55rs/white-jet-black_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/white-jet-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#1d1e1d"
+          ]
+        },
+        {
+          "name": "White/Navy",
+          "hex": "#e9e9e9",
+          "front": "catalog_images/port-co-pc55rs/white-navy_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/white-navy_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#263041"
+          ]
+        },
+        {
+          "name": "White/Purple",
+          "hex": "#e9e9e9",
+          "front": "catalog_images/port-co-pc55rs/white-purple_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/white-purple_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#513f81"
+          ]
+        },
+        {
+          "name": "White/Red",
+          "hex": "#e9e9e9",
+          "front": "catalog_images/port-co-pc55rs/white-red_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/white-red_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#b7182e"
+          ]
+        },
+        {
+          "name": "White/Royal",
+          "hex": "#e9e9e9",
+          "front": "catalog_images/port-co-pc55rs/white-royal_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/white-royal_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#27569a"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Athletic Heather/Jet Black",
+          "front": "catalog_images/port-co-pc55rs/model_athletic-heather-jet-black_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/model_athletic-heather-jet-black_back.jpg"
+        },
+        {
+          "color": "Athletic Heather/Navy",
+          "front": "catalog_images/port-co-pc55rs/model_athletic-heather-navy_front.jpg",
+          "back": "catalog_images/port-co-pc55rs/model_athletic-heather-navy_back.jpg"
+        }
+      ]
     }
   ]
 }

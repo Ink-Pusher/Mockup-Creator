@@ -66531,6 +66531,40 @@
           "back": "catalog_images/dickies-tj55/model_dark-navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dickies-jt78",
+      "name": "Men's Unlined Industrial Eisenhower Jacket",
+      "brand": "Dickies",
+      "style": "JT78",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1f2024",
+          "front": "catalog_images/dickies-jt78/black_front.jpg",
+          "back": "catalog_images/dickies-jt78/black_back.jpg"
+        },
+        {
+          "name": "Dark Navy",
+          "hex": "#2f384a",
+          "front": "catalog_images/dickies-jt78/dark-navy_front.jpg",
+          "back": "catalog_images/dickies-jt78/dark-navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dickies-jt78/model_black_front.jpg",
+          "back": "catalog_images/dickies-jt78/model_black_back.jpg"
+        },
+        {
+          "color": "Dark Navy",
+          "front": "catalog_images/dickies-jt78/model_dark-navy_front.jpg",
+          "back": "catalog_images/dickies-jt78/model_dark-navy_back.jpg"
+        }
+      ]
     }
   ]
 }

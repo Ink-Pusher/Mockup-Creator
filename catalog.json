@@ -67610,6 +67610,44 @@
           "back": "catalog_images/independent-trading-co-exp54lwz/model_classic-navy-saddle_back.jpg"
         }
       ]
+    },
+    {
+      "id": "independent-trading-co-exp99cnb",
+      "name": "Men's Water-Resistant Windbreaker Coach's Jacket",
+      "brand": "Independent Trading Co",
+      "style": "EXP99CNB",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#313032",
+          "front": "catalog_images/independent-trading-co-exp99cnb/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp99cnb/black_back.jpg"
+        },
+        {
+          "name": "Black/Black",
+          "hex": "#373237",
+          "front": "catalog_images/independent-trading-co-exp99cnb/black-black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp99cnb/black-black_back.jpg",
+          "hexes": [
+            "#232223",
+            "#232223"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-exp99cnb/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp99cnb/model_black_back.jpg"
+        },
+        {
+          "color": "Black/Black",
+          "front": "catalog_images/independent-trading-co-exp99cnb/model_black-black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp99cnb/model_black-black_back.jpg"
+        }
+      ]
     }
   ]
 }

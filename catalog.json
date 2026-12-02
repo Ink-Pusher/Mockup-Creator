@@ -33489,7 +33489,7 @@
           "back": "catalog_images/sportsman-sp1450/black-camo-black_back.jpg",
           "swatch": "catalog_images/sportsman-sp1450/black-camo-black_swatch.jpg",
           "hexes": [
-            "#312d32",
+            "#302e33",
             "#232223"
           ]
         },
@@ -33701,7 +33701,11 @@
           "hex": "#b1b2b1",
           "front": "catalog_images/sportsman-sp1450/white-camo-white_front.jpg",
           "back": "catalog_images/sportsman-sp1450/white-camo-white_back.jpg",
-          "swatch": "catalog_images/sportsman-sp1450/white-camo-white_swatch.jpg"
+          "swatch": "catalog_images/sportsman-sp1450/white-camo-white_swatch.jpg",
+          "hexes": [
+            "#e4e4e4",
+            "#ededef"
+          ]
         }
       ],
       "hatTags": [
@@ -63571,7 +63575,7 @@
           "hexes": [
             "#b4b2b3",
             "#d5c6a7",
-            "#4f4e38"
+            "#4f4e39"
           ]
         },
         {
@@ -67440,6 +67444,170 @@
           "color": "Army",
           "front": "catalog_images/independent-trading-co-exp52bmr/model_army_front.jpg",
           "back": "catalog_images/independent-trading-co-exp52bmr/model_army_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "independent-trading-co-exp54lwz",
+      "name": "Men's Lightweight Windbreaker Full-Zip Jacket",
+      "brand": "Independent Trading Co",
+      "style": "EXP54LWZ",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Aqua/White Zipper",
+          "hex": "#badcd7",
+          "front": "catalog_images/independent-trading-co-exp54lwz/aqua-white-zipper_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/aqua-white-zipper_back.jpg"
+        },
+        {
+          "name": "Army",
+          "hex": "#65644f",
+          "front": "catalog_images/independent-trading-co-exp54lwz/army_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/army_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#343235",
+          "front": "catalog_images/independent-trading-co-exp54lwz/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/black_back.jpg"
+        },
+        {
+          "name": "Black Camo",
+          "hex": "#2f3035",
+          "front": "catalog_images/independent-trading-co-exp54lwz/black-camo_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/black-camo_back.jpg",
+          "swatch": "catalog_images/independent-trading-co-exp54lwz/black-camo_swatch.jpg"
+        },
+        {
+          "name": "Black/Forest Camo",
+          "hex": "#4f4a43",
+          "front": "catalog_images/independent-trading-co-exp54lwz/black-forest-camo_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/black-forest-camo_back.jpg",
+          "swatch": "catalog_images/independent-trading-co-exp54lwz/black-forest-camo_swatch.jpg",
+          "hexes": [
+            "#232223",
+            "#524e3e"
+          ]
+        },
+        {
+          "name": "Black/Graphite",
+          "hex": "#5d5557",
+          "front": "catalog_images/independent-trading-co-exp54lwz/black-graphite_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/black-graphite_back.jpg",
+          "hexes": [
+            "#232223",
+            "#44484b"
+          ]
+        },
+        {
+          "name": "Blush/White Zipper",
+          "hex": "#e2d1c9",
+          "front": "catalog_images/independent-trading-co-exp54lwz/blush-white-zipper_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/blush-white-zipper_back.jpg"
+        },
+        {
+          "name": "Classic Navy",
+          "hex": "#343a43",
+          "front": "catalog_images/independent-trading-co-exp54lwz/classic-navy_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/classic-navy_back.jpg"
+        },
+        {
+          "name": "Classic Navy/Army",
+          "hex": "#45472d",
+          "front": "catalog_images/independent-trading-co-exp54lwz/classic-navy-army_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/classic-navy-army_back.jpg",
+          "hexes": [
+            "#2c2e3d",
+            "#4f4e39"
+          ]
+        },
+        {
+          "name": "Classic Navy/Royal",
+          "hex": "#373c7f",
+          "front": "catalog_images/independent-trading-co-exp54lwz/classic-navy-royal_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/classic-navy-royal_back.jpg",
+          "hexes": [
+            "#2c2e3d",
+            "#27569a"
+          ]
+        },
+        {
+          "name": "Classic Navy/Saddle",
+          "hex": "#765748",
+          "front": "catalog_images/independent-trading-co-exp54lwz/classic-navy-saddle_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/classic-navy-saddle_back.jpg",
+          "hexes": [
+            "#2c2e3d",
+            "#9a683e"
+          ]
+        },
+        {
+          "name": "Forest Camo",
+          "hex": "#686455",
+          "front": "catalog_images/independent-trading-co-exp54lwz/forest-camo_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/forest-camo_back.jpg",
+          "swatch": "catalog_images/independent-trading-co-exp54lwz/forest-camo_swatch.jpg"
+        },
+        {
+          "name": "Graphite",
+          "hex": "#4c4846",
+          "front": "catalog_images/independent-trading-co-exp54lwz/graphite_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/graphite_back.jpg"
+        },
+        {
+          "name": "Maroon",
+          "hex": "#642b43",
+          "front": "catalog_images/independent-trading-co-exp54lwz/maroon_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/maroon_back.jpg"
+        },
+        {
+          "name": "Maroon/Classic Navy",
+          "hex": "#373a4b",
+          "front": "catalog_images/independent-trading-co-exp54lwz/maroon-classic-navy_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/maroon-classic-navy_back.jpg",
+          "hexes": [
+            "#58202f",
+            "#2c2e3d"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "#f02f37",
+          "front": "catalog_images/independent-trading-co-exp54lwz/red_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/red_back.jpg"
+        },
+        {
+          "name": "Safety Orange",
+          "hex": "#fe9101",
+          "front": "catalog_images/independent-trading-co-exp54lwz/safety-orange_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/safety-orange_back.jpg"
+        },
+        {
+          "name": "Smoke",
+          "hex": "#cdcdcd",
+          "front": "catalog_images/independent-trading-co-exp54lwz/smoke_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/smoke_back.jpg"
+        },
+        {
+          "name": "White Camo",
+          "hex": "#e4e4e4",
+          "front": "catalog_images/independent-trading-co-exp54lwz/white-camo_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/white-camo_back.jpg",
+          "swatch": "catalog_images/independent-trading-co-exp54lwz/white-camo_swatch.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-exp54lwz/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/model_black_back.jpg"
+        },
+        {
+          "color": "Classic Navy/Saddle",
+          "front": "catalog_images/independent-trading-co-exp54lwz/model_classic-navy-saddle_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp54lwz/model_classic-navy-saddle_back.jpg"
         }
       ]
     }

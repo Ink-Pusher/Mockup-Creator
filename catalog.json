@@ -64457,6 +64457,62 @@
           "back": "catalog_images/lat-3530/model_white-solid-black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "lat-6130",
+      "name": "Youth Baseball Fine Jersey Three-Quarter Sleeve Tee",
+      "brand": "LAT",
+      "style": "6130",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Vintage Heather/Vintage Hot Pink",
+          "hex": "#bbbbbd",
+          "front": "catalog_images/lat-6130/vintage-heather-vintage-hot-pink_front.jpg",
+          "back": "catalog_images/lat-6130/vintage-heather-vintage-hot-pink_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Red",
+          "hex": "#b7b7b9",
+          "front": "catalog_images/lat-6130/vintage-heather-vintage-red_front.jpg",
+          "back": "catalog_images/lat-6130/vintage-heather-vintage-red_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Royal",
+          "hex": "#b7b7b9",
+          "front": "catalog_images/lat-6130/vintage-heather-vintage-royal_front.jpg",
+          "back": "catalog_images/lat-6130/vintage-heather-vintage-royal_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Smoke",
+          "hex": "#b5b4b7",
+          "front": "catalog_images/lat-6130/vintage-heather-vintage-smoke_front.jpg",
+          "back": "catalog_images/lat-6130/vintage-heather-vintage-smoke_back.jpg"
+        },
+        {
+          "name": "White Solid/Black",
+          "hex": "#ebeaef",
+          "front": "catalog_images/lat-6130/white-solid-black_front.jpg",
+          "back": "catalog_images/lat-6130/white-solid-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Vintage Heather/Vintage Royal",
+          "front": "catalog_images/lat-6130/model_vintage-heather-vintage-royal_front.jpg",
+          "back": "catalog_images/lat-6130/model_vintage-heather-vintage-royal_back.jpg"
+        },
+        {
+          "color": "White Solid/Black",
+          "front": "catalog_images/lat-6130/model_white-solid-black_front.jpg",
+          "back": "catalog_images/lat-6130/model_white-solid-black_back.jpg"
+        }
+      ]
     }
   ]
 }

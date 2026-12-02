@@ -67050,6 +67050,34 @@
           "back": "catalog_images/dri-duck-5068/model_field-khaki_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dri-duck-5051",
+      "name": "Men's Outrider Dura-Duck Canvas Jacket",
+      "brand": "DRI DUCK",
+      "style": "5051",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Charcoal",
+          "hex": "#464649",
+          "front": "catalog_images/dri-duck-5051/charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5051/charcoal_back.jpg"
+        },
+        {
+          "name": "Olive Drab",
+          "hex": "#4a4f3c",
+          "front": "catalog_images/dri-duck-5051/olive-drab_front.jpg",
+          "back": "catalog_images/dri-duck-5051/olive-drab_back.jpg"
+        },
+        {
+          "name": "Saddle",
+          "hex": "#9e693f",
+          "front": "catalog_images/dri-duck-5051/saddle_front.jpg",
+          "back": "catalog_images/dri-duck-5051/saddle_back.jpg"
+        }
+      ]
     }
   ]
 }

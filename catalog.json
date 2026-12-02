@@ -17702,7 +17702,7 @@
           "back": "catalog_images/next-level-3604/natural-forest-green_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#254334"
+            "#254333"
           ]
         },
         {
@@ -18476,7 +18476,7 @@
           "back": "catalog_images/bella-canvas-1200/white-trueroyal_back.png",
           "hexes": [
             "#ededef",
-            "#1a4999"
+            "#1b4999"
           ]
         }
       ],
@@ -18664,7 +18664,7 @@
           "back": "catalog_images/bella-canvas-3200/grey-true-royal-triblend_back.jpg",
           "hexes": [
             "#9b9899",
-            "#1a4999"
+            "#1b4999"
           ]
         },
         {
@@ -18764,7 +18764,7 @@
           "back": "catalog_images/bella-canvas-3200/white-true-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#1a4999"
+            "#1b4999"
           ]
         }
       ],
@@ -20622,7 +20622,7 @@
           "back": "catalog_images/bella-canvas-1201/white-true-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#1a4999"
+            "#1b4999"
           ]
         }
       ],
@@ -31633,7 +31633,7 @@
           "front": "catalog_images/port-authority-c979/deep-black-true-royal-storm-grey_front.jpg",
           "hexes": [
             "#282828",
-            "#1a4999",
+            "#1b4999",
             "#565959"
           ]
         },
@@ -31763,7 +31763,7 @@
           "front": "catalog_images/port-authority-c991/true-royal-gusty-grey-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/true-royal-gusty-grey-marshmallow_back.jpg",
           "hexes": [
-            "#1a4999",
+            "#1b4999",
             "#9a9d9a",
             "#f1f1e9"
           ]
@@ -33640,7 +33640,7 @@
           "hexes": [
             "#b4b2b3",
             "#4c4a4c",
-            "#254334"
+            "#254333"
           ]
         },
         {
@@ -63980,7 +63980,7 @@
           "back": "catalog_images/bella-canvas-2000/white-true-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#1a4999"
+            "#1b4999"
           ]
         }
       ]
@@ -64196,7 +64196,7 @@
           "front": "catalog_images/next-level-3650/forest-green-natural_front.jpg",
           "back": "catalog_images/next-level-3650/forest-green-natural_back.jpg",
           "hexes": [
-            "#254334",
+            "#254333",
             "#eae3d5"
           ]
         },
@@ -64364,7 +64364,11 @@
           "name": "White/True Red",
           "hex": "#eeedf4",
           "front": "catalog_images/jerzees-560rr/white-true-red_front.jpg",
-          "back": "catalog_images/jerzees-560rr/white-true-red_back.jpg"
+          "back": "catalog_images/jerzees-560rr/white-true-red_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#a61426"
+          ]
         }
       ],
       "models": [
@@ -67506,7 +67510,7 @@
           "back": "catalog_images/independent-trading-co-exp54lwz/black-graphite_back.jpg",
           "hexes": [
             "#232223",
-            "#4b4c4c"
+            "#4a484c"
           ]
         },
         {
@@ -68036,7 +68040,11 @@
           "name": "True Red/True Navy",
           "hex": "#891f29",
           "front": "catalog_images/port-authority-j754/true-red-true-navy_front.jpg",
-          "back": "catalog_images/port-authority-j754/true-red-true-navy_back.jpg"
+          "back": "catalog_images/port-authority-j754/true-red-true-navy_back.jpg",
+          "hexes": [
+            "#a61426",
+            "#242d3e"
+          ]
         },
         {
           "name": "True Royal/True Navy",
@@ -68044,7 +68052,7 @@
           "front": "catalog_images/port-authority-j754/true-royal-true-navy_front.jpg",
           "back": "catalog_images/port-authority-j754/true-royal-true-navy_back.jpg",
           "hexes": [
-            "#1a4999",
+            "#1b4999",
             "#242d3e"
           ]
         },
@@ -68628,7 +68636,7 @@
           "front": "catalog_images/sport-tek-jst90/true-royal-white_front.jpg",
           "back": "catalog_images/sport-tek-jst90/true-royal-white_back.jpg",
           "hexes": [
-            "#1a4999",
+            "#1b4999",
             "#ededef"
           ]
         },
@@ -68646,7 +68654,11 @@
           "name": "True Red/White",
           "hex": "#b7363d",
           "front": "catalog_images/sport-tek-jst90/true-red-white_front.jpg",
-          "back": "catalog_images/sport-tek-jst90/true-red-white_back.jpg"
+          "back": "catalog_images/sport-tek-jst90/true-red-white_back.jpg",
+          "hexes": [
+            "#a61426",
+            "#ededef"
+          ]
         }
       ],
       "models": [
@@ -68659,6 +68671,64 @@
           "color": "True Red/White",
           "front": "catalog_images/sport-tek-jst90/model_true-red-white_front.jpg",
           "back": "catalog_images/sport-tek-jst90/model_true-red-white_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport-tek-jst70",
+      "name": "Full-Zip Wind Jacket",
+      "brand": "Sport-Tek",
+      "style": "JST70",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#202020",
+          "front": "catalog_images/sport-tek-jst70/black_front.jpg",
+          "back": "catalog_images/sport-tek-jst70/black_back.jpg"
+        },
+        {
+          "name": "Forest Green",
+          "hex": "#223925",
+          "front": "catalog_images/sport-tek-jst70/forest-green_front.jpg",
+          "back": "catalog_images/sport-tek-jst70/forest-green_back.jpg"
+        },
+        {
+          "name": "True Navy",
+          "hex": "#1c2639",
+          "front": "catalog_images/sport-tek-jst70/true-navy_front.jpg",
+          "back": "catalog_images/sport-tek-jst70/true-navy_back.jpg"
+        },
+        {
+          "name": "True Red",
+          "hex": "#a61426",
+          "front": "catalog_images/sport-tek-jst70/true-red_front.jpg",
+          "back": "catalog_images/sport-tek-jst70/true-red_back.jpg"
+        },
+        {
+          "name": "True Royal",
+          "hex": "#1e2b5b",
+          "front": "catalog_images/sport-tek-jst70/true-royal_front.jpg",
+          "back": "catalog_images/sport-tek-jst70/true-royal_back.jpg"
+        },
+        {
+          "name": "Graphite",
+          "hex": "#3f424c",
+          "front": "catalog_images/sport-tek-jst70/graphite_front.jpg",
+          "back": "catalog_images/sport-tek-jst70/graphite_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/sport-tek-jst70/model_black_front.jpg",
+          "back": "catalog_images/sport-tek-jst70/model_black_back.jpg"
+        },
+        {
+          "color": "Graphite",
+          "front": "catalog_images/sport-tek-jst70/model_graphite_front.jpg",
+          "back": "catalog_images/sport-tek-jst70/model_graphite_back.jpg"
         }
       ]
     }

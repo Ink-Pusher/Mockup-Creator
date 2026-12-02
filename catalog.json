@@ -64363,6 +64363,22 @@
           "back": "catalog_images/jerzees-560rr/model_black-ink-white_back.jpg"
         }
       ]
+    },
+    {
+      "id": "jerzees-601rr",
+      "name": "Unisex Triblend Three-Quarter Raglan Baseball T-Shirt",
+      "brand": "Jerzees",
+      "style": "601RR",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Oxford/True Blue Heather",
+          "hex": "#ada7a7",
+          "front": "catalog_images/jerzees-601rr/oxford-true-blue-heather_front.jpg",
+          "back": "catalog_images/jerzees-601rr/oxford-true-blue-heather_back.jpg"
+        }
+      ]
     }
   ]
 }

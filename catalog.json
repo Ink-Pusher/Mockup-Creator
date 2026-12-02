@@ -66627,6 +66627,35 @@
           "back": "catalog_images/dickies-6124/model_dark-navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dickies-ph10",
+      "name": "Men's Protect Hooded Jacket",
+      "brand": "Dickies",
+      "style": "PH10",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#29262b",
+          "front": "catalog_images/dickies-ph10/black_front.jpg",
+          "back": "catalog_images/dickies-ph10/black_back.jpg"
+        },
+        {
+          "name": "Dark Navy",
+          "hex": "#2f3647",
+          "front": "catalog_images/dickies-ph10/dark-navy_front.jpg",
+          "back": "catalog_images/dickies-ph10/dark-navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dickies-ph10/model_black_front.jpg",
+          "back": "catalog_images/dickies-ph10/model_black_back.jpg"
+        }
+      ]
     }
   ]
 }

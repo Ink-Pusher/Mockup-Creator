@@ -64933,6 +64933,56 @@
           ]
         }
       ]
+    },
+    {
+      "id": "augusta-sportswear-4421",
+      "name": "Youth Three-Quarter Sleeve Baseball Jersey",
+      "brand": "Augusta Sportswear",
+      "style": "4421",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White/Black",
+          "hex": "#edecf2",
+          "front": "catalog_images/augusta-sportswear-4421/white-black_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4421/white-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/Kelly",
+          "hex": "#f0f0f6",
+          "front": "catalog_images/augusta-sportswear-4421/white-kelly_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4421/white-kelly_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#028a62"
+          ]
+        },
+        {
+          "name": "White/Navy",
+          "hex": "#ecebf0",
+          "front": "catalog_images/augusta-sportswear-4421/white-navy_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4421/white-navy_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#263041"
+          ]
+        },
+        {
+          "name": "White/Red",
+          "hex": "#ebeaef",
+          "front": "catalog_images/augusta-sportswear-4421/white-red_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4421/white-red_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#b7182e"
+          ]
+        }
+      ]
     }
   ]
 }

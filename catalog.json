@@ -64401,6 +64401,62 @@
           "back": "catalog_images/jerzees-96cr/oxford-royal_back.jpg"
         }
       ]
+    },
+    {
+      "id": "lat-3530",
+      "name": "Women's Baseball Fine Jersey Three-Quarter Sleeve Tee",
+      "brand": "LAT",
+      "style": "3530",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Vintage Heather/Vintage Hot Pink",
+          "hex": "#b3b4b8",
+          "front": "catalog_images/lat-3530/vintage-heather-vintage-hot-pink_front.jpg",
+          "back": "catalog_images/lat-3530/vintage-heather-vintage-hot-pink_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Red",
+          "hex": "#b3b4b8",
+          "front": "catalog_images/lat-3530/vintage-heather-vintage-red_front.jpg",
+          "back": "catalog_images/lat-3530/vintage-heather-vintage-red_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Royal",
+          "hex": "#b3b4b8",
+          "front": "catalog_images/lat-3530/vintage-heather-vintage-royal_front.jpg",
+          "back": "catalog_images/lat-3530/vintage-heather-vintage-royal_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Smoke",
+          "hex": "#adadaf",
+          "front": "catalog_images/lat-3530/vintage-heather-vintage-smoke_front.jpg",
+          "back": "catalog_images/lat-3530/vintage-heather-vintage-smoke_back.jpg"
+        },
+        {
+          "name": "White Solid/Black",
+          "hex": "#e6e6e6",
+          "front": "catalog_images/lat-3530/white-solid-black_front.jpg",
+          "back": "catalog_images/lat-3530/white-solid-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Vintage Heather/Vintage Hot Pink",
+          "front": "catalog_images/lat-3530/model_vintage-heather-vintage-hot-pink_front.jpg",
+          "back": "catalog_images/lat-3530/model_vintage-heather-vintage-hot-pink_back.jpg"
+        },
+        {
+          "color": "White Solid/Black",
+          "front": "catalog_images/lat-3530/model_white-solid-black_front.jpg",
+          "back": "catalog_images/lat-3530/model_white-solid-black_back.jpg"
+        }
+      ]
     }
   ]
 }

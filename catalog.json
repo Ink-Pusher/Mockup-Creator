@@ -66656,6 +66656,26 @@
           "back": "catalog_images/dickies-ph10/model_black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dickies-lj60",
+      "name": "Men's Insulated Colorblocked Jacket",
+      "brand": "Dickies",
+      "style": "LJ60",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black/Silver",
+          "hex": "#232022",
+          "front": "catalog_images/dickies-lj60/black-silver_front.jpg",
+          "back": "catalog_images/dickies-lj60/black-silver_back.jpg",
+          "hexes": [
+            "#232223",
+            "#c3c1c3"
+          ]
+        }
+      ]
     }
   ]
 }

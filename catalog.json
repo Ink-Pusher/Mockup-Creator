@@ -66459,6 +66459,28 @@
           "back": "catalog_images/carhartt-ct105534/model_greige_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dickies-lj53",
+      "name": "Men's Industrial Duck Jacket",
+      "brand": "Dickies",
+      "style": "LJ53",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Brown Duck",
+          "hex": "#936738",
+          "front": "catalog_images/dickies-lj53/brown-duck_front.jpg",
+          "back": "catalog_images/dickies-lj53/brown-duck_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#323547",
+          "front": "catalog_images/dickies-lj53/navy_front.jpg",
+          "back": "catalog_images/dickies-lj53/navy_back.jpg"
+        }
+      ]
     }
   ]
 }

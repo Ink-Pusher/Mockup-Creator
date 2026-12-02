@@ -68469,6 +68469,54 @@
           "back": "catalog_images/port-authority-j852/model_dusk-blue_back.jpg"
         }
       ]
+    },
+    {
+      "id": "port-authority-j335",
+      "name": "Hooded Core Soft Shell Jacket",
+      "brand": "Port Authority",
+      "style": "J335",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black/Battleship Grey",
+          "hex": "#222222",
+          "front": "catalog_images/port-authority-j335/black-battleship-grey_front.jpg",
+          "back": "catalog_images/port-authority-j335/black-battleship-grey_back.jpg",
+          "hexes": [
+            "#232223",
+            "#434447"
+          ]
+        },
+        {
+          "name": "Night Sky Blue/Dress Blue Navy",
+          "hex": "#2d4779",
+          "front": "catalog_images/port-authority-j335/night-sky-blue-dress-blue-navy_front.jpg",
+          "back": "catalog_images/port-authority-j335/night-sky-blue-dress-blue-navy_back.jpg"
+        },
+        {
+          "name": "Dress Blue Navy/Battleship Grey",
+          "hex": "#20283f",
+          "front": "catalog_images/port-authority-j335/dress-blue-navy-battleship-grey_front.jpg",
+          "back": "catalog_images/port-authority-j335/dress-blue-navy-battleship-grey_back.jpg",
+          "hexes": [
+            "#3a4b5a",
+            "#434447"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Black/Battleship Grey",
+          "front": "catalog_images/port-authority-j335/model_black-battleship-grey_front.jpg",
+          "back": "catalog_images/port-authority-j335/model_black-battleship-grey_back.jpg"
+        },
+        {
+          "color": "Night Sky Blue/Dress Blue Navy",
+          "front": "catalog_images/port-authority-j335/model_night-sky-blue-dress-blue-navy_front.jpg",
+          "back": "catalog_images/port-authority-j335/model_night-sky-blue-dress-blue-navy_back.jpg"
+        }
+      ]
     }
   ]
 }

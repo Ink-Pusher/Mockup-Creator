@@ -65723,6 +65723,40 @@
           "back": "catalog_images/carhartt-ct104050/model_carhartt-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct104053",
+      "name": "Women's Washed Duck Active Jac",
+      "brand": "Carhartt",
+      "style": "CT104053",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#222221",
+          "front": "catalog_images/carhartt-ct104053/black_front.jpg",
+          "back": "catalog_images/carhartt-ct104053/black_back.jpg"
+        },
+        {
+          "name": "Carhartt Brown",
+          "hex": "#905c36",
+          "front": "catalog_images/carhartt-ct104053/carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct104053/carhartt-brown_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct104053/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct104053/model_black_back.jpg"
+        },
+        {
+          "color": "Carhartt Brown",
+          "front": "catalog_images/carhartt-ct104053/model_carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct104053/model_carhartt-brown_back.jpg"
+        }
+      ]
     }
   ]
 }

@@ -67078,6 +67078,34 @@
           "back": "catalog_images/dri-duck-5051/saddle_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dri-duck-5056",
+      "name": "Men's Rogue Dura-Duck Canvas Bomber Jacket",
+      "brand": "DRI DUCK",
+      "style": "5056",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Charcoal",
+          "hex": "#464648",
+          "front": "catalog_images/dri-duck-5056/charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5056/charcoal_back.jpg"
+        },
+        {
+          "name": "Olive Drab",
+          "hex": "#545743",
+          "front": "catalog_images/dri-duck-5056/olive-drab_front.jpg",
+          "back": "catalog_images/dri-duck-5056/olive-drab_back.jpg"
+        },
+        {
+          "name": "Saddle",
+          "hex": "#9b683e",
+          "front": "catalog_images/dri-duck-5056/saddle_front.jpg",
+          "back": "catalog_images/dri-duck-5056/saddle_back.jpg"
+        }
+      ]
     }
   ]
 }

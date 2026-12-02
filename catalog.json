@@ -64225,6 +64225,98 @@
           ]
         }
       ]
+    },
+    {
+      "id": "gildan-5700",
+      "name": "Heavy Cotton Raglan Three-Quarter Sleeve T-Shirt",
+      "brand": "Gildan",
+      "style": "5700",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Sport Grey/Black",
+          "hex": "#bfbcc0",
+          "front": "catalog_images/gildan-5700/sport-grey-black_front.jpg",
+          "back": "catalog_images/gildan-5700/sport-grey-black_back.jpg"
+        },
+        {
+          "name": "Sport Grey/Navy",
+          "hex": "#c3c1c7",
+          "front": "catalog_images/gildan-5700/sport-grey-navy_front.jpg",
+          "back": "catalog_images/gildan-5700/sport-grey-navy_back.jpg"
+        },
+        {
+          "name": "Sport Grey/Red",
+          "hex": "#b2b0b5",
+          "front": "catalog_images/gildan-5700/sport-grey-red_front.jpg",
+          "back": "catalog_images/gildan-5700/sport-grey-red_back.jpg"
+        },
+        {
+          "name": "Sport Grey/Royal",
+          "hex": "#bdbdc7",
+          "front": "catalog_images/gildan-5700/sport-grey-royal_front.jpg",
+          "back": "catalog_images/gildan-5700/sport-grey-royal_back.jpg"
+        },
+        {
+          "name": "White/Black",
+          "hex": "#e8e5e9",
+          "front": "catalog_images/gildan-5700/white-black_front.jpg",
+          "back": "catalog_images/gildan-5700/white-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/Heliconia",
+          "hex": "#eeecf0",
+          "front": "catalog_images/gildan-5700/white-heliconia_front.jpg",
+          "back": "catalog_images/gildan-5700/white-heliconia_back.jpg"
+        },
+        {
+          "name": "White/Navy",
+          "hex": "#e9e7ec",
+          "front": "catalog_images/gildan-5700/white-navy_front.jpg",
+          "back": "catalog_images/gildan-5700/white-navy_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#263041"
+          ]
+        },
+        {
+          "name": "White/Red",
+          "hex": "#e2e0e5",
+          "front": "catalog_images/gildan-5700/white-red_front.jpg",
+          "back": "catalog_images/gildan-5700/white-red_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#b7182e"
+          ]
+        },
+        {
+          "name": "White/Royal",
+          "hex": "#e7e4e5",
+          "front": "catalog_images/gildan-5700/white-royal_front.jpg",
+          "back": "catalog_images/gildan-5700/white-royal_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#27569a"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "White/Black",
+          "front": "catalog_images/gildan-5700/model_white-black_front.jpg",
+          "back": "catalog_images/gildan-5700/model_white-black_back.jpg"
+        },
+        {
+          "color": "Sport Grey/Black",
+          "front": "catalog_images/gildan-5700/model_sport-grey-black_front.jpg",
+          "back": "catalog_images/gildan-5700/model_sport-grey-black_back.jpg"
+        }
+      ]
     }
   ]
 }

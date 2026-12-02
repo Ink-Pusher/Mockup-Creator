@@ -65803,6 +65803,46 @@
           "back": "catalog_images/carhartt-ct106677/model_carhartt-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct106678",
+      "name": "Thermal-Lined Duck Active Jac",
+      "brand": "Carhartt",
+      "style": "CT106678",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#282a28",
+          "front": "catalog_images/carhartt-ct106678/black_front.jpg",
+          "back": "catalog_images/carhartt-ct106678/black_back.jpg"
+        },
+        {
+          "name": "Carhartt Brown",
+          "hex": "#8d6236",
+          "front": "catalog_images/carhartt-ct106678/carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct106678/carhartt-brown_back.jpg"
+        },
+        {
+          "name": "Dark Navy",
+          "hex": "#1c262c",
+          "front": "catalog_images/carhartt-ct106678/dark-navy_front.jpg",
+          "back": "catalog_images/carhartt-ct106678/dark-navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct106678/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct106678/model_black_back.jpg"
+        },
+        {
+          "color": "Carhartt Brown",
+          "front": "catalog_images/carhartt-ct106678/model_carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct106678/model_carhartt-brown_back.jpg"
+        }
+      ]
     }
   ]
 }

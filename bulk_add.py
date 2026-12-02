@@ -38,7 +38,7 @@ THE LIST (CSV, one product per row):
     sanmar-sdl,District,DT6000,Very Important Tee,tee,
 
   site is ss-api or sanmar-sdl; kind is one of the catalog kinds (tee, longsleeve,
-  hoodie, sweatshirt, tank, hat, beanie, tote). Products already in catalog.json are
+  hoodie, sweatshirt, jacket, tank, hat, beanie, tote). Products already in catalog.json are
   skipped, so the same list can be re-run any time to pick up where it left off.
   A product that fails doesn't stop the run; failures are listed at the end and in
   bulk_logs/.
@@ -72,7 +72,7 @@ os.chdir(HERE)
 CATALOG = HERE / "catalog.json"
 LOGS = HERE / "bulk_logs"
 API_SITES = ("ss-api", "sanmar-sdl")
-KINDS = ("tee", "longsleeve", "hoodie", "sweatshirt", "tank", "hat", "cap", "beanie", "tote")
+KINDS = ("tee", "longsleeve", "hoodie", "sweatshirt", "jacket", "tank", "hat", "cap", "beanie", "tote")
 PAUSE = 2.0          # seconds between products: be gentle with the vendors' image servers
 MB_PER_COLOR = 0.24  # front + back photo, measured on the current library
 

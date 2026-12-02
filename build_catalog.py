@@ -43,7 +43,7 @@ USAGE:
     One-time setup per computer: python3 fetch_prices.py setup. Pass --no-prices
     to skip. Never fatal either.
 
-    kind must be one of: tee, hoodie, sweatshirt, tank, cap, hat, beanie, tote
+    kind must be one of: tee, longsleeve, hoodie, sweatshirt, jacket, tank, cap, hat, beanie, tote
 
     The --crop-* flags are optional and default to 0 (no cropping). Each
     takes a fraction between 0 and 0.49 and trims that much off the given
@@ -1244,7 +1244,7 @@ def main():
     if len(args) < 2 or args[0] != "--site":
         print(f"Usage: python3 {sys.argv[0]} --site <site> <html_file> <brand> <style> <product_name> <kind> [catalog.json]")
         print(f"  site: {' | '.join(EXTRACTORS)}")
-        print("  kind: tee | hoodie | sweatshirt | tank | cap | hat | beanie | tote")
+        print("  kind: tee | longsleeve | hoodie | sweatshirt | jacket | tank | cap | hat | beanie | tote")
         sys.exit(1)
 
     site = args[1]
@@ -1366,7 +1366,7 @@ def main():
     # as the catalog path, silently writing a fresh one-product catalog
     # into a file named "sleeve" (really happened, twice). Re-join words
     # while that makes a known kind.
-    KNOWN_KINDS = ("tee", "longsleeve", "hoodie", "cap", "hat", "tote", "beanie", "sweatshirt", "tank")
+    KNOWN_KINDS = ("tee", "longsleeve", "hoodie", "cap", "hat", "tote", "beanie", "sweatshirt", "tank", "jacket")
     while kind not in KNOWN_KINDS and extra:
         joined = kind + re.sub(r"[^a-z]", "", extra[0].lower())
         if joined in KNOWN_KINDS:
@@ -1380,7 +1380,7 @@ def main():
                  f"in .json). Check the command -- an unquoted multi-word product name or kind "
                  f"shifts every argument after it.")
 
-    KNOWN_KINDS = ("tee", "longsleeve", "hoodie", "cap", "hat", "tote", "beanie", "sweatshirt", "tank")
+    KNOWN_KINDS = ("tee", "longsleeve", "hoodie", "cap", "hat", "tote", "beanie", "sweatshirt", "tank", "jacket")
     if kind not in KNOWN_KINDS:
         print(f"Warning: kind '{kind}' isn't one of the mockup tool's known categories ({'/'.join(KNOWN_KINDS)}).")
         print("The catalog entry will still be written and work fine -- this only means it'll get its own")

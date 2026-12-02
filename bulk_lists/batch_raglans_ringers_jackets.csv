@@ -1,0 +1,109 @@
+site,brand,style,name,kind,priority,note
+ss-api,MV Sport,26425,Men's Jackie Ringer T-Shirt,tee,,ringer
+ss-api,MV Sport,26424,Men's Clyde Ringer Tank Top,tank,,ringer
+sanmar-sdl,Port & Co,PC54R,Core Cotton Ringer Tee,tee,,ringer
+ss-api,Bella/Canvas,3200Y,Youth Three-Quarter Sleeve Baseball Tee,longsleeve,,baseball
+ss-api,Bella/Canvas,3200T,Toddler Three-Quarter Sleeve Baseball Tee,longsleeve,,baseball
+ss-api,Bella/Canvas,2000,Women's Baby Rib Raglan Three-Quarter Sleeve Tee,longsleeve,,raglan
+ss-api,Bella/Canvas,3201,Unisex Heather CVC Raglan Tee,tee,,raglan
+ss-api,Bella/Canvas,3000,Unisex Long Sleeve Jersey Baseball Tee,longsleeve,,baseball
+ss-api,Bella/Canvas,1201,Women's Micro Rib Raglan Baby Tee,tee,,raglan
+ss-api,Bella/Canvas,3901Y,Youth Sponge Fleece Raglan Sweatshirt,sweatshirt,,raglan
+ss-api,Next Level,3650,Unisex Cotton Raglan Tee,tee,,raglan
+ss-api,Gildan,5700,Heavy Cotton Raglan Three-Quarter Sleeve T-Shirt,longsleeve,,baseball
+ss-api,Jerzees,560RR,Premium Blend Three-Quarter Sleeve Raglan Baseball T-Shirt,longsleeve,,baseball
+ss-api,Jerzees,601RR,Unisex Triblend Three-Quarter Raglan Baseball T-Shirt,longsleeve,,baseball
+ss-api,Jerzees,96CR,Unisex Nublend Colorblocked Raglan Hooded Sweatshirt,hoodie,,raglan
+ss-api,LAT,3530,Women's Baseball Fine Jersey Three-Quarter Sleeve Tee,longsleeve,,baseball
+ss-api,LAT,6130,Youth Baseball Fine Jersey Three-Quarter Sleeve Tee,longsleeve,,baseball
+ss-api,Rabbit Skins,3330,Toddler Baseball Fine Jersey Three-Quarter Sleeve Tee,longsleeve,,baseball
+ss-api,Rabbit Skins,4430,Infant Baseball Fine Jersey Bodysuit,tee,,baseball
+ss-api,Champion,T137,Unisex Raglan Baseball T-Shirt,longsleeve,,baseball
+ss-api,American Apparel,2003CVC,Unisex CVC Raglan Tee,tee,,raglan
+ss-api,Augusta Sportswear,4420,Unisex Three-Quarter Raglan Sleeve Baseball Jersey,longsleeve,,baseball
+ss-api,Augusta Sportswear,4421,Youth Three-Quarter Sleeve Baseball Jersey,longsleeve,,baseball
+ss-api,Augusta Sportswear,423,Unisex Raglan Baseball Jersey,tee,,raglan
+sanmar-sdl,Port & Co,PC55RS,Core Blend 3/4-Sleeve Raglan Tee,longsleeve,,baseball
+ss-api,Independent Trading Co,PRM33SBP,Unisex Special Blend Raglan Hooded Sweatshirt,hoodie,,raglan
+ss-api,Independent Trading Co,IND40RP,Unisex Raglan Hooded Sweatshirt,hoodie,,raglan
+ss-api,Lane Seven,LS13004,French Terry Raglan Crewneck,sweatshirt,,raglan
+ss-api,J. America,8707,Men's Ripple Fleece Raglan Crewneck Sweatshirt,sweatshirt,,raglan
+ss-api,MV Sport,17116,Unisex Vintage Fleece Raglan Crewneck Sweatshirt,sweatshirt,,raglan
+sanmar-sdl,Carhartt,CT103828,Duck Detroit Jacket,jacket,,
+sanmar-sdl,Carhartt,CT104050,Washed Duck Active Jac,jacket,,
+sanmar-sdl,Carhartt,CT104053,Women's Washed Duck Active Jac,jacket,,
+sanmar-sdl,Carhartt,CT106677,Quilted-Flannel-Lined Duck Active Jac,jacket,,
+sanmar-sdl,Carhartt,CT106678,Thermal-Lined Duck Active Jac,jacket,,
+sanmar-sdl,Carhartt,CT106980,Full Swing Washed Duck Active Jac,jacket,,
+sanmar-sdl,Carhartt,CT106674,Duck Traditional Coat,jacket,,
+sanmar-sdl,Carhartt,CT104293,Sherpa-Lined Coat,jacket,,
+sanmar-sdl,Carhartt,CT102208,Gilliam Jacket,jacket,,
+sanmar-sdl,Carhartt,CT104314,Women's Gilliam Jacket,jacket,,
+sanmar-sdl,Carhartt,CT102286,Gilliam Vest,jacket,,vest
+sanmar-sdl,Carhartt,CT106543,Gilliam Insulated Hooded Jacket,jacket,,
+sanmar-sdl,Carhartt,CT106676,Duck Vest,jacket,,vest
+sanmar-sdl,Carhartt,CT104277,Sherpa-Lined Mock Neck Vest,jacket,,vest
+sanmar-sdl,Carhartt,CT105532,Rugged Flex Fleece-Lined Shirt Jac,jacket,,
+sanmar-sdl,Carhartt,CT102199,Crowley Soft Shell Jacket,jacket,,
+sanmar-sdl,Carhartt,CT106438,Rain Defender Soft Shell Jacket,jacket,,
+sanmar-sdl,Carhartt,CT107082,Montana Insulated Hooded Jacket,jacket,,
+sanmar-sdl,Carhartt,CT106432,Montana Rugged Flex Duck Jacket,jacket,,
+sanmar-sdl,Carhartt,CT105534,Super Dux Soft Shell Jacket,jacket,,
+ss-api,Dickies,LJ53,Men's Industrial Duck Jacket,jacket,,
+ss-api,Dickies,LC53,Men's Duck Chore Coat,jacket,,
+ss-api,Dickies,TJ55,Unisex Insulated Industrial Eisenhower Jacket,jacket,,
+ss-api,Dickies,JT78,Men's Unlined Industrial Eisenhower Jacket,jacket,,
+ss-api,Dickies,WJ40,Men's Work Jacket,jacket,,
+ss-api,Dickies,6124,Men's Diamond Quilted Jacket,jacket,,
+ss-api,Dickies,PH10,Men's Protect Hooded Jacket,jacket,,
+ss-api,Dickies,LJ60,Men's Insulated Colorblocked Jacket,jacket,,
+ss-api,DRI DUCK,5020,Men's Cheyenne Boulder Cloth Hooded Jacket,jacket,,
+ss-api,DRI DUCK,5028,Men's Maverick Boulder Cloth Jacket,jacket,,
+ss-api,DRI DUCK,5037,Men's Endeavor Canyon Cloth Canvas Jacket with Sherpa Lining,jacket,,
+ss-api,DRI DUCK,5089,Men's Horizon Boulder Cloth Canvas Jacket,jacket,,
+ss-api,DRI DUCK,5090,Men's Laredo Boulder Cloth Canvas Jacket,jacket,,
+ss-api,DRI DUCK,5091,Men's Rambler Boulder Cloth Jacket,jacket,,
+ss-api,DRI DUCK,5057,Men's Renegade Lifestyle Jacket,jacket,,
+ss-api,DRI DUCK,5066,Men's Sequoia StormShield Canvas Jacket,jacket,,
+ss-api,DRI DUCK,5068,Men's Trek Canyon Cloth Vest,jacket,,vest
+ss-api,DRI DUCK,5051,Men's Outrider Dura-Duck Canvas Jacket,jacket,,
+ss-api,DRI DUCK,5056,Men's Rogue Dura-Duck Canvas Bomber Jacket,jacket,,
+ss-api,DRI DUCK,5034,Men's Laramie Power Move Jacket,jacket,,
+ss-api,DRI DUCK,5325,Men's Field Jacket,jacket,,
+ss-api,DRI DUCK,5323,Men's Quantum Puffer Jacket,jacket,,
+ss-api,DRI DUCK,5350,Men's Motion Soft Shell Jacket,jacket,,
+ss-api,DRI DUCK,9416,Women's Motion Soft Shell Jacket,jacket,,
+ss-api,DRI DUCK,5318,Men's Summit Soft Shell Puffer Vest,jacket,,vest
+ss-api,Independent Trading Co,EXP550Z,Men's Insulated Canvas Workwear Jacket,jacket,,
+ss-api,Independent Trading Co,EXP560V,Men's Insulated Canvas Workwear Vest,jacket,,vest
+ss-api,Independent Trading Co,EXP52BMR,Unisex Lightweight Bomber Jacket,jacket,,
+ss-api,Independent Trading Co,EXP54LWZ,Men's Lightweight Windbreaker Full-Zip Jacket,jacket,,
+ss-api,Independent Trading Co,EXP99CNB,Men's Water-Resistant Windbreaker Coach's Jacket,jacket,,
+ss-api,Independent Trading Co,EXP100PFZ,Men's Puffer Jacket,jacket,,
+ss-api,Independent Trading Co,EXP200PFZ,Women's Puffer Jacket,jacket,,
+ss-api,Independent Trading Co,EXP120PFV,Men's Puffer Vest,jacket,,vest
+ss-api,Independent Trading Co,EXP94NAW,Men's Nylon Anorak,jacket,,
+ss-api,Champion,CO100,Unisex Bomber Jacket,jacket,,
+ss-api,Champion,CO126,Unisex Coach's Jacket,jacket,,
+ss-api,Champion,CO125,Unisex Full-Zip Anorak Jacket,jacket,,
+sanmar-sdl,Port Authority,J317,Core Soft Shell Jacket,jacket,,
+sanmar-sdl,Port Authority,J754,Challenger Jacket,jacket,,
+sanmar-sdl,Port Authority,JP56,Team Jacket,jacket,,
+sanmar-sdl,Port Authority,J333,Torrent Waterproof Jacket,jacket,,
+sanmar-sdl,Port Authority,J328,Charger Jacket,jacket,,
+sanmar-sdl,Port Authority,J790,Glacier Soft Shell Jacket,jacket,,
+sanmar-sdl,Port Authority,J7620,Denim Jacket,jacket,,
+sanmar-sdl,Port Authority,J850,Packable Puffy Jacket,jacket,,
+sanmar-sdl,Port Authority,J851,Packable Puffy Vest,jacket,,vest
+sanmar-sdl,Port Authority,J852,Puffer Jacket,jacket,,
+sanmar-sdl,Port Authority,J335,Hooded Core Soft Shell Jacket,jacket,,
+sanmar-sdl,Port Authority,J325,Core Soft Shell Vest,jacket,,vest
+sanmar-sdl,Port Authority,J854,C-FREE Brick Jacket,jacket,,
+sanmar-sdl,Sport-Tek,JST90,Tricot Track Jacket,jacket,,
+sanmar-sdl,Sport-Tek,JST70,Full-Zip Wind Jacket,jacket,,
+sanmar-sdl,Sport-Tek,JST73,Hooded Raglan Jacket,jacket,,
+sanmar-sdl,Sport-Tek,JST60,Colorblock Raglan Jacket,jacket,,
+sanmar-sdl,Sport-Tek,JST56,Waterproof Insulated Jacket,jacket,,
+sanmar-sdl,Sport-Tek,JST58,Insulated Varsity Jacket,jacket,,
+sanmar-sdl,Sport-Tek,JST82,Insulated Letterman Jacket,jacket,,
+sanmar-sdl,Sport-Tek,JST66,Packable Anorak,jacket,,

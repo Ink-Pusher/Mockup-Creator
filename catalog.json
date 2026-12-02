@@ -66740,6 +66740,52 @@
           "back": "catalog_images/dri-duck-5020/model_field-khaki_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dri-duck-5028",
+      "name": "Men's Maverick Boulder Cloth Jacket",
+      "brand": "DRI DUCK",
+      "style": "5028",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#252525",
+          "front": "catalog_images/dri-duck-5028/black_front.jpg",
+          "back": "catalog_images/dri-duck-5028/black_back.jpg"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#535256",
+          "front": "catalog_images/dri-duck-5028/charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5028/charcoal_back.jpg"
+        },
+        {
+          "name": "Field Khaki",
+          "hex": "#946e5b",
+          "front": "catalog_images/dri-duck-5028/field-khaki_front.jpg",
+          "back": "catalog_images/dri-duck-5028/field-khaki_back.jpg"
+        },
+        {
+          "name": "Tobacco",
+          "hex": "#61534a",
+          "front": "catalog_images/dri-duck-5028/tobacco_front.jpg",
+          "back": "catalog_images/dri-duck-5028/tobacco_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dri-duck-5028/model_black_front.jpg",
+          "back": "catalog_images/dri-duck-5028/model_black_back.jpg"
+        },
+        {
+          "color": "Field Khaki",
+          "front": "catalog_images/dri-duck-5028/model_field-khaki_front.jpg",
+          "back": "catalog_images/dri-duck-5028/model_field-khaki_back.jpg"
+        }
+      ]
     }
   ]
 }

@@ -2082,7 +2082,7 @@
           "front": "catalog_images/richardson-112/loden-black_front.jpg",
           "back": "catalog_images/richardson-112/loden-black_back.jpg",
           "hexes": [
-            "#656557",
+            "#666659",
             "#222123"
           ]
         },
@@ -3783,7 +3783,7 @@
           "front": "catalog_images/richardson-112re/loden-black_front.jpg",
           "back": "catalog_images/richardson-112re/loden-black_back.jpg",
           "hexes": [
-            "#656557",
+            "#666659",
             "#222123"
           ]
         },
@@ -3793,7 +3793,7 @@
           "front": "catalog_images/richardson-112re/loden-khaki_front.jpg",
           "back": "catalog_images/richardson-112re/loden-khaki_back.jpg",
           "hexes": [
-            "#656557",
+            "#666659",
             "#b7a585"
           ]
         },
@@ -10060,7 +10060,7 @@
           "front": "catalog_images/richardson-256/loden-amber-gold_front.jpg",
           "back": "catalog_images/richardson-256/loden-amber-gold_back.jpg",
           "hexes": [
-            "#656557",
+            "#666659",
             "#9c7942"
           ]
         },
@@ -32635,7 +32635,7 @@
           "front": "catalog_images/richardson-110/loden-black_front.jpg",
           "back": "catalog_images/richardson-110/loden-black_back.jpg",
           "hexes": [
-            "#656557",
+            "#666659",
             "#222123"
           ]
         },
@@ -32705,7 +32705,7 @@
           "back": "catalog_images/richardson-112wf/khaki-loden_back.jpg",
           "hexes": [
             "#b7a585",
-            "#656557"
+            "#666659"
           ]
         },
         {
@@ -59268,7 +59268,7 @@
           "front": "catalog_images/richardson-511/loden-black_front.jpg",
           "back": "catalog_images/richardson-511/loden-black_back.jpg",
           "hexes": [
-            "#656557",
+            "#666659",
             "#222123"
           ]
         },
@@ -63110,7 +63110,7 @@
           "hexes": [
             "#d5c6a7",
             "#4c3831",
-            "#656557"
+            "#666659"
           ]
         },
         {
@@ -63598,6 +63598,346 @@
         "trucker",
         "structured",
         "5-panel",
+        "snapback",
+        "cotton-twill",
+        "mesh"
+      ]
+    },
+    {
+      "id": "richardson-115",
+      "name": "Low Pro Trucker Cap",
+      "brand": "Richardson",
+      "style": "115",
+      "kind": "hat",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#f1f1f1",
+          "front": "catalog_images/richardson-115/white_front.jpg",
+          "back": "catalog_images/richardson-115/white_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#302c2d",
+          "front": "catalog_images/richardson-115/black_front.jpg",
+          "back": "catalog_images/richardson-115/black_back.jpg"
+        },
+        {
+          "name": "Aruba Blue/ Birch",
+          "hex": "#b2e3e2",
+          "front": "catalog_images/richardson-115/aruba-blue-birch_front.jpg",
+          "back": "catalog_images/richardson-115/aruba-blue-birch_back.jpg"
+        },
+        {
+          "name": "Black/ Charcoal",
+          "hex": "#272322",
+          "front": "catalog_images/richardson-115/black-charcoal_front.jpg",
+          "back": "catalog_images/richardson-115/black-charcoal_back.jpg",
+          "hexes": [
+            "#222123",
+            "#4c4b4c"
+          ]
+        },
+        {
+          "name": "Black/ Neon Pink",
+          "hex": "#202020",
+          "front": "catalog_images/richardson-115/black-neon-pink_front.jpg",
+          "back": "catalog_images/richardson-115/black-neon-pink_back.jpg",
+          "hexes": [
+            "#222123",
+            "#fb6491"
+          ]
+        },
+        {
+          "name": "Black/ White",
+          "hex": "#1c1819",
+          "front": "catalog_images/richardson-115/black-white_front.jpg",
+          "back": "catalog_images/richardson-115/black-white_back.jpg",
+          "hexes": [
+            "#222123",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "Brown/ Khaki",
+          "hex": "#4e4037",
+          "front": "catalog_images/richardson-115/brown-khaki_front.jpg",
+          "back": "catalog_images/richardson-115/brown-khaki_back.jpg",
+          "hexes": [
+            "#4c3831",
+            "#b7a585"
+          ]
+        },
+        {
+          "name": "Carmel/ Birch",
+          "hex": "#8c5421",
+          "front": "catalog_images/richardson-115/carmel-birch_front.jpg",
+          "back": "catalog_images/richardson-115/carmel-birch_back.jpg"
+        },
+        {
+          "name": "Carmel/ Black",
+          "hex": "#8c5421",
+          "front": "catalog_images/richardson-115/carmel-black_front.jpg",
+          "back": "catalog_images/richardson-115/carmel-black_back.jpg"
+        },
+        {
+          "name": "Charcoal/ Black",
+          "hex": "#4e4f51",
+          "front": "catalog_images/richardson-115/charcoal-black_front.jpg",
+          "back": "catalog_images/richardson-115/charcoal-black_back.jpg",
+          "hexes": [
+            "#4c4b4c",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Charcoal/ Red",
+          "hex": "#46454a",
+          "front": "catalog_images/richardson-115/charcoal-red_front.jpg",
+          "back": "catalog_images/richardson-115/charcoal-red_back.jpg",
+          "hexes": [
+            "#4c4b4c",
+            "#b7182e"
+          ]
+        },
+        {
+          "name": "Charcoal/ White",
+          "hex": "#47474a",
+          "front": "catalog_images/richardson-115/charcoal-white_front.jpg",
+          "back": "catalog_images/richardson-115/charcoal-white_back.jpg",
+          "hexes": [
+            "#4c4b4c",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "Chocolate Chip/ Birch",
+          "hex": "#4f4539",
+          "front": "catalog_images/richardson-115/chocolate-chip-birch_front.jpg",
+          "back": "catalog_images/richardson-115/chocolate-chip-birch_back.jpg"
+        },
+        {
+          "name": "Chocolate Chip/ Grey Brown",
+          "hex": "#625541",
+          "front": "catalog_images/richardson-115/chocolate-chip-grey-brown_front.jpg",
+          "back": "catalog_images/richardson-115/chocolate-chip-grey-brown_back.jpg"
+        },
+        {
+          "name": "Cream/ Loden Green/ Dark Orange",
+          "hex": "#e0ceae",
+          "front": "catalog_images/richardson-115/cream-loden-green-dark-orange_front.jpg",
+          "back": "catalog_images/richardson-115/cream-loden-green-dark-orange_back.jpg"
+        },
+        {
+          "name": "Cyan/ Black",
+          "hex": "#099cbe",
+          "front": "catalog_images/richardson-115/cyan-black_front.jpg",
+          "back": "catalog_images/richardson-115/cyan-black_back.jpg"
+        },
+        {
+          "name": "Dark Loden/ Jaffa Orange",
+          "hex": "#493d2c",
+          "front": "catalog_images/richardson-115/dark-loden-jaffa-orange_front.jpg",
+          "back": "catalog_images/richardson-115/dark-loden-jaffa-orange_back.jpg"
+        },
+        {
+          "name": "Dark Orange/ Birch/ Patriot Blue",
+          "hex": "#8e401d",
+          "front": "catalog_images/richardson-115/dark-orange-birch-patriot-blue_front.jpg",
+          "back": "catalog_images/richardson-115/dark-orange-birch-patriot-blue_back.jpg"
+        },
+        {
+          "name": "Heather Dark Green/ Silver",
+          "hex": "#44655a",
+          "front": "catalog_images/richardson-115/heather-dark-green-silver_front.jpg",
+          "back": "catalog_images/richardson-115/heather-dark-green-silver_back.jpg"
+        },
+        {
+          "name": "Heather Grey/ Birch/ Amber Gold",
+          "hex": "#8c8e91",
+          "front": "catalog_images/richardson-115/heather-grey-birch-amber-gold_front.jpg",
+          "back": "catalog_images/richardson-115/heather-grey-birch-amber-gold_back.jpg",
+          "hexes": [
+            "#b4b2b3",
+            "#d5c6a7",
+            "#9c7942"
+          ]
+        },
+        {
+          "name": "Heather Grey/ Birch/ Army",
+          "hex": "#778389",
+          "front": "catalog_images/richardson-115/heather-grey-birch-army_front.jpg",
+          "back": "catalog_images/richardson-115/heather-grey-birch-army_back.jpg",
+          "hexes": [
+            "#b4b2b3",
+            "#d5c6a7",
+            "#4e4e36"
+          ]
+        },
+        {
+          "name": "Heather Grey/ Birch/ Cardinal",
+          "hex": "#868c94",
+          "front": "catalog_images/richardson-115/heather-grey-birch-cardinal_front.jpg",
+          "back": "catalog_images/richardson-115/heather-grey-birch-cardinal_back.jpg",
+          "hexes": [
+            "#b4b2b3",
+            "#d5c6a7",
+            "#7e1d31"
+          ]
+        },
+        {
+          "name": "Heather Grey/ Dark Charcoal",
+          "hex": "#98999c",
+          "front": "catalog_images/richardson-115/heather-grey-dark-charcoal_front.jpg",
+          "back": "catalog_images/richardson-115/heather-grey-dark-charcoal_back.jpg"
+        },
+        {
+          "name": "Heather Navy/ Light Grey",
+          "hex": "#47495b",
+          "front": "catalog_images/richardson-115/heather-navy-light-grey_front.jpg",
+          "back": "catalog_images/richardson-115/heather-navy-light-grey_back.jpg",
+          "hexes": [
+            "#3f4858",
+            "#aca8a6"
+          ]
+        },
+        {
+          "name": "Heather Red/ Light Grey",
+          "hex": "#e03042",
+          "front": "catalog_images/richardson-115/heather-red-light-grey_front.jpg",
+          "back": "catalog_images/richardson-115/heather-red-light-grey_back.jpg",
+          "hexes": [
+            "#d2424d",
+            "#aca8a6"
+          ]
+        },
+        {
+          "name": "Heather Royal/ Light Grey",
+          "hex": "#2b5b95",
+          "front": "catalog_images/richardson-115/heather-royal-light-grey_front.jpg",
+          "back": "catalog_images/richardson-115/heather-royal-light-grey_back.jpg",
+          "hexes": [
+            "#456eb3",
+            "#aca8a6"
+          ]
+        },
+        {
+          "name": "Hot Pink/ Black",
+          "hex": "#de7094",
+          "front": "catalog_images/richardson-115/hot-pink-black_front.jpg",
+          "back": "catalog_images/richardson-115/hot-pink-black_back.jpg",
+          "hexes": [
+            "#f4698d",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Lilac/ Birch",
+          "hex": "#c4b9d8",
+          "front": "catalog_images/richardson-115/lilac-birch_front.jpg",
+          "back": "catalog_images/richardson-115/lilac-birch_back.jpg",
+          "hexes": [
+            "#e2c4d2",
+            "#d5c6a7"
+          ]
+        },
+        {
+          "name": "Loden",
+          "hex": "#7a7d6a",
+          "front": "catalog_images/richardson-115/loden_front.jpg",
+          "back": "catalog_images/richardson-115/loden_back.jpg"
+        },
+        {
+          "name": "Loden Green/ Black",
+          "hex": "#7a7d6a",
+          "front": "catalog_images/richardson-115/loden-green-black_front.jpg",
+          "back": "catalog_images/richardson-115/loden-green-black_back.jpg",
+          "hexes": [
+            "#696b56",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Navy",
+          "hex": "#1a2132",
+          "front": "catalog_images/richardson-115/navy_front.jpg",
+          "back": "catalog_images/richardson-115/navy_back.jpg"
+        },
+        {
+          "name": "Navy/ Khaki",
+          "hex": "#1a2133",
+          "front": "catalog_images/richardson-115/navy-khaki_front.jpg",
+          "back": "catalog_images/richardson-115/navy-khaki_back.jpg",
+          "hexes": [
+            "#263041",
+            "#b7a585"
+          ]
+        },
+        {
+          "name": "Navy/ White",
+          "hex": "#101b2d",
+          "front": "catalog_images/richardson-115/navy-white_front.jpg",
+          "back": "catalog_images/richardson-115/navy-white_back.jpg",
+          "hexes": [
+            "#263041",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "Patina Green/ Birch",
+          "hex": "#d0e7c4",
+          "front": "catalog_images/richardson-115/patina-green-birch_front.jpg",
+          "back": "catalog_images/richardson-115/patina-green-birch_back.jpg"
+        },
+        {
+          "name": "Red/ White",
+          "hex": "#d2162f",
+          "front": "catalog_images/richardson-115/red-white_front.jpg",
+          "back": "catalog_images/richardson-115/red-white_back.jpg",
+          "hexes": [
+            "#b7182e",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "Royal/ White",
+          "hex": "#184487",
+          "front": "catalog_images/richardson-115/royal-white_front.jpg",
+          "back": "catalog_images/richardson-115/royal-white_back.jpg",
+          "hexes": [
+            "#27569b",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "Smoke Blue/ Aluminum",
+          "hex": "#8babaa",
+          "front": "catalog_images/richardson-115/smoke-blue-aluminum_front.jpg",
+          "back": "catalog_images/richardson-115/smoke-blue-aluminum_back.jpg"
+        },
+        {
+          "name": "Tan/ Loden/ Brown",
+          "hex": "#d2c6b4",
+          "front": "catalog_images/richardson-115/tan-loden-brown_front.jpg",
+          "back": "catalog_images/richardson-115/tan-loden-brown_back.jpg",
+          "hexes": [
+            "#bfa890",
+            "#666659",
+            "#4c3831"
+          ]
+        },
+        {
+          "name": "White/ Blue Hawaiin/ Pale Orange",
+          "hex": "#efeff5",
+          "front": "catalog_images/richardson-115/white-blue-hawaiin-pale-orange_front.jpg",
+          "back": "catalog_images/richardson-115/white-blue-hawaiin-pale-orange_back.jpg"
+        }
+      ],
+      "hatTags": [
+        "trucker",
+        "structured",
+        "6-panel",
         "snapback",
         "cotton-twill",
         "mesh"

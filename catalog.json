@@ -65843,6 +65843,40 @@
           "back": "catalog_images/carhartt-ct106678/model_carhartt-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct106980",
+      "name": "Full Swing Washed Duck Active Jac",
+      "brand": "Carhartt",
+      "style": "CT106980",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Red Duck Brown",
+          "hex": "#6a4329",
+          "front": "catalog_images/carhartt-ct106980/red-duck-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct106980/red-duck-brown_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#222322",
+          "front": "catalog_images/carhartt-ct106980/black_front.jpg",
+          "back": "catalog_images/carhartt-ct106980/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct106980/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct106980/model_black_back.jpg"
+        },
+        {
+          "color": "Red Duck Brown",
+          "front": "catalog_images/carhartt-ct106980/model_red-duck-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct106980/model_red-duck-brown_back.jpg"
+        }
+      ]
     }
   ]
 }

@@ -64050,6 +64050,66 @@
           "back": "catalog_images/bella-canvas-3201/model_deep-heather_back.jpg"
         }
       ]
+    },
+    {
+      "id": "bella-canvas-3000",
+      "name": "Unisex Long Sleeve Jersey Baseball Tee",
+      "brand": "Bella/Canvas",
+      "style": "3000",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Deep Heather/Black",
+          "hex": "#827e7d",
+          "front": "catalog_images/bella-canvas-3000/deep-heather-black_front.jpg",
+          "back": "catalog_images/bella-canvas-3000/deep-heather-black_back.jpg",
+          "hexes": [
+            "#787778",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Deep Heather/Cardinal",
+          "hex": "#736f6f",
+          "front": "catalog_images/bella-canvas-3000/deep-heather-cardinal_front.jpg",
+          "back": "catalog_images/bella-canvas-3000/deep-heather-cardinal_back.jpg",
+          "hexes": [
+            "#787778",
+            "#7e1d31"
+          ]
+        },
+        {
+          "name": "Heather Navy/Midnight",
+          "hex": "#344059",
+          "front": "catalog_images/bella-canvas-3000/heather-navy-midnight_front.jpg",
+          "back": "catalog_images/bella-canvas-3000/heather-navy-midnight_back.jpg",
+          "hexes": [
+            "#414a59",
+            "#32313e"
+          ]
+        },
+        {
+          "name": "White/Black",
+          "hex": "#e7e5ea",
+          "front": "catalog_images/bella-canvas-3000/white-black_front.jpg",
+          "back": "catalog_images/bella-canvas-3000/white-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/Navy",
+          "hex": "#eae6e9",
+          "front": "catalog_images/bella-canvas-3000/white-navy_front.jpg",
+          "back": "catalog_images/bella-canvas-3000/white-navy_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#263041"
+          ]
+        }
+      ]
     }
   ]
 }

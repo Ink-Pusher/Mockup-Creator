@@ -67694,6 +67694,29 @@
           "back": "catalog_images/independent-trading-co-exp200pfz/model_black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "independent-trading-co-exp120pfv",
+      "name": "Men's Puffer Vest",
+      "brand": "Independent Trading Co",
+      "style": "EXP120PFV",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#383339",
+          "front": "catalog_images/independent-trading-co-exp120pfv/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp120pfv/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-exp120pfv/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp120pfv/model_black_back.jpg"
+        }
+      ]
     }
   ]
 }

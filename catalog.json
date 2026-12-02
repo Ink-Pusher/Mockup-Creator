@@ -67195,6 +67195,29 @@
           "back": "catalog_images/dri-duck-5325/model_olive_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dri-duck-5323",
+      "name": "Men's Quantum Puffer Jacket",
+      "brand": "DRI DUCK",
+      "style": "5323",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#44474b",
+          "front": "catalog_images/dri-duck-5323/graphite_front.jpg",
+          "back": "catalog_images/dri-duck-5323/graphite_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Graphite",
+          "front": "catalog_images/dri-duck-5323/model_graphite_front.jpg",
+          "back": "catalog_images/dri-duck-5323/model_graphite_back.jpg"
+        }
+      ]
     }
   ]
 }

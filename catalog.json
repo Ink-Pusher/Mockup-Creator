@@ -64110,6 +64110,41 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bella-canvas-3901y",
+      "name": "Youth Sponge Fleece Raglan Sweatshirt",
+      "brand": "Bella/Canvas",
+      "style": "3901Y",
+      "kind": "sweatshirt",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Athletic Heather",
+          "hex": "#c4c3c8",
+          "front": "catalog_images/bella-canvas-3901y/athletic-heather_front.jpg",
+          "back": "catalog_images/bella-canvas-3901y/athletic-heather_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#1e1e20",
+          "front": "catalog_images/bella-canvas-3901y/black_front.jpg",
+          "back": "catalog_images/bella-canvas-3901y/black_back.jpg"
+        },
+        {
+          "name": "Mauve",
+          "hex": "#c17c7e",
+          "front": "catalog_images/bella-canvas-3901y/mauve_front.jpg",
+          "back": "catalog_images/bella-canvas-3901y/mauve_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Mauve",
+          "front": "catalog_images/bella-canvas-3901y/model_mauve_front.jpg",
+          "back": "catalog_images/bella-canvas-3901y/model_mauve_back.jpg"
+        }
+      ]
     }
   ]
 }

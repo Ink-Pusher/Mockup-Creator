@@ -65643,6 +65643,40 @@
           "back": "catalog_images/mv-sport-17116/vintage-orange_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct103828",
+      "name": "Duck Detroit Jacket",
+      "brand": "Carhartt",
+      "style": "CT103828",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#232323",
+          "front": "catalog_images/carhartt-ct103828/black_front.jpg",
+          "back": "catalog_images/carhartt-ct103828/black_back.jpg"
+        },
+        {
+          "name": "Carhartt Brown",
+          "hex": "#8c5833",
+          "front": "catalog_images/carhartt-ct103828/carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct103828/carhartt-brown_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct103828/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct103828/model_black_back.jpg"
+        },
+        {
+          "color": "Carhartt Brown",
+          "front": "catalog_images/carhartt-ct103828/model_carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct103828/model_carhartt-brown_back.jpg"
+        }
+      ]
     }
   ]
 }

@@ -31612,7 +31612,7 @@
           "hex": "#565859",
           "front": "catalog_images/port-authority-c979/deep-black-gusty-grey-storm-grey_front.jpg",
           "hexes": [
-            "#282828",
+            "#262626",
             "#9a9d9a",
             "#565959"
           ]
@@ -31622,7 +31622,7 @@
           "hex": "#451820",
           "front": "catalog_images/port-authority-c979/deep-black-rich-red-charcoal-heather_front.jpg",
           "hexes": [
-            "#282828",
+            "#262626",
             "#93212b",
             "#3e3e42"
           ]
@@ -31632,7 +31632,7 @@
           "hex": "#18315a",
           "front": "catalog_images/port-authority-c979/deep-black-true-royal-storm-grey_front.jpg",
           "hexes": [
-            "#282828",
+            "#262626",
             "#1a4999",
             "#565959"
           ]
@@ -31713,7 +31713,7 @@
           "front": "catalog_images/port-authority-c991/deep-black-gusty-grey-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/deep-black-gusty-grey-marshmallow_back.jpg",
           "hexes": [
-            "#282828",
+            "#262626",
             "#9a9d9a",
             "#f1f1e9"
           ]
@@ -31724,7 +31724,7 @@
           "front": "catalog_images/port-authority-c991/deep-black-rich-red-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/deep-black-rich-red-marshmallow_back.jpg",
           "hexes": [
-            "#282828",
+            "#262626",
             "#93212b",
             "#f1f1e9"
           ]
@@ -68427,6 +68427,46 @@
           "color": "Cobalt Blue",
           "front": "catalog_images/port-authority-j851/model_cobalt-blue_front.jpg",
           "back": "catalog_images/port-authority-j851/model_cobalt-blue_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "port-authority-j852",
+      "name": "Puffer Jacket",
+      "brand": "Port Authority",
+      "style": "J852",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Dusk Blue",
+          "hex": "#647386",
+          "front": "catalog_images/port-authority-j852/dusk-blue_front.jpg",
+          "back": "catalog_images/port-authority-j852/dusk-blue_back.jpg"
+        },
+        {
+          "name": "Shadow Grey",
+          "hex": "#6d6d65",
+          "front": "catalog_images/port-authority-j852/shadow-grey_front.jpg",
+          "back": "catalog_images/port-authority-j852/shadow-grey_back.jpg"
+        },
+        {
+          "name": "Deep Black",
+          "hex": "#252525",
+          "front": "catalog_images/port-authority-j852/deep-black_front.jpg",
+          "back": "catalog_images/port-authority-j852/deep-black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Deep Black",
+          "front": "catalog_images/port-authority-j852/model_deep-black_front.jpg",
+          "back": "catalog_images/port-authority-j852/model_deep-black_back.jpg"
+        },
+        {
+          "color": "Dusk Blue",
+          "front": "catalog_images/port-authority-j852/model_dusk-blue_front.jpg",
+          "back": "catalog_images/port-authority-j852/model_dusk-blue_back.jpg"
         }
       ]
     }

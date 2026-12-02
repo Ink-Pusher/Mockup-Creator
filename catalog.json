@@ -17698,7 +17698,7 @@
           "back": "catalog_images/next-level-3604/natural-forest-green_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#264334"
+            "#254334"
           ]
         },
         {
@@ -31619,7 +31619,7 @@
           "front": "catalog_images/port-authority-c979/deep-black-rich-red-charcoal-heather_front.jpg",
           "hexes": [
             "#252525",
-            "#91242b",
+            "#93212b",
             "#3e3e42"
           ]
         },
@@ -31721,7 +31721,7 @@
           "back": "catalog_images/port-authority-c991/deep-black-rich-red-marshmallow_back.jpg",
           "hexes": [
             "#252525",
-            "#91242b",
+            "#93212b",
             "#f1f1e9"
           ]
         },
@@ -33636,7 +33636,7 @@
           "hexes": [
             "#b4b2b3",
             "#4c4a4c",
-            "#264334"
+            "#254334"
           ]
         },
         {
@@ -49063,7 +49063,7 @@
           "front": "catalog_images/port-co-pc54r/heather-navy-navy_front.jpg",
           "back": "catalog_images/port-co-pc54r/heather-navy-navy_back.jpg",
           "hexes": [
-            "#414a59",
+            "#3f4858",
             "#263040"
           ]
         },
@@ -63601,7 +63601,7 @@
           "front": "catalog_images/richardson-115/heather-navy-light-grey_front.jpg",
           "back": "catalog_images/richardson-115/heather-navy-light-grey_back.jpg",
           "hexes": [
-            "#414a59",
+            "#3f4858",
             "#aca8a6"
           ]
         },
@@ -63868,7 +63868,7 @@
           "front": "catalog_images/mv-sport-26424/navy-heather-vintage-white_front.jpg",
           "back": "catalog_images/mv-sport-26424/navy-heather-vintage-white_back.jpg",
           "hexes": [
-            "#414a59",
+            "#3f4858",
             "#e8e5e0"
           ]
         }
@@ -64097,7 +64097,7 @@
           "front": "catalog_images/bella-canvas-3000/heather-navy-midnight_front.jpg",
           "back": "catalog_images/bella-canvas-3000/heather-navy-midnight_back.jpg",
           "hexes": [
-            "#414a59",
+            "#3f4858",
             "#32313e"
           ]
         },
@@ -64192,7 +64192,7 @@
           "front": "catalog_images/next-level-3650/forest-green-natural_front.jpg",
           "back": "catalog_images/next-level-3650/forest-green-natural_back.jpg",
           "hexes": [
-            "#264334",
+            "#254334",
             "#eae3d5"
           ]
         },
@@ -67893,6 +67893,94 @@
           "color": "Graphite",
           "front": "catalog_images/champion-co125/model_graphite_front.jpg",
           "back": "catalog_images/champion-co125/model_graphite_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "port-authority-j317",
+      "name": "Core Soft Shell Jacket",
+      "brand": "Port Authority",
+      "style": "J317",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#181c1d",
+          "front": "catalog_images/port-authority-j317/black_front.jpg",
+          "back": "catalog_images/port-authority-j317/black_back.jpg"
+        },
+        {
+          "name": "Battleship Grey",
+          "hex": "#494a4e",
+          "front": "catalog_images/port-authority-j317/battleship-grey_front.jpg",
+          "back": "catalog_images/port-authority-j317/battleship-grey_back.jpg"
+        },
+        {
+          "name": "Dress Blue Navy",
+          "hex": "#1a2f40",
+          "front": "catalog_images/port-authority-j317/dress-blue-navy_front.jpg",
+          "back": "catalog_images/port-authority-j317/dress-blue-navy_back.jpg"
+        },
+        {
+          "name": "Deep Smoke",
+          "hex": "#4e5253",
+          "front": "catalog_images/port-authority-j317/deep-smoke_front.jpg",
+          "back": "catalog_images/port-authority-j317/deep-smoke_back.jpg"
+        },
+        {
+          "name": "Forest Green",
+          "hex": "#254425",
+          "front": "catalog_images/port-authority-j317/forest-green_front.jpg",
+          "back": "catalog_images/port-authority-j317/forest-green_back.jpg"
+        },
+        {
+          "name": "Maroon",
+          "hex": "#502127",
+          "front": "catalog_images/port-authority-j317/maroon_front.jpg",
+          "back": "catalog_images/port-authority-j317/maroon_back.jpg"
+        },
+        {
+          "name": "Rich Red",
+          "hex": "#94162b",
+          "front": "catalog_images/port-authority-j317/rich-red_front.jpg",
+          "back": "catalog_images/port-authority-j317/rich-red_back.jpg"
+        },
+        {
+          "name": "True Royal",
+          "hex": "#22427b",
+          "front": "catalog_images/port-authority-j317/true-royal_front.jpg",
+          "back": "catalog_images/port-authority-j317/true-royal_back.jpg"
+        },
+        {
+          "name": "Black Charcoal Heather",
+          "hex": "#363a3b",
+          "front": "catalog_images/port-authority-j317/black-charcoal-heather_front.jpg",
+          "back": "catalog_images/port-authority-j317/black-charcoal-heather_back.jpg"
+        },
+        {
+          "name": "Navy Heather",
+          "hex": "#2e404c",
+          "front": "catalog_images/port-authority-j317/navy-heather_front.jpg",
+          "back": "catalog_images/port-authority-j317/navy-heather_back.jpg"
+        },
+        {
+          "name": "Pearl Grey Heather",
+          "hex": "#5a5e5d",
+          "front": "catalog_images/port-authority-j317/pearl-grey-heather_front.jpg",
+          "back": "catalog_images/port-authority-j317/pearl-grey-heather_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/port-authority-j317/model_black_front.jpg",
+          "back": "catalog_images/port-authority-j317/model_black_back.jpg"
+        },
+        {
+          "color": "Deep Smoke",
+          "front": "catalog_images/port-authority-j317/model_deep-smoke_front.jpg",
+          "back": "catalog_images/port-authority-j317/model_deep-smoke_back.jpg"
         }
       ]
     }

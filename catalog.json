@@ -67648,6 +67648,29 @@
           "back": "catalog_images/independent-trading-co-exp99cnb/model_black-black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "independent-trading-co-exp100pfz",
+      "name": "Men's Puffer Jacket",
+      "brand": "Independent Trading Co",
+      "style": "EXP100PFZ",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#3f3a40",
+          "front": "catalog_images/independent-trading-co-exp100pfz/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp100pfz/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-exp100pfz/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp100pfz/model_black_back.jpg"
+        }
+      ]
     }
   ]
 }

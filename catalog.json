@@ -63571,7 +63571,7 @@
           "hexes": [
             "#b4b2b3",
             "#d5c6a7",
-            "#4f4e37"
+            "#4f4e38"
           ]
         },
         {
@@ -67400,6 +67400,46 @@
           "color": "Saddle",
           "front": "catalog_images/independent-trading-co-exp560v/model_saddle_front.jpg",
           "back": "catalog_images/independent-trading-co-exp560v/model_saddle_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "independent-trading-co-exp52bmr",
+      "name": "Unisex Lightweight Bomber Jacket",
+      "brand": "Independent Trading Co",
+      "style": "EXP52BMR",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Army",
+          "hex": "#86836f",
+          "front": "catalog_images/independent-trading-co-exp52bmr/army_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp52bmr/army_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#3b3a3f",
+          "front": "catalog_images/independent-trading-co-exp52bmr/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp52bmr/black_back.jpg"
+        },
+        {
+          "name": "Black/White Stripe",
+          "hex": "#252326",
+          "front": "catalog_images/independent-trading-co-exp52bmr/black-white-stripe_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp52bmr/black-white-stripe_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-exp52bmr/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp52bmr/model_black_back.jpg"
+        },
+        {
+          "color": "Army",
+          "front": "catalog_images/independent-trading-co-exp52bmr/model_army_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp52bmr/model_army_back.jpg"
         }
       ]
     }

@@ -65757,6 +65757,52 @@
           "back": "catalog_images/carhartt-ct104053/model_carhartt-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct106677",
+      "name": "Quilted-Flannel-Lined Duck Active Jac",
+      "brand": "Carhartt",
+      "style": "CT106677",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#222423",
+          "front": "catalog_images/carhartt-ct106677/black_front.jpg",
+          "back": "catalog_images/carhartt-ct106677/black_back.jpg"
+        },
+        {
+          "name": "Carhartt Brown",
+          "hex": "#916339",
+          "front": "catalog_images/carhartt-ct106677/carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct106677/carhartt-brown_back.jpg"
+        },
+        {
+          "name": "Dark Navy",
+          "hex": "#1d282d",
+          "front": "catalog_images/carhartt-ct106677/dark-navy_front.jpg",
+          "back": "catalog_images/carhartt-ct106677/dark-navy_back.jpg"
+        },
+        {
+          "name": "Gravel",
+          "hex": "#535553",
+          "front": "catalog_images/carhartt-ct106677/gravel_front.jpg",
+          "back": "catalog_images/carhartt-ct106677/gravel_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct106677/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct106677/model_black_back.jpg"
+        },
+        {
+          "color": "Carhartt Brown",
+          "front": "catalog_images/carhartt-ct106677/model_carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct106677/model_carhartt-brown_back.jpg"
+        }
+      ]
     }
   ]
 }

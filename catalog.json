@@ -63861,6 +63861,53 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bella-canvas-3200y",
+      "name": "Youth Three-Quarter Sleeve Baseball Tee",
+      "brand": "Bella/Canvas",
+      "style": "3200Y",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White/Black",
+          "hex": "#ecebf0",
+          "front": "catalog_images/bella-canvas-3200y/white-black_front.jpg",
+          "back": "catalog_images/bella-canvas-3200y/white-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/Denim",
+          "hex": "#e9e8ee",
+          "front": "catalog_images/bella-canvas-3200y/white-denim_front.jpg",
+          "back": "catalog_images/bella-canvas-3200y/white-denim_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#4d5e70"
+          ]
+        },
+        {
+          "name": "White/Heather Peach",
+          "hex": "#f0eff3",
+          "front": "catalog_images/bella-canvas-3200y/white-heather-peach_front.jpg",
+          "back": "catalog_images/bella-canvas-3200y/white-heather-peach_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#eac4af"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "White/Heather Peach",
+          "front": "catalog_images/bella-canvas-3200y/model_white-heather-peach_front.jpg",
+          "back": "catalog_images/bella-canvas-3200y/model_white-heather-peach_back.jpg"
+        }
+      ]
     }
   ]
 }

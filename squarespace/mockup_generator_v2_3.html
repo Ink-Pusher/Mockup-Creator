@@ -185,19 +185,19 @@
 
   /* ---------- Product picker ---------- */
   .category-tabs{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:20px;
   }
   .category-tab{
     background:var(--paper);border:2px solid var(--outline);border-radius:14px;
-    padding:24px 12px;text-align:center;cursor:pointer;
+    padding:18px 10px;text-align:center;cursor:pointer;
     display:flex;align-items:center;justify-content:center;min-height:32px;
-    box-shadow:4px 4px 0 rgba(0,0,0,0.10);
+    box-shadow:4px 4px 0 #0d0d0d;
     transition:box-shadow .12s, transform .12s;
     font-family:inherit;color:var(--ink);
   }
-  .category-tab:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 rgba(0,0,0,0.14);}
-  .category-tab.active{box-shadow:4px 4px 0 var(--mint-deep);background:var(--mint);color:#0d0d0d;}
-  .category-tab .cname{font-weight:800;font-size:17px;line-height:1.2;}
+  .category-tab:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 #0d0d0d;}
+  .category-tab.active{box-shadow:4px 4px 0 #0d0d0d;background:var(--mint);color:#0d0d0d;}
+  .category-tab .cname{font-weight:800;font-size:16px;line-height:1.2;}
 
   .product-grid{
     display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:14px;
@@ -205,8 +205,19 @@
        now shows all of them (see MAX_POPULAR_CARDS/renderProductCards),
        scrollable past a couple of rows instead of being cut off --
        same pattern as the color swatch grid below. */
-    max-height:520px;overflow-y:auto;padding-right:6px;
+    padding-right:6px;
   }
+  /* "View all" (every product in the category, not just popular picks): long, so it scrolls */
+  .product-grid.is-all{max-height:640px;overflow-y:auto;}
+  .grid-more{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:-2px 0 18px;font-size:13px;color:var(--grey);}
+  .grid-more b{color:var(--ink);}
+  .grid-more-btn{
+    display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;
+    border:2px solid #0d0d0d;background:#fff;color:#0d0d0d;font:800 13px/1 inherit;font-family:inherit;
+    cursor:pointer;box-shadow:3px 3px 0 #0d0d0d;transition:transform .12s,box-shadow .12s;
+  }
+  .grid-more-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #0d0d0d;}
+  .grid-more-btn svg{flex-shrink:0;}
   .product-grid::-webkit-scrollbar{width:8px;}
   .product-grid::-webkit-scrollbar-track{background:var(--paper-2);border-radius:4px;}
   .product-grid::-webkit-scrollbar-thumb{background:var(--scrollbar-thumb);border-radius:4px;}
@@ -718,7 +729,13 @@
     flex:0 0 auto;
   }
   body.mobile-layout .mobile-layout-banner.mobile{display:flex;}
-  body:not(.mobile-layout) .mobile-layout-banner.desktop{display:flex;}
+  /* desktop: just a small "Mobile view" link at the right of the title row */
+  .layout-switch{
+    display:none;align-items:center;gap:6px;border:none;background:none;padding:6px 2px;
+    color:var(--grey);font:700 12px/1 inherit;font-family:inherit;cursor:pointer;
+  }
+  .layout-switch:hover{color:var(--ink);text-decoration:underline;}
+  body:not(.mobile-layout) .layout-switch{display:inline-flex;}
 
   .side{
     background:var(--paper);border:2px solid var(--outline);border-radius:16px;padding:16px;
@@ -993,16 +1010,15 @@
     <span>Simplified mobile view -- this tool works best on a desktop or larger screen</span>
     <button id="switchToDesktopBtn">Use full desktop layout</button>
   </div>
-  <div class="mobile-layout-banner desktop" id="desktopLayoutBanner">
-    <span>Desktop layout</span>
-    <button id="switchToMobileBtn">Switch to mobile view</button>
-  </div>
-
   <div class="toprow">
     <div class="brand-header">
       <img id="headerLogo" alt="Ink Pusher Print Co." />
       <h1>Mockup Studio</h1>
     </div>
+    <button type="button" class="layout-switch" id="switchToMobileBtn" title="Switch to the simplified mobile layout">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+      Mobile view
+    </button>
   </div>
 
   <div class="step-label">
@@ -1014,6 +1030,7 @@
   <div class="category-filters" id="categoryFilters"></div>
   <div class="mega-panel" id="brandFilterPanel"></div>
   <div class="product-grid" id="productGrid"></div>
+  <div class="grid-more" id="gridMore"></div>
   <div class="catalog-row">
     <label>Browse full catalog</label>
     <div class="catalog-mega-wrap">
@@ -1383,7 +1400,7 @@ const CATALOG = {
   products: [] // real products are loaded entirely from catalog.json via loadRealCatalog()
 };
 
-let state = { productId:"", colorIndex:0, activeCategory:"tee", activeFilters:new Set(), activeBrands:new Set() };
+let state = { productId:"", colorIndex:0, activeCategory:"tee", activeFilters:new Set(), activeBrands:new Set(), showAll:false };
 let designs = { front:null, back:null };
 
 // ---------- Create Your Own ----------
@@ -2116,7 +2133,8 @@ function renderAll(){
 }
 
 /* ---------- Product picker UI ---------- */
-const MAX_POPULAR_CARDS = 300; // defensive ceiling only (avoid rendering an absurd number of DOM nodes) -- the real, everyday limit used to be 12 and is now just "however many are flagged popular," shown in a scrollable grid instead of being cut off
+const POPULAR_ROW_CARDS = 12; // popular picks shown before "View all" (two rows of six)
+const MAX_POPULAR_CARDS = 600; // defensive ceiling only (avoid rendering an absurd number of DOM nodes) -- the real, everyday limit used to be 12 and is now just "however many are flagged popular," shown in a scrollable grid instead of being cut off
 const KIND_LABELS = { tee:"Tees", tank:"Tanks", hoodie:"Hoodies", sweatshirt:"Sweatshirts", jacket:"Jackets", cap:"Caps", hat:"Hats", beanie:"Beanies", tote:"Totes" };
 
 // Step 1 is now organized into four top-level categories instead of one
@@ -2198,14 +2216,14 @@ function renderCategoryTabs(){
   // Make sure the active category always points at something with at
   // least one popular product, falling back to the first category that
   // does, so the grid below is never empty on first load.
-  const hasPopular = id => CATALOG.products.some(p => p.popular && categoryOf(p)===id);
-  if(!hasPopular(state.activeCategory)){
-    const fallback = CATEGORY_DEFS.find(c => hasPopular(c.id));
+  const hasAny = id => CATALOG.products.some(p => !p.isCustom && categoryOf(p)===id);
+  if(!hasAny(state.activeCategory)){
+    const fallback = CATEGORY_DEFS.find(c => hasAny(c.id));
     if(fallback) state.activeCategory = fallback.id;
   }
   CATEGORY_DEFS.forEach(cat=>{
-    // tabs list Popular products only: one with none yet (e.g. Jackets before any is marked Popular) stays hidden
-    if(CATALOG.products.length && !hasPopular(cat.id)) return;
+    // a category with no products at all stays hidden; one with no popular picks yet opens on its full list
+    if(CATALOG.products.length && !hasAny(cat.id)) return;
     const tab = document.createElement("button");
     tab.type = "button";
     tab.className = "category-tab" + (cat.id===state.activeCategory ? " active" : "");
@@ -2214,6 +2232,7 @@ function renderCategoryTabs(){
       state.activeCategory = cat.id;
       state.activeFilters = new Set(); // filters are category-scoped -- stale ones from a different category shouldn't silently carry over and hide everything
       state.activeBrands = new Set();
+      state.showAll = false;
       closeBrandFilterPanel();
       renderProductCards();
     };
@@ -2399,7 +2418,13 @@ function renderProductCards(){
   renderRecentProducts();
   const grid = document.getElementById("productGrid");
   grid.innerHTML = "";
-  const inCategory = CATALOG.products.filter(p => p.popular && categoryOf(p)===state.activeCategory);
+  const allInCategory = CATALOG.products.filter(p => !p.isCustom && categoryOf(p)===state.activeCategory);
+  const popularInCategory = allInCategory.filter(p => p.popular);
+  // Popular picks first; "View all" shows the whole category (popular ones still lead).
+  // A category with no popular picks yet just opens on its full list.
+  const showAll = !!state.showAll || !popularInCategory.length;
+  const inCategory = showAll ? allInCategory : popularInCategory;
+  grid.classList.toggle("is-all", showAll);
   renderCategoryFilters(inCategory);
 
   // AND logic across tag filters (a product must match EVERY active tag),
@@ -2423,20 +2448,39 @@ function renderProductCards(){
   if(!filtered.length){
     const catLabel = (CATEGORY_DEFS.find(c=>c.id===state.activeCategory) || {}).label || "this category";
     grid.innerHTML = hasActiveFilter
-      ? `<div class="product-grid-empty">No popular picks match those filters -- try clearing one, or use the full catalog dropdown below.</div>`
-      : `<div class="product-grid-empty">No popular picks in ${catLabel} yet -- try the full catalog dropdown below.</div>`;
+      ? `<div class="product-grid-empty">${showAll ? "Nothing" : "No popular picks"} match those filters -- try clearing one${showAll ? "" : ", or view all"}.</div>`
+      : `<div class="product-grid-empty">No products in ${catLabel} yet -- try the full catalog dropdown below.</div>`;
   }
   // adminSortOrder (if set -- see applyProductOverrides) reflects a
   // reorder made in admin.html; anything without it keeps its existing
   // relative order and sorts after everything that HAS been placed.
   const ordered = filtered.slice().sort((a,b)=>{
+    if(showAll && !!a.popular !== !!b.popular) return a.popular ? -1 : 1; // popular picks lead the full list
     const ao = a.adminSortOrder, bo = b.adminSortOrder;
     if(ao != null && bo != null) return ao - bo;
     if(ao != null) return -1;
     if(bo != null) return 1;
+    if(showAll && !a.popular) return `${a.brand} ${a.style}`.localeCompare(`${b.brand} ${b.style}`, undefined, { numeric:true, sensitivity:"base" });
     return 0;
   });
-  ordered.slice(0, MAX_POPULAR_CARDS).forEach(p=>{
+  // the "View all" row under the grid
+  const more = document.getElementById("gridMore");
+  if(more){
+    const catLabel = (CATEGORY_DEFS.find(c=>c.id===state.activeCategory) || {}).label || "styles";
+    const arrow = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 9l6 6 6-6"/></svg>`;
+    const up = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 15l6-6 6 6"/></svg>`;
+    more.innerHTML = "";
+    if(!showAll && allInCategory.length > popularInCategory.length){
+      more.innerHTML = `<span>Showing <b>${Math.min(ordered.length, POPULAR_ROW_CARDS)} popular</b> of ${allInCategory.length} ${catLabel}</span>` +
+        `<button type="button" class="grid-more-btn" id="gridMoreBtn">View all ${allInCategory.length} ${catLabel} ${arrow}</button>`;
+      more.querySelector("#gridMoreBtn").onclick = ()=>{ state.showAll = true; state.activeFilters = new Set(); state.activeBrands = new Set(); closeBrandFilterPanel(); renderProductCards(); };
+    } else if(state.showAll && popularInCategory.length){
+      more.innerHTML = `<span>Showing <b>all ${filtered.length}</b> ${catLabel}${hasActiveFilter ? " that match" : ""}</span>` +
+        `<button type="button" class="grid-more-btn" id="gridMoreBtn">Popular picks only ${up}</button>`;
+      more.querySelector("#gridMoreBtn").onclick = ()=>{ state.showAll = false; state.activeFilters = new Set(); state.activeBrands = new Set(); closeBrandFilterPanel(); renderProductCards(); grid.scrollTop = 0; };
+    }
+  }
+  ordered.slice(0, showAll ? MAX_POPULAR_CARDS : POPULAR_ROW_CARDS).forEach(p=>{
     const card = document.createElement("div");
     card.className = "product-card" + (p.id===state.productId ? " active" : "");
     const thumbColor = pickThumbColor(p);

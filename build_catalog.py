@@ -133,6 +133,17 @@ DOWNLOAD_CACHE_DIR = Path("downloaded_images")
 # Shared helpers (identical regardless of which site the data came from)
 # ---------------------------------------------------------------------------
 
+def tidy_name(text: str) -> str:
+    """One way of writing product and color names, whatever the vendor sends:
+    "Black/ White" and "Black / White" -> "Black/White", curly apostrophes -> plain,
+    "Womens" -> "Women's", single spaces. (Fractions like "3/4 Sleeve" keep their slash as-is.)"""
+    t = str(text or "").replace("\u2019", "'").replace("\u2018", "'")
+    if not re.search(r"\d\s*/\s*\d", t):
+        t = re.sub(r"\s*/\s*", "/", t)
+    t = re.sub(r"\bWomens\b", "Women's", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def slugify(text: str) -> str:
     text = text.strip().lower()
     text = re.sub(r"[^a-z0-9]+", "-", text)
@@ -1416,7 +1427,7 @@ def main():
     front_only = []
 
     for entry in colors_raw:
-        name = entry["name"]
+        name = tidy_name(entry["name"])
 
         if preextracted:
             front_img, back_img = entry.get("front_img"), entry.get("back_img")
@@ -1485,7 +1496,7 @@ def main():
         # makes SanMar's one-color-per-run workflow build up correctly,
         # and also means re-running any site to pick up ONE newly-added
         # color doesn't require re-downloading colors that didn't change.
-        merged = {c["name"]: c for c in existing.get("colors", [])}
+        merged = {tidy_name(c["name"]): dict(c, name=tidy_name(c["name"])) for c in existing.get("colors", [])}
         for c in new_colors:
             merged[c["name"]] = c
         final_colors = list(merged.values())
@@ -1495,7 +1506,7 @@ def main():
     catalog["products"] = [p for p in catalog["products"] if p.get("id") != product_id]
     catalog["products"].append({
         "id": product_id,
-        "name": product_name,
+        "name": tidy_name(product_name),
         "brand": brand,
         "style": style,
         "kind": kind,

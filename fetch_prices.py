@@ -72,9 +72,20 @@ def brand_matches(ours, theirs):
     return any(hb.startswith(a) for a in BRAND_ALIASES.get(b, ()))
 
 def pick_style(hits, brand, style):
-    """The S&S style that is this brand's style, or None (never another brand's same-numbered style)."""
-    same = [h for h in hits or [] if norm(h.get("styleName")) == norm(style)]
-    return next((h for h in same if brand_matches(brand, h.get("brandName"))), None)
+    """The S&S style that is this brand's style, or None (never another brand's same-numbered style).
+    A catalog style with extra words ("25L Q600") also matches on its last word (Q600), same brand only."""
+    for want in (norm(style), norm(str(style).split()[-1]) if len(str(style).split()) > 1 else None):
+        if not want: continue
+        same = [h for h in hits or [] if norm(h.get("styleName")) == want]
+        hit = next((h for h in same if brand_matches(brand, h.get("brandName"))), None)
+        if hit: return hit
+    return None
+
+def is_white(color_name):
+    """A white garment (priced lower than colors): every part of the name is white. A two-tone or
+    striped color that has white in it ("Black/ White/ Grey/ Red") is a COLOR price."""
+    parts = [x for x in re.split(r"\s*/\s*", color_name or "") if x.strip()]
+    return bool(parts) and all(re.search(r"\bwhite\b", x, re.I) for x in parts)
 
 def blank_cost(vendor_price, kind):
     """Same formula as Product Admin and the price estimator (apparel/pricing.js)."""
@@ -143,8 +154,8 @@ class SS:
             if sized and (s.get("sizeName") or "").upper() not in BASE_SIZES: continue
             v = s.get("piecePrice")
             if not isinstance(v, (int, float)) or v <= 0: continue
-            (white if re.search(r"\bwhite\b", s.get("colorName") or "", re.I) else colored).append(round(float(v), 2))
-        v = mode_price(colored)
+            (white if is_white(s.get("colorName")) else colored).append(round(float(v), 2))
+        v = mode_price(colored) or mode_price(white)   # white only when the style comes in nothing else
         return (v, f"S&S ${v:.2f}") if v else (None, "no colored prices at S&S")
 
 # ---------------------------------------------------------------------------------- SanMar SDL
@@ -170,7 +181,7 @@ class SanMar:
         if not cands: return None, "not in the SanMar file"
         rs = self.rows[min(cands, key=len)]
         core = [r for r in rs if r["SIZE"].strip().upper() in BASE_SIZES | {"OSFA"}] or rs
-        col = [r for r in core if not re.search(r"white", r["COLOR_NAME"], re.I)] or core
+        col = [r for r in core if not is_white(r["COLOR_NAME"])] or core
         v = mode_price([round(float(r["CASE_PRICE"]), 2) for r in col if r.get("CASE_PRICE")])
         disc = " (SanMar: discontinued)" if rs[0].get("PRODUCT_STATUS") == "Discontinued" else ""
         return (v, f"SanMar ${v:.2f}{disc}") if v else (None, "no SanMar price")

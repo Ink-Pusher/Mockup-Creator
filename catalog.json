@@ -65538,6 +65538,29 @@
           "back": "catalog_images/lane-seven-ls13004/model_navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "j-america-8707",
+      "name": "Men's Ripple Fleece Raglan Crewneck Sweatshirt",
+      "brand": "J. America",
+      "style": "8707",
+      "kind": "sweatshirt",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#403836",
+          "front": "catalog_images/j-america-8707/black_front.jpg",
+          "back": "catalog_images/j-america-8707/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/j-america-8707/model_black_front.jpg",
+          "back": "catalog_images/j-america-8707/model_black_back.jpg"
+        }
+      ]
     }
   ]
 }

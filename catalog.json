@@ -66857,7 +66857,7 @@
           "front": "catalog_images/dri-duck-5089/tobacco-field-khaki_front.jpg",
           "back": "catalog_images/dri-duck-5089/tobacco-field-khaki_back.jpg",
           "hexes": [
-            "#56463c",
+            "#5c483d",
             "#8e6b54"
           ]
         }
@@ -66906,6 +66906,52 @@
           "color": "Tobacco",
           "front": "catalog_images/dri-duck-5090/model_tobacco_front.jpg",
           "back": "catalog_images/dri-duck-5090/model_tobacco_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dri-duck-5091",
+      "name": "Men's Rambler Boulder Cloth Jacket",
+      "brand": "DRI DUCK",
+      "style": "5091",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#272428",
+          "front": "catalog_images/dri-duck-5091/black_front.jpg",
+          "back": "catalog_images/dri-duck-5091/black_back.jpg"
+        },
+        {
+          "name": "Gravel",
+          "hex": "#6e6663",
+          "front": "catalog_images/dri-duck-5091/gravel_front.jpg",
+          "back": "catalog_images/dri-duck-5091/gravel_back.jpg"
+        },
+        {
+          "name": "Saddle",
+          "hex": "#98643e",
+          "front": "catalog_images/dri-duck-5091/saddle_front.jpg",
+          "back": "catalog_images/dri-duck-5091/saddle_back.jpg"
+        },
+        {
+          "name": "Tobacco",
+          "hex": "#645049",
+          "front": "catalog_images/dri-duck-5091/tobacco_front.jpg",
+          "back": "catalog_images/dri-duck-5091/tobacco_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dri-duck-5091/model_black_front.jpg",
+          "back": "catalog_images/dri-duck-5091/model_black_back.jpg"
+        },
+        {
+          "color": "Gravel",
+          "front": "catalog_images/dri-duck-5091/model_gravel_front.jpg",
+          "back": "catalog_images/dri-duck-5091/model_gravel_back.jpg"
         }
       ]
     }

@@ -63938,6 +63938,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bella-canvas-2000",
+      "name": "Women's Baby Rib Raglan Three-Quarter Sleeve Tee",
+      "brand": "Bella/Canvas",
+      "style": "2000",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Deep Heather/Black",
+          "hex": "#696469",
+          "front": "catalog_images/bella-canvas-2000/deep-heather-black_front.jpg",
+          "back": "catalog_images/bella-canvas-2000/deep-heather-black_back.jpg",
+          "hexes": [
+            "#7a7778",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/True Royal",
+          "hex": "#d8d6dc",
+          "front": "catalog_images/bella-canvas-2000/white-true-royal_front.jpg",
+          "back": "catalog_images/bella-canvas-2000/white-true-royal_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#1a4999"
+          ]
+        }
+      ]
     }
   ]
 }

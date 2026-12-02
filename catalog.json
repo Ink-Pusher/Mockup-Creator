@@ -66015,6 +66015,40 @@
           "back": "catalog_images/carhartt-ct102208/model_carhartt-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct104314",
+      "name": "Women's Gilliam Jacket",
+      "brand": "Carhartt",
+      "style": "CT104314",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#262626",
+          "front": "catalog_images/carhartt-ct104314/black_front.jpg",
+          "back": "catalog_images/carhartt-ct104314/black_back.jpg"
+        },
+        {
+          "name": "Shadow Grey",
+          "hex": "#525150",
+          "front": "catalog_images/carhartt-ct104314/shadow-grey_front.jpg",
+          "back": "catalog_images/carhartt-ct104314/shadow-grey_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct104314/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct104314/model_black_back.jpg"
+        },
+        {
+          "color": "Shadow Grey",
+          "front": "catalog_images/carhartt-ct104314/model_shadow-grey_front.jpg",
+          "back": "catalog_images/carhartt-ct104314/model_shadow-grey_back.jpg"
+        }
+      ]
     }
   ]
 }

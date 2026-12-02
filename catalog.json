@@ -64317,6 +64317,52 @@
           "back": "catalog_images/gildan-5700/model_sport-grey-black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "jerzees-560rr",
+      "name": "Premium Blend Three-Quarter Sleeve Raglan Baseball T-Shirt",
+      "brand": "Jerzees",
+      "style": "560RR",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black Ink Heather/Black Ink",
+          "hex": "#545359",
+          "front": "catalog_images/jerzees-560rr/black-ink-heather-black-ink_front.jpg",
+          "back": "catalog_images/jerzees-560rr/black-ink-heather-black-ink_back.jpg"
+        },
+        {
+          "name": "Black Ink/White",
+          "hex": "#252122",
+          "front": "catalog_images/jerzees-560rr/black-ink-white_front.jpg",
+          "back": "catalog_images/jerzees-560rr/black-ink-white_back.jpg"
+        },
+        {
+          "name": "White/J. Navy",
+          "hex": "#ededf6",
+          "front": "catalog_images/jerzees-560rr/white-j-navy_front.jpg",
+          "back": "catalog_images/jerzees-560rr/white-j-navy_back.jpg"
+        },
+        {
+          "name": "White/True Red",
+          "hex": "#eeedf4",
+          "front": "catalog_images/jerzees-560rr/white-true-red_front.jpg",
+          "back": "catalog_images/jerzees-560rr/white-true-red_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black Ink Heather/Black Ink",
+          "front": "catalog_images/jerzees-560rr/model_black-ink-heather-black-ink_front.jpg",
+          "back": "catalog_images/jerzees-560rr/model_black-ink-heather-black-ink_back.jpg"
+        },
+        {
+          "color": "Black Ink/White",
+          "front": "catalog_images/jerzees-560rr/model_black-ink-white_front.jpg",
+          "back": "catalog_images/jerzees-560rr/model_black-ink-white_back.jpg"
+        }
+      ]
     }
   ]
 }

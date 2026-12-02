@@ -64625,6 +64625,84 @@
           "back": "catalog_images/rabbit-skins-4430/model_white-solid-black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "champion-t137",
+      "name": "Unisex Raglan Baseball T-Shirt",
+      "brand": "Champion",
+      "style": "T137",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White/Black",
+          "hex": "#f1f1f3",
+          "front": "catalog_images/champion-t137/white-black_front.jpg",
+          "back": "catalog_images/champion-t137/white-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/Dark Green",
+          "hex": "#f1f1f3",
+          "front": "catalog_images/champion-t137/white-dark-green_front.jpg",
+          "back": "catalog_images/champion-t137/white-dark-green_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#253f38"
+          ]
+        },
+        {
+          "name": "White/Gold",
+          "hex": "#e8e8e8",
+          "front": "catalog_images/champion-t137/white-gold_front.jpg",
+          "back": "catalog_images/champion-t137/white-gold_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#f9a21c"
+          ]
+        },
+        {
+          "name": "White/Maroon",
+          "hex": "#e8e8e8",
+          "front": "catalog_images/champion-t137/white-maroon_front.jpg",
+          "back": "catalog_images/champion-t137/white-maroon_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#58202f"
+          ]
+        },
+        {
+          "name": "White/Navy",
+          "hex": "#f1f1f3",
+          "front": "catalog_images/champion-t137/white-navy_front.jpg",
+          "back": "catalog_images/champion-t137/white-navy_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#263041"
+          ]
+        },
+        {
+          "name": "White/Scarlet",
+          "hex": "#f6f6f9",
+          "front": "catalog_images/champion-t137/white-scarlet_front.jpg",
+          "back": "catalog_images/champion-t137/white-scarlet_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "White/Scarlet",
+          "front": "catalog_images/champion-t137/model_white-scarlet_front.jpg",
+          "back": "catalog_images/champion-t137/model_white-scarlet_back.jpg"
+        },
+        {
+          "color": "White/Black",
+          "front": "catalog_images/champion-t137/model_white-black_front.jpg",
+          "back": "catalog_images/champion-t137/model_white-black_back.jpg"
+        }
+      ]
     }
   ]
 }

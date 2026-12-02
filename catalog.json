@@ -8128,7 +8128,11 @@
           "hex": "#88745f",
           "front": "catalog_images/yupoong-6606/realtree-edge-brown_front.jpg",
           "back": "catalog_images/yupoong-6606/realtree-edge-brown_back.jpg",
-          "swatch": "catalog_images/yupoong-6606/realtree-edge-brown_swatch.jpg"
+          "swatch": "catalog_images/yupoong-6606/realtree-edge-brown_swatch.jpg",
+          "hexes": [
+            "#9f8060",
+            "#4b372e"
+          ]
         },
         {
           "name": "Realtree Max7/Brown",
@@ -35525,7 +35529,7 @@
           "front": "catalog_images/yupoong-110m/olive-khaki_front.jpg",
           "back": "catalog_images/yupoong-110m/olive-khaki_back.jpg",
           "hexes": [
-            "#59593e",
+            "#58583e",
             "#b7a585"
           ]
         },
@@ -35534,7 +35538,11 @@
           "hex": "#766452",
           "front": "catalog_images/yupoong-110m/realtree-edge-brown_front.jpg",
           "back": "catalog_images/yupoong-110m/realtree-edge-brown_back.jpg",
-          "swatch": "catalog_images/yupoong-110m/realtree-edge-brown_swatch.jpg"
+          "swatch": "catalog_images/yupoong-110m/realtree-edge-brown_swatch.jpg",
+          "hexes": [
+            "#9f8060",
+            "#4b372e"
+          ]
         },
         {
           "name": "Realtree Max7/Brown",
@@ -58816,7 +58824,7 @@
           "back": "catalog_images/richardson-355/light-olive-olive_back.jpg",
           "hexes": [
             "#918a6d",
-            "#59593e"
+            "#58583e"
           ]
         },
         {
@@ -59319,7 +59327,7 @@
           "front": "catalog_images/richardson-835/olive-black_front.jpg",
           "back": "catalog_images/richardson-835/olive-black_back.jpg",
           "hexes": [
-            "#59593e",
+            "#58583e",
             "#232223"
           ]
         },
@@ -67104,6 +67112,53 @@
           "hex": "#9b683e",
           "front": "catalog_images/dri-duck-5056/saddle_front.jpg",
           "back": "catalog_images/dri-duck-5056/saddle_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dri-duck-5034",
+      "name": "Men's Laramie Power Move Jacket",
+      "brand": "DRI DUCK",
+      "style": "5034",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#312d2a",
+          "front": "catalog_images/dri-duck-5034/black_front.jpg",
+          "back": "catalog_images/dri-duck-5034/black_back.jpg"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#4c474b",
+          "front": "catalog_images/dri-duck-5034/charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5034/charcoal_back.jpg"
+        },
+        {
+          "name": "Olive",
+          "hex": "#585642",
+          "front": "catalog_images/dri-duck-5034/olive_front.jpg",
+          "back": "catalog_images/dri-duck-5034/olive_back.jpg"
+        },
+        {
+          "name": "Realtree Edge",
+          "hex": "#9f8060",
+          "front": "catalog_images/dri-duck-5034/realtree-edge_front.jpg",
+          "back": "catalog_images/dri-duck-5034/realtree-edge_back.jpg",
+          "swatch": "catalog_images/dri-duck-5034/realtree-edge_swatch.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dri-duck-5034/model_black_front.jpg",
+          "back": "catalog_images/dri-duck-5034/model_black_back.jpg"
+        },
+        {
+          "color": "Realtree Edge",
+          "front": "catalog_images/dri-duck-5034/model_realtree-edge_front.jpg",
+          "back": "catalog_images/dri-duck-5034/model_realtree-edge_back.jpg"
         }
       ]
     }

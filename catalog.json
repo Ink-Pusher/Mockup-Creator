@@ -31748,7 +31748,7 @@
           "front": "catalog_images/port-authority-c991/true-navy-gusty-grey-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/true-navy-gusty-grey-marshmallow_back.jpg",
           "hexes": [
-            "#242c3e",
+            "#252c3e",
             "#9a9d9a",
             "#f1f1e9"
           ]
@@ -68016,7 +68016,7 @@
           "front": "catalog_images/port-authority-j754/true-navy-gray_front.jpg",
           "back": "catalog_images/port-authority-j754/true-navy-gray_back.jpg",
           "hexes": [
-            "#242c3e",
+            "#252c3e",
             "#9b9899"
           ]
         },
@@ -68033,7 +68033,7 @@
           "back": "catalog_images/port-authority-j754/true-royal-true-navy_back.jpg",
           "hexes": [
             "#1a4999",
-            "#242c3e"
+            "#252c3e"
           ]
         },
         {
@@ -68064,8 +68064,8 @@
           "front": "catalog_images/port-authority-j754/true-navy-true-navy_front.jpg",
           "back": "catalog_images/port-authority-j754/true-navy-true-navy_back.jpg",
           "hexes": [
-            "#242c3e",
-            "#242c3e"
+            "#252c3e",
+            "#252c3e"
           ]
         }
       ],
@@ -68137,6 +68137,94 @@
           "color": "Red/Light Oxford",
           "front": "catalog_images/port-authority-jp56/model_red-light-oxford_front.jpg",
           "back": "catalog_images/port-authority-jp56/model_red-light-oxford_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "port-authority-j333",
+      "name": "Torrent Waterproof Jacket",
+      "brand": "Port Authority",
+      "style": "J333",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#2a2a2a",
+          "front": "catalog_images/port-authority-j333/black_front.jpg",
+          "back": "catalog_images/port-authority-j333/black_back.jpg"
+        },
+        {
+          "name": "Direct Blue",
+          "hex": "#1174c0",
+          "front": "catalog_images/port-authority-j333/direct-blue_front.jpg",
+          "back": "catalog_images/port-authority-j333/direct-blue_back.jpg"
+        },
+        {
+          "name": "Magnet",
+          "hex": "#54575c",
+          "front": "catalog_images/port-authority-j333/magnet_front.jpg",
+          "back": "catalog_images/port-authority-j333/magnet_back.jpg"
+        },
+        {
+          "name": "Orange Crush",
+          "hex": "#ef623e",
+          "front": "catalog_images/port-authority-j333/orange-crush_front.jpg",
+          "back": "catalog_images/port-authority-j333/orange-crush_back.jpg"
+        },
+        {
+          "name": "Slicker Yellow",
+          "hex": "#e2a842",
+          "front": "catalog_images/port-authority-j333/slicker-yellow_front.jpg",
+          "back": "catalog_images/port-authority-j333/slicker-yellow_back.jpg"
+        },
+        {
+          "name": "Vine Green",
+          "hex": "#549545",
+          "front": "catalog_images/port-authority-j333/vine-green_front.jpg",
+          "back": "catalog_images/port-authority-j333/vine-green_back.jpg"
+        },
+        {
+          "name": "Engine Red",
+          "hex": "#b91f32",
+          "front": "catalog_images/port-authority-j333/engine-red_front.jpg",
+          "back": "catalog_images/port-authority-j333/engine-red_back.jpg"
+        },
+        {
+          "name": "True Navy",
+          "hex": "#282d41",
+          "front": "catalog_images/port-authority-j333/true-navy_front.jpg",
+          "back": "catalog_images/port-authority-j333/true-navy_back.jpg"
+        },
+        {
+          "name": "Dark Grey Heather",
+          "hex": "#6d716c",
+          "front": "catalog_images/port-authority-j333/dark-grey-heather_front.jpg",
+          "back": "catalog_images/port-authority-j333/dark-grey-heather_back.jpg"
+        },
+        {
+          "name": "Deep Red",
+          "hex": "#b61525",
+          "front": "catalog_images/port-authority-j333/deep-red_front.jpg",
+          "back": "catalog_images/port-authority-j333/deep-red_back.jpg"
+        },
+        {
+          "name": "True Royal",
+          "hex": "#2349af",
+          "front": "catalog_images/port-authority-j333/true-royal_front.jpg",
+          "back": "catalog_images/port-authority-j333/true-royal_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/port-authority-j333/model_black_front.jpg",
+          "back": "catalog_images/port-authority-j333/model_black_back.jpg"
+        },
+        {
+          "color": "Vine Green",
+          "front": "catalog_images/port-authority-j333/model_vine-green_front.jpg",
+          "back": "catalog_images/port-authority-j333/model_vine-green_back.jpg"
         }
       ]
     }

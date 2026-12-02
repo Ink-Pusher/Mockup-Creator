@@ -66101,6 +66101,40 @@
           "back": "catalog_images/carhartt-ct102286/model_carhartt-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct106543",
+      "name": "Gilliam Insulated Hooded Jacket",
+      "brand": "Carhartt",
+      "style": "CT106543",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#292b2a",
+          "front": "catalog_images/carhartt-ct106543/black_front.jpg",
+          "back": "catalog_images/carhartt-ct106543/black_back.jpg"
+        },
+        {
+          "name": "Shadow Grey",
+          "hex": "#494d4e",
+          "front": "catalog_images/carhartt-ct106543/shadow-grey_front.jpg",
+          "back": "catalog_images/carhartt-ct106543/shadow-grey_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct106543/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct106543/model_black_back.jpg"
+        },
+        {
+          "color": "Shadow Grey",
+          "front": "catalog_images/carhartt-ct106543/model_shadow-grey_front.jpg",
+          "back": "catalog_images/carhartt-ct106543/model_shadow-grey_back.jpg"
+        }
+      ]
     }
   ]
 }

@@ -67498,7 +67498,7 @@
           "back": "catalog_images/independent-trading-co-exp54lwz/black-graphite_back.jpg",
           "hexes": [
             "#232223",
-            "#47484b"
+            "#4a484b"
           ]
         },
         {
@@ -67803,6 +67803,40 @@
           "color": "Oxford Grey/Charcoal Heather",
           "front": "catalog_images/champion-co100/model_oxford-grey-charcoal-heather_front.jpg",
           "back": "catalog_images/champion-co100/model_oxford-grey-charcoal-heather_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "champion-co126",
+      "name": "Unisex Coach's Jacket",
+      "brand": "Champion",
+      "style": "CO126",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#7e7f85",
+          "front": "catalog_images/champion-co126/graphite_front.jpg",
+          "back": "catalog_images/champion-co126/graphite_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#161d25",
+          "front": "catalog_images/champion-co126/navy_front.jpg",
+          "back": "catalog_images/champion-co126/navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Graphite",
+          "front": "catalog_images/champion-co126/model_graphite_front.jpg",
+          "back": "catalog_images/champion-co126/model_graphite_back.jpg"
+        },
+        {
+          "color": "Navy",
+          "front": "catalog_images/champion-co126/model_navy_front.jpg",
+          "back": "catalog_images/champion-co126/model_navy_back.jpg"
         }
       ]
     }

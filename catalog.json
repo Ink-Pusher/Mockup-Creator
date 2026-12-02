@@ -65877,6 +65877,46 @@
           "back": "catalog_images/carhartt-ct106980/model_red-duck-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct106674",
+      "name": "Duck Traditional Coat",
+      "brand": "Carhartt",
+      "style": "CT106674",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#303030",
+          "front": "catalog_images/carhartt-ct106674/black_front.jpg",
+          "back": "catalog_images/carhartt-ct106674/black_back.jpg"
+        },
+        {
+          "name": "Carhartt Brown",
+          "hex": "#94683b",
+          "front": "catalog_images/carhartt-ct106674/carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct106674/carhartt-brown_back.jpg"
+        },
+        {
+          "name": "Dark Navy",
+          "hex": "#171f2a",
+          "front": "catalog_images/carhartt-ct106674/dark-navy_front.jpg",
+          "back": "catalog_images/carhartt-ct106674/dark-navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct106674/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct106674/model_black_back.jpg"
+        },
+        {
+          "color": "Carhartt Brown",
+          "front": "catalog_images/carhartt-ct106674/model_carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct106674/model_carhartt-brown_back.jpg"
+        }
+      ]
     }
   ]
 }

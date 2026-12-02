@@ -64793,6 +64793,146 @@
           "back": "catalog_images/american-apparel-2003cvc/model_heather-charcoal-black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "augusta-sportswear-4420",
+      "name": "Unisex Three-Quarter Raglan Sleeve Baseball Jersey",
+      "brand": "Augusta Sportswear",
+      "style": "4420",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Athletic Heather/Black",
+          "hex": "#b4b1b7",
+          "front": "catalog_images/augusta-sportswear-4420/athletic-heather-black_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/athletic-heather-black_back.jpg",
+          "hexes": [
+            "#a5a7ad",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Athletic Heather/Dark Green",
+          "hex": "#babac4",
+          "front": "catalog_images/augusta-sportswear-4420/athletic-heather-dark-green_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/athletic-heather-dark-green_back.jpg",
+          "hexes": [
+            "#a5a7ad",
+            "#253f38"
+          ]
+        },
+        {
+          "name": "Athletic Heather/Maroon",
+          "hex": "#bbbac3",
+          "front": "catalog_images/augusta-sportswear-4420/athletic-heather-maroon_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/athletic-heather-maroon_back.jpg",
+          "hexes": [
+            "#a5a7ad",
+            "#58202f"
+          ]
+        },
+        {
+          "name": "Athletic Heather/Navy",
+          "hex": "#d1cdce",
+          "front": "catalog_images/augusta-sportswear-4420/athletic-heather-navy_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/athletic-heather-navy_back.jpg",
+          "hexes": [
+            "#a5a7ad",
+            "#263041"
+          ]
+        },
+        {
+          "name": "Athletic Heather/Red",
+          "hex": "#b9b3b5",
+          "front": "catalog_images/augusta-sportswear-4420/athletic-heather-red_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/athletic-heather-red_back.jpg",
+          "hexes": [
+            "#a5a7ad",
+            "#b7182e"
+          ]
+        },
+        {
+          "name": "Athletic Heather/Royal",
+          "hex": "#b6b4bc",
+          "front": "catalog_images/augusta-sportswear-4420/athletic-heather-royal_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/athletic-heather-royal_back.jpg",
+          "hexes": [
+            "#a5a7ad",
+            "#27569a"
+          ]
+        },
+        {
+          "name": "White/Black",
+          "hex": "#ebe8ee",
+          "front": "catalog_images/augusta-sportswear-4420/white-black_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/white-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/Gold",
+          "hex": "#eceaf2",
+          "front": "catalog_images/augusta-sportswear-4420/white-gold_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/white-gold_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#f9a21c"
+          ]
+        },
+        {
+          "name": "White/Kelly",
+          "hex": "#f1eff3",
+          "front": "catalog_images/augusta-sportswear-4420/white-kelly_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/white-kelly_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#028a62"
+          ]
+        },
+        {
+          "name": "White/Navy",
+          "hex": "#ece7ec",
+          "front": "catalog_images/augusta-sportswear-4420/white-navy_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/white-navy_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#263041"
+          ]
+        },
+        {
+          "name": "White/Orange",
+          "hex": "#f3f2f7",
+          "front": "catalog_images/augusta-sportswear-4420/white-orange_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/white-orange_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#ed532b"
+          ]
+        },
+        {
+          "name": "White/Red",
+          "hex": "#e9e6ea",
+          "front": "catalog_images/augusta-sportswear-4420/white-red_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/white-red_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#b7182e"
+          ]
+        },
+        {
+          "name": "White/Royal",
+          "hex": "#ebe9ee",
+          "front": "catalog_images/augusta-sportswear-4420/white-royal_front.jpg",
+          "back": "catalog_images/augusta-sportswear-4420/white-royal_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#27569a"
+          ]
+        }
+      ]
     }
   ]
 }

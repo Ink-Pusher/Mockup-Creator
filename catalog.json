@@ -64575,6 +64575,56 @@
           "back": "catalog_images/rabbit-skins-3330/model_vintage-heather-vintage-true-navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "rabbit-skins-4430",
+      "name": "Infant Baseball Fine Jersey Bodysuit",
+      "brand": "Rabbit Skins",
+      "style": "4430",
+      "kind": "tee",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Vintage Heather/Vintage Red",
+          "hex": "#aeb0b9",
+          "front": "catalog_images/rabbit-skins-4430/vintage-heather-vintage-red_front.jpg",
+          "back": "catalog_images/rabbit-skins-4430/vintage-heather-vintage-red_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Royal",
+          "hex": "#bab9be",
+          "front": "catalog_images/rabbit-skins-4430/vintage-heather-vintage-royal_front.jpg",
+          "back": "catalog_images/rabbit-skins-4430/vintage-heather-vintage-royal_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Smoke",
+          "hex": "#acacae",
+          "front": "catalog_images/rabbit-skins-4430/vintage-heather-vintage-smoke_front.jpg",
+          "back": "catalog_images/rabbit-skins-4430/vintage-heather-vintage-smoke_back.jpg"
+        },
+        {
+          "name": "White Solid/Black",
+          "hex": "#e8e7ec",
+          "front": "catalog_images/rabbit-skins-4430/white-solid-black_front.jpg",
+          "back": "catalog_images/rabbit-skins-4430/white-solid-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Vintage Heather/Vintage Red",
+          "front": "catalog_images/rabbit-skins-4430/model_vintage-heather-vintage-red_front.jpg",
+          "back": "catalog_images/rabbit-skins-4430/model_vintage-heather-vintage-red_back.jpg"
+        },
+        {
+          "color": "White Solid/Black",
+          "front": "catalog_images/rabbit-skins-4430/model_white-solid-black_front.jpg",
+          "back": "catalog_images/rabbit-skins-4430/model_white-solid-black_back.jpg"
+        }
+      ]
     }
   ]
 }

@@ -7985,7 +7985,7 @@
           "front": "catalog_images/yupoong-6606/moss-khaki_front.jpg",
           "back": "catalog_images/yupoong-6606/moss-khaki_back.jpg",
           "hexes": [
-            "#5f6c37",
+            "#576938",
             "#b7a585"
           ]
         },
@@ -10070,7 +10070,7 @@
           "front": "catalog_images/richardson-256/midnight-navy-white_front.jpg",
           "back": "catalog_images/richardson-256/midnight-navy-white_back.jpg",
           "hexes": [
-            "#252c40",
+            "#262d40",
             "#ededef"
           ]
         },
@@ -17714,7 +17714,7 @@
           "back": "catalog_images/next-level-3604/natural-midnight-navy_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#252c40"
+            "#262d40"
           ]
         },
         {
@@ -46303,7 +46303,7 @@
           "front": "catalog_images/next-level-9301/midnight-navy-cardinal_front.jpg",
           "back": "catalog_images/next-level-9301/midnight-navy-cardinal_back.jpg",
           "hexes": [
-            "#252c40",
+            "#262d40",
             "#7e1d31"
           ]
         },
@@ -46313,7 +46313,7 @@
           "front": "catalog_images/next-level-9301/midnight-navy-heather-grey_front.jpg",
           "back": "catalog_images/next-level-9301/midnight-navy-heather-grey_back.jpg",
           "hexes": [
-            "#252c40",
+            "#262d40",
             "#b4b1b3"
           ]
         },
@@ -60993,7 +60993,7 @@
           "back": "catalog_images/next-level-3904/natural-midnight-navy_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#252c40"
+            "#262d40"
           ]
         }
       ]
@@ -64200,7 +64200,7 @@
           "front": "catalog_images/next-level-3650/midnight-navy-natural_front.jpg",
           "back": "catalog_images/next-level-3650/midnight-navy-natural_back.jpg",
           "hexes": [
-            "#252c40",
+            "#262d40",
             "#eae3d5"
           ]
         },
@@ -65263,6 +65263,119 @@
           "color": "Athletic Heather/Navy",
           "front": "catalog_images/port-co-pc55rs/model_athletic-heather-navy_front.jpg",
           "back": "catalog_images/port-co-pc55rs/model_athletic-heather-navy_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "independent-trading-co-prm33sbp",
+      "name": "Unisex Special Blend Raglan Hooded Sweatshirt",
+      "brand": "Independent Trading Co",
+      "style": "PRM33SBP",
+      "kind": "hoodie",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#2c272e",
+          "front": "catalog_images/independent-trading-co-prm33sbp/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/black_back.jpg"
+        },
+        {
+          "name": "Carbon",
+          "hex": "#3d3b40",
+          "front": "catalog_images/independent-trading-co-prm33sbp/carbon_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/carbon_back.jpg"
+        },
+        {
+          "name": "Classic Navy",
+          "hex": "#31313d",
+          "front": "catalog_images/independent-trading-co-prm33sbp/classic-navy_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/classic-navy_back.jpg"
+        },
+        {
+          "name": "Crimson",
+          "hex": "#844554",
+          "front": "catalog_images/independent-trading-co-prm33sbp/crimson_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/crimson_back.jpg"
+        },
+        {
+          "name": "Maroon",
+          "hex": "#4a2536",
+          "front": "catalog_images/independent-trading-co-prm33sbp/maroon_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/maroon_back.jpg"
+        },
+        {
+          "name": "Midnight Navy",
+          "hex": "#4d5366",
+          "front": "catalog_images/independent-trading-co-prm33sbp/midnight-navy_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/midnight-navy_back.jpg"
+        },
+        {
+          "name": "Moss",
+          "hex": "#486453",
+          "front": "catalog_images/independent-trading-co-prm33sbp/moss_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/moss_back.jpg"
+        },
+        {
+          "name": "Nickel",
+          "hex": "#6f6c6a",
+          "front": "catalog_images/independent-trading-co-prm33sbp/nickel_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/nickel_back.jpg"
+        },
+        {
+          "name": "Nickel Heather/Black",
+          "hex": "#918d8c",
+          "front": "catalog_images/independent-trading-co-prm33sbp/nickel-heather-black_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/nickel-heather-black_back.jpg"
+        },
+        {
+          "name": "Nickel Heather/Forest Camo",
+          "hex": "#827f7d",
+          "front": "catalog_images/independent-trading-co-prm33sbp/nickel-heather-forest-camo_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/nickel-heather-forest-camo_back.jpg",
+          "swatch": "catalog_images/independent-trading-co-prm33sbp/nickel-heather-forest-camo_swatch.jpg"
+        },
+        {
+          "name": "Pacific",
+          "hex": "#90b2d4",
+          "front": "catalog_images/independent-trading-co-prm33sbp/pacific_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/pacific_back.jpg"
+        },
+        {
+          "name": "Pomegranate",
+          "hex": "#da7875",
+          "front": "catalog_images/independent-trading-co-prm33sbp/pomegranate_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/pomegranate_back.jpg"
+        },
+        {
+          "name": "Red Buffalo Plaid",
+          "hex": "#811b22",
+          "front": "catalog_images/independent-trading-co-prm33sbp/red-buffalo-plaid_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/red-buffalo-plaid_back.jpg"
+        },
+        {
+          "name": "Sea Green",
+          "hex": "#5a8f75",
+          "front": "catalog_images/independent-trading-co-prm33sbp/sea-green_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/sea-green_back.jpg"
+        },
+        {
+          "name": "Stone Heather",
+          "hex": "#e3dbd3",
+          "front": "catalog_images/independent-trading-co-prm33sbp/stone-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/stone-heather_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-prm33sbp/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/model_black_back.jpg"
+        },
+        {
+          "color": "Nickel",
+          "front": "catalog_images/independent-trading-co-prm33sbp/model_nickel_front.jpg",
+          "back": "catalog_images/independent-trading-co-prm33sbp/model_nickel_back.jpg"
         }
       ]
     }

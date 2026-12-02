@@ -66857,7 +66857,7 @@
           "front": "catalog_images/dri-duck-5089/tobacco-field-khaki_front.jpg",
           "back": "catalog_images/dri-duck-5089/tobacco-field-khaki_back.jpg",
           "hexes": [
-            "#5c483d",
+            "#56463c",
             "#8e6b54"
           ]
         }
@@ -66872,6 +66872,40 @@
           "color": "Tobacco/Field Khaki",
           "front": "catalog_images/dri-duck-5089/model_tobacco-field-khaki_front.jpg",
           "back": "catalog_images/dri-duck-5089/model_tobacco-field-khaki_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dri-duck-5090",
+      "name": "Men's Laredo Boulder Cloth Canvas Jacket",
+      "brand": "DRI DUCK",
+      "style": "5090",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#262223",
+          "front": "catalog_images/dri-duck-5090/black_front.jpg",
+          "back": "catalog_images/dri-duck-5090/black_back.jpg"
+        },
+        {
+          "name": "Tobacco",
+          "hex": "#393128",
+          "front": "catalog_images/dri-duck-5090/tobacco_front.jpg",
+          "back": "catalog_images/dri-duck-5090/tobacco_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dri-duck-5090/model_black_front.jpg",
+          "back": "catalog_images/dri-duck-5090/model_black_back.jpg"
+        },
+        {
+          "color": "Tobacco",
+          "front": "catalog_images/dri-duck-5090/model_tobacco_front.jpg",
+          "back": "catalog_images/dri-duck-5090/model_tobacco_back.jpg"
         }
       ]
     }

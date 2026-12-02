@@ -66858,7 +66858,7 @@
           "back": "catalog_images/dri-duck-5089/tobacco-field-khaki_back.jpg",
           "hexes": [
             "#5c483d",
-            "#8d6a52"
+            "#8c6950"
           ]
         }
       ],
@@ -67008,6 +67008,46 @@
           "hex": "#7f624c",
           "front": "catalog_images/dri-duck-5066/field-khaki_front.jpg",
           "back": "catalog_images/dri-duck-5066/field-khaki_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dri-duck-5068",
+      "name": "Men's Trek Canyon Cloth Vest",
+      "brand": "DRI DUCK",
+      "style": "5068",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#363134",
+          "front": "catalog_images/dri-duck-5068/black_front.jpg",
+          "back": "catalog_images/dri-duck-5068/black_back.jpg"
+        },
+        {
+          "name": "Field Khaki",
+          "hex": "#785945",
+          "front": "catalog_images/dri-duck-5068/field-khaki_front.jpg",
+          "back": "catalog_images/dri-duck-5068/field-khaki_back.jpg"
+        },
+        {
+          "name": "Tobacco",
+          "hex": "#5c483d",
+          "front": "catalog_images/dri-duck-5068/tobacco_front.jpg",
+          "back": "catalog_images/dri-duck-5068/tobacco_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dri-duck-5068/model_black_front.jpg",
+          "back": "catalog_images/dri-duck-5068/model_black_back.jpg"
+        },
+        {
+          "color": "Field Khaki",
+          "front": "catalog_images/dri-duck-5068/model_field-khaki_front.jpg",
+          "back": "catalog_images/dri-duck-5068/model_field-khaki_back.jpg"
         }
       ]
     }

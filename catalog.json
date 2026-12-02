@@ -66593,6 +66593,40 @@
           "back": "catalog_images/dickies-wj40/navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dickies-6124",
+      "name": "Men's Diamond Quilted Jacket",
+      "brand": "Dickies",
+      "style": "6124",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#242426",
+          "front": "catalog_images/dickies-6124/black_front.jpg",
+          "back": "catalog_images/dickies-6124/black_back.jpg"
+        },
+        {
+          "name": "Dark Navy",
+          "hex": "#2c333f",
+          "front": "catalog_images/dickies-6124/dark-navy_front.jpg",
+          "back": "catalog_images/dickies-6124/dark-navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dickies-6124/model_black_front.jpg",
+          "back": "catalog_images/dickies-6124/model_black_back.jpg"
+        },
+        {
+          "color": "Dark Navy",
+          "front": "catalog_images/dickies-6124/model_dark-navy_front.jpg",
+          "back": "catalog_images/dickies-6124/model_dark-navy_back.jpg"
+        }
+      ]
     }
   ]
 }

@@ -31612,7 +31612,7 @@
           "hex": "#565859",
           "front": "catalog_images/port-authority-c979/deep-black-gusty-grey-storm-grey_front.jpg",
           "hexes": [
-            "#262626",
+            "#282828",
             "#9a9d9a",
             "#565959"
           ]
@@ -31622,7 +31622,7 @@
           "hex": "#451820",
           "front": "catalog_images/port-authority-c979/deep-black-rich-red-charcoal-heather_front.jpg",
           "hexes": [
-            "#262626",
+            "#282828",
             "#93212b",
             "#3e3e42"
           ]
@@ -31632,7 +31632,7 @@
           "hex": "#18315a",
           "front": "catalog_images/port-authority-c979/deep-black-true-royal-storm-grey_front.jpg",
           "hexes": [
-            "#262626",
+            "#282828",
             "#1a4999",
             "#565959"
           ]
@@ -31713,7 +31713,7 @@
           "front": "catalog_images/port-authority-c991/deep-black-gusty-grey-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/deep-black-gusty-grey-marshmallow_back.jpg",
           "hexes": [
-            "#262626",
+            "#282828",
             "#9a9d9a",
             "#f1f1e9"
           ]
@@ -31724,7 +31724,7 @@
           "front": "catalog_images/port-authority-c991/deep-black-rich-red-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/deep-black-rich-red-marshmallow_back.jpg",
           "hexes": [
-            "#262626",
+            "#282828",
             "#93212b",
             "#f1f1e9"
           ]
@@ -68561,6 +68561,46 @@
           "color": "Dress Blue Navy",
           "front": "catalog_images/port-authority-j325/model_dress-blue-navy_front.jpg",
           "back": "catalog_images/port-authority-j325/model_dress-blue-navy_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "port-authority-j854",
+      "name": "C-FREE Brick Jacket",
+      "brand": "Port Authority",
+      "style": "J854",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Deep Black",
+          "hex": "#2a3030",
+          "front": "catalog_images/port-authority-j854/deep-black_front.jpg",
+          "back": "catalog_images/port-authority-j854/deep-black_back.jpg"
+        },
+        {
+          "name": "True Navy",
+          "hex": "#242e47",
+          "front": "catalog_images/port-authority-j854/true-navy_front.jpg",
+          "back": "catalog_images/port-authority-j854/true-navy_back.jpg"
+        },
+        {
+          "name": "Smoke Grey",
+          "hex": "#65696a",
+          "front": "catalog_images/port-authority-j854/smoke-grey_front.jpg",
+          "back": "catalog_images/port-authority-j854/smoke-grey_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Deep Black",
+          "front": "catalog_images/port-authority-j854/model_deep-black_front.jpg",
+          "back": "catalog_images/port-authority-j854/model_deep-black_back.jpg"
+        },
+        {
+          "color": "True Navy",
+          "front": "catalog_images/port-authority-j854/model_true-navy_front.jpg",
+          "back": "catalog_images/port-authority-j854/model_true-navy_back.jpg"
         }
       ]
     }

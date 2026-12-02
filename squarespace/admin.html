@@ -452,33 +452,33 @@
 <style>
   html.ipab-on, html.ipab-on body { overflow: hidden !important; }
   .ipab-host { position: fixed !important; inset: 0 !important; z-index: 2147483000 !important; overflow: auto !important;
-    margin: 0 !important; padding: 0 0 0 252px !important; background: #f6f6f2 !important; max-width: none !important; width: auto !important; }
+    margin: 0 !important; padding: 0 0 0 212px !important; background: #f6f6f2 !important; max-width: none !important; width: auto !important; }
   html.ipab-on .ipq-fab, html.ipab-on .ipq-shade, html.ipab-on .ipq-panel { display: none !important; }
-  .ipab { position: fixed; top: 0; bottom: 0; left: 0; width: 252px; z-index: 50; background: #0d0d0d; color: #fff;
+  .ipab { position: fixed; top: 0; bottom: 0; left: 0; width: 212px; z-index: 50; background: #0d0d0d; color: #fff;
     font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; display: flex; flex-direction: column;
-    padding: 18px 12px 14px; box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; margin: 0; }
+    padding: 16px 10px 14px; box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; margin: 0; }
   .ipab * { box-sizing: border-box; }
   .ipab-logo { display: block; padding: 2px 10px 18px; font: 900 19px/1 Poppins, -apple-system, sans-serif; color: #8ff0c8 !important;
     text-decoration: none !important; letter-spacing: -.01em; }
   .ipab-logo small { display: block; margin-top: 4px; font: 700 10px Inter, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #a9a9a2; }
   .ipab-nav { display: flex; flex-direction: column; gap: 2px; }
   .ipab-grp, .ipab-solo { all: unset; box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 8px; cursor: pointer;
-    color: #fff !important; font: 700 15px Poppins, -apple-system, sans-serif; padding: 10px 10px; border-radius: 10px; text-decoration: none !important;
+    color: #fff !important; font: 700 14.5px Poppins, -apple-system, sans-serif; padding: 9px 10px; border-radius: 10px; text-decoration: none !important;
     text-transform: none; letter-spacing: normal; }
   .ipab-grp:hover, .ipab-solo:hover { background: #262624; }
   .ipab-solo.is-on { background: #8ff0c8; color: #0d0d0d !important; }
-  .ipab-grp .ipab-chev { margin-left: auto; font-size: 9px; opacity: .7; transition: transform .15s; }
+  .ipab-grp .ipab-chev { display: inline-block; margin-left: auto; font-size: 9px; opacity: .7; transition: transform .15s; }
   .ipab-grp[aria-expanded="true"] .ipab-chev { transform: rotate(90deg); }
   .ipab-grp.has-on { color: #8ff0c8 !important; }
-  .ipab-items { list-style: none; margin: 0 0 6px 18px; padding: 0 0 0 10px; border-left: 2px solid #2e2e2b; display: grid; gap: 1px; }
+  .ipab-items { list-style: none; margin: 0 0 6px 14px; padding: 0 0 0 8px; border-left: 2px solid #2e2e2b; display: grid; gap: 1px; }
   .ipab-items[hidden] { display: none !important; }
   .ipab-items li { margin: 0; padding: 0; list-style: none; }
   .ipab-items li::before { content: none !important; }
-  .ipab-items a { display: flex; align-items: center; gap: 8px; color: #cfcfc8 !important; text-decoration: none !important; font: 600 13.5px Inter, sans-serif;
-    padding: 7px 10px; border-radius: 8px; line-height: 1.25; }
+  .ipab-items a { display: flex; align-items: center; gap: 8px; color: #cfcfc8 !important; text-decoration: none !important; font: 600 13px Inter, sans-serif;
+    padding: 6px 8px; border-radius: 8px; line-height: 1.25; }
   .ipab-items a:hover { background: #262624; color: #fff !important; }
   .ipab-items a.is-on { background: #8ff0c8; color: #0d0d0d !important; }
-  .ipab-hd { font: 800 10px Poppins, sans-serif !important; letter-spacing: .12em; text-transform: uppercase; color: #8a8a83; padding: 9px 10px 3px !important; }
+  .ipab-hd { font: 800 9.5px Poppins, sans-serif !important; letter-spacing: .1em; text-transform: uppercase; color: #8a8a83; padding: 9px 8px 3px !important; }
   .ipab-count { margin-left: auto; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: #e5484d; color: #fff;
     font: 700 11px/20px Inter, sans-serif; text-align: center; }
   .ipab-count[hidden] { display: none !important; }
@@ -505,6 +505,7 @@
   var P = "/print-admin", A = "/product-admin";
   var web = function (part, label) { return { key: "print:website:" + part, label: label, page: "print", href: P + "?view=website&part=" + part, view: "website", part: part }; };
   var MENU = [
+    { solo: { key: "print:home", label: "Home", page: "print", href: P + "?view=home", view: "home" } },
     { group: "Orders", items: [
       { key: "print:requests", label: "Quote requests", page: "print", href: P + "?view=requests", view: "requests" },
       { key: "print:proofs", label: "Proof sheets", page: "print", href: P + "?view=proofs", view: "proofs" },

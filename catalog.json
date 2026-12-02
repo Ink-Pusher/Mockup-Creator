@@ -31748,7 +31748,7 @@
           "front": "catalog_images/port-authority-c991/true-navy-gusty-grey-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/true-navy-gusty-grey-marshmallow_back.jpg",
           "hexes": [
-            "#252c3e",
+            "#242d3e",
             "#9a9d9a",
             "#f1f1e9"
           ]
@@ -67996,13 +67996,21 @@
           "name": "True Black/Gray",
           "hex": "#282a29",
           "front": "catalog_images/port-authority-j754/true-black-gray_front.jpg",
-          "back": "catalog_images/port-authority-j754/true-black-gray_back.jpg"
+          "back": "catalog_images/port-authority-j754/true-black-gray_back.jpg",
+          "hexes": [
+            "#232728",
+            "#9b9899"
+          ]
         },
         {
           "name": "True Black/True Black",
           "hex": "#212322",
           "front": "catalog_images/port-authority-j754/true-black-true-black_front.jpg",
-          "back": "catalog_images/port-authority-j754/true-black-true-black_back.jpg"
+          "back": "catalog_images/port-authority-j754/true-black-true-black_back.jpg",
+          "hexes": [
+            "#232728",
+            "#232728"
+          ]
         },
         {
           "name": "True Hunter/True Navy",
@@ -68016,7 +68024,7 @@
           "front": "catalog_images/port-authority-j754/true-navy-gray_front.jpg",
           "back": "catalog_images/port-authority-j754/true-navy-gray_back.jpg",
           "hexes": [
-            "#252c3e",
+            "#242d3e",
             "#9b9899"
           ]
         },
@@ -68033,20 +68041,28 @@
           "back": "catalog_images/port-authority-j754/true-royal-true-navy_back.jpg",
           "hexes": [
             "#1a4999",
-            "#252c3e"
+            "#242d3e"
           ]
         },
         {
           "name": "Steel Grey/True Black",
           "hex": "#464a4b",
           "front": "catalog_images/port-authority-j754/steel-grey-true-black_front.jpg",
-          "back": "catalog_images/port-authority-j754/steel-grey-true-black_back.jpg"
+          "back": "catalog_images/port-authority-j754/steel-grey-true-black_back.jpg",
+          "hexes": [
+            "#8b8d93",
+            "#232728"
+          ]
         },
         {
           "name": "Khaki/True Black",
           "hex": "#6b5f4d",
           "front": "catalog_images/port-authority-j754/khaki-true-black_front.jpg",
-          "back": "catalog_images/port-authority-j754/khaki-true-black_back.jpg"
+          "back": "catalog_images/port-authority-j754/khaki-true-black_back.jpg",
+          "hexes": [
+            "#b7a585",
+            "#232728"
+          ]
         },
         {
           "name": "Maroon/Black",
@@ -68064,8 +68080,8 @@
           "front": "catalog_images/port-authority-j754/true-navy-true-navy_front.jpg",
           "back": "catalog_images/port-authority-j754/true-navy-true-navy_back.jpg",
           "hexes": [
-            "#252c3e",
-            "#252c3e"
+            "#242d3e",
+            "#242d3e"
           ]
         }
       ],
@@ -68225,6 +68241,46 @@
           "color": "Vine Green",
           "front": "catalog_images/port-authority-j333/model_vine-green_front.jpg",
           "back": "catalog_images/port-authority-j333/model_vine-green_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "port-authority-j328",
+      "name": "Charger Jacket",
+      "brand": "Port Authority",
+      "style": "J328",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Battleship Grey",
+          "hex": "#3e3f41",
+          "front": "catalog_images/port-authority-j328/battleship-grey_front.jpg",
+          "back": "catalog_images/port-authority-j328/battleship-grey_back.jpg"
+        },
+        {
+          "name": "True Black",
+          "hex": "#232728",
+          "front": "catalog_images/port-authority-j328/true-black_front.jpg",
+          "back": "catalog_images/port-authority-j328/true-black_back.jpg"
+        },
+        {
+          "name": "True Navy",
+          "hex": "#1a3443",
+          "front": "catalog_images/port-authority-j328/true-navy_front.jpg",
+          "back": "catalog_images/port-authority-j328/true-navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "True Black",
+          "front": "catalog_images/port-authority-j328/model_true-black_front.jpg",
+          "back": "catalog_images/port-authority-j328/model_true-black_back.jpg"
+        },
+        {
+          "color": "True Navy",
+          "front": "catalog_images/port-authority-j328/model_true-navy_front.jpg",
+          "back": "catalog_images/port-authority-j328/model_true-navy_back.jpg"
         }
       ]
     }

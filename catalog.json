@@ -68795,6 +68795,108 @@
           "back": "catalog_images/sport-tek-jst73/model_true-navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "sport-tek-jst60",
+      "name": "Colorblock Raglan Jacket",
+      "brand": "Sport-Tek",
+      "style": "JST60",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black/White",
+          "hex": "#242424",
+          "front": "catalog_images/sport-tek-jst60/black-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/black-white_back.jpg",
+          "hexes": [
+            "#232223",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "Forest Green/White",
+          "hex": "#28493b",
+          "front": "catalog_images/sport-tek-jst60/forest-green-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/forest-green-white_back.jpg",
+          "hexes": [
+            "#254334",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "True Royal/White",
+          "hex": "#224484",
+          "front": "catalog_images/sport-tek-jst60/true-royal-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/true-royal-white_back.jpg",
+          "hexes": [
+            "#1a4893",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "True Navy/White",
+          "hex": "#273246",
+          "front": "catalog_images/sport-tek-jst60/true-navy-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/true-navy-white_back.jpg",
+          "hexes": [
+            "#242d3e",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "True Red/White",
+          "hex": "#a21522",
+          "front": "catalog_images/sport-tek-jst60/true-red-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/true-red-white_back.jpg",
+          "hexes": [
+            "#ae162a",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "Black/True Red",
+          "hex": "#292929",
+          "front": "catalog_images/sport-tek-jst60/black-true-red_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/black-true-red_back.jpg",
+          "hexes": [
+            "#232223",
+            "#ae162a"
+          ]
+        },
+        {
+          "name": "True Navy/Gold",
+          "hex": "#293448",
+          "front": "catalog_images/sport-tek-jst60/true-navy-gold_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/true-navy-gold_back.jpg",
+          "hexes": [
+            "#242d3e",
+            "#f9a21c"
+          ]
+        },
+        {
+          "name": "Graphite/Black",
+          "hex": "#434650",
+          "front": "catalog_images/sport-tek-jst60/graphite-black_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/graphite-black_back.jpg",
+          "hexes": [
+            "#47484b",
+            "#232223"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Black/White",
+          "front": "catalog_images/sport-tek-jst60/model_black-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/model_black-white_back.jpg"
+        },
+        {
+          "color": "Graphite/Black",
+          "front": "catalog_images/sport-tek-jst60/model_graphite-black_front.jpg",
+          "back": "catalog_images/sport-tek-jst60/model_graphite-black_back.jpg"
+        }
+      ]
     }
   ]
 }

@@ -65677,6 +65677,52 @@
           "back": "catalog_images/carhartt-ct103828/model_carhartt-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct104050",
+      "name": "Washed Duck Active Jac",
+      "brand": "Carhartt",
+      "style": "CT104050",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#252527",
+          "front": "catalog_images/carhartt-ct104050/black_front.jpg",
+          "back": "catalog_images/carhartt-ct104050/black_back.jpg"
+        },
+        {
+          "name": "Carhartt Brown",
+          "hex": "#9a6c42",
+          "front": "catalog_images/carhartt-ct104050/carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct104050/carhartt-brown_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#212c3d",
+          "front": "catalog_images/carhartt-ct104050/navy_front.jpg",
+          "back": "catalog_images/carhartt-ct104050/navy_back.jpg"
+        },
+        {
+          "name": "Gravel",
+          "hex": "#545452",
+          "front": "catalog_images/carhartt-ct104050/gravel_front.jpg",
+          "back": "catalog_images/carhartt-ct104050/gravel_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct104050/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct104050/model_black_back.jpg"
+        },
+        {
+          "color": "Carhartt Brown",
+          "front": "catalog_images/carhartt-ct104050/model_carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct104050/model_carhartt-brown_back.jpg"
+        }
+      ]
     }
   ]
 }

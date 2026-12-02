@@ -7985,7 +7985,7 @@
           "front": "catalog_images/yupoong-6606/moss-khaki_front.jpg",
           "back": "catalog_images/yupoong-6606/moss-khaki_back.jpg",
           "hexes": [
-            "#52663a",
+            "#53643c",
             "#b7a585"
           ]
         },
@@ -66047,6 +66047,58 @@
           "color": "Shadow Grey",
           "front": "catalog_images/carhartt-ct104314/model_shadow-grey_front.jpg",
           "back": "catalog_images/carhartt-ct104314/model_shadow-grey_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "carhartt-ct102286",
+      "name": "Gilliam Vest",
+      "brand": "Carhartt",
+      "style": "CT102286",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#2b2a2a",
+          "front": "catalog_images/carhartt-ct102286/black_front.jpg",
+          "back": "catalog_images/carhartt-ct102286/black_back.jpg"
+        },
+        {
+          "name": "Shadow Grey",
+          "hex": "#52514f",
+          "front": "catalog_images/carhartt-ct102286/shadow-grey_front.jpg",
+          "back": "catalog_images/carhartt-ct102286/shadow-grey_back.jpg"
+        },
+        {
+          "name": "Moss",
+          "hex": "#53503e",
+          "front": "catalog_images/carhartt-ct102286/moss_front.jpg",
+          "back": "catalog_images/carhartt-ct102286/moss_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#172937",
+          "front": "catalog_images/carhartt-ct102286/navy_front.jpg",
+          "back": "catalog_images/carhartt-ct102286/navy_back.jpg"
+        },
+        {
+          "name": "Carhartt Brown",
+          "hex": "#855b31",
+          "front": "catalog_images/carhartt-ct102286/carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct102286/carhartt-brown_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct102286/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct102286/model_black_back.jpg"
+        },
+        {
+          "color": "Carhartt Brown",
+          "front": "catalog_images/carhartt-ct102286/model_carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct102286/model_carhartt-brown_back.jpg"
         }
       ]
     }

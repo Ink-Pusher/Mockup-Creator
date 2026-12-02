@@ -67288,6 +67288,29 @@
           "back": "catalog_images/dri-duck-5350/model_saddle_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dri-duck-9416",
+      "name": "Women's Motion Soft Shell Jacket",
+      "brand": "DRI DUCK",
+      "style": "9416",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1f1f1f",
+          "front": "catalog_images/dri-duck-9416/black_front.jpg",
+          "back": "catalog_images/dri-duck-9416/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dri-duck-9416/model_black_front.jpg",
+          "back": "catalog_images/dri-duck-9416/model_black_back.jpg"
+        }
+      ]
     }
   ]
 }

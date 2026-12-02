@@ -68283,6 +68283,33 @@
           "back": "catalog_images/port-authority-j328/model_true-navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "port-authority-j790",
+      "name": "Glacier Soft Shell Jacket",
+      "brand": "Port Authority",
+      "style": "J790",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Smoke Grey/Chrome",
+          "hex": "#515151",
+          "front": "catalog_images/port-authority-j790/smoke-grey-chrome_front.jpg",
+          "back": "catalog_images/port-authority-j790/smoke-grey-chrome_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Smoke Grey/Chrome",
+          "front": "catalog_images/port-authority-j790/model_smoke-grey-chrome_front.jpg",
+          "back": "catalog_images/port-authority-j790/model_smoke-grey-chrome_back.jpg"
+        },
+        {
+          "color": "Black/ Chrome",
+          "front": "catalog_images/port-authority-j790/model_black-chrome_front.jpg"
+        }
+      ]
     }
   ]
 }

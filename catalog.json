@@ -64703,6 +64703,96 @@
           "back": "catalog_images/champion-t137/model_white-black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "american-apparel-2003cvc",
+      "name": "Unisex CVC Raglan Tee",
+      "brand": "American Apparel",
+      "style": "2003CVC",
+      "kind": "tee",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black/White",
+          "hex": "#151419",
+          "front": "catalog_images/american-apparel-2003cvc/black-white_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/black-white_back.jpg",
+          "hexes": [
+            "#222123",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "Heather Bone/Heather Army",
+          "hex": "#e5d6c3",
+          "front": "catalog_images/american-apparel-2003cvc/heather-bone-heather-army_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/heather-bone-heather-army_back.jpg"
+        },
+        {
+          "name": "Heather Charcoal/Black",
+          "hex": "#525156",
+          "front": "catalog_images/american-apparel-2003cvc/heather-charcoal-black_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/heather-charcoal-black_back.jpg",
+          "hexes": [
+            "#3a3d40",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/Black",
+          "hex": "#e3e4eb",
+          "front": "catalog_images/american-apparel-2003cvc/white-black_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/white-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        },
+        {
+          "name": "White/Heather Cardinal",
+          "hex": "#e4e4e9",
+          "front": "catalog_images/american-apparel-2003cvc/white-heather-cardinal_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/white-heather-cardinal_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#7a3a48"
+          ]
+        },
+        {
+          "name": "White/Heather Indigo",
+          "hex": "#e4e4eb",
+          "front": "catalog_images/american-apparel-2003cvc/white-heather-indigo_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/white-heather-indigo_back.jpg"
+        },
+        {
+          "name": "White/Heather Mustard",
+          "hex": "#e3e4eb",
+          "front": "catalog_images/american-apparel-2003cvc/white-heather-mustard_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/white-heather-mustard_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#e0a13d"
+          ]
+        },
+        {
+          "name": "White/Heather Arctic",
+          "hex": "#e4e5eb",
+          "front": "catalog_images/american-apparel-2003cvc/white-heather-arctic_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/white-heather-arctic_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black/White",
+          "front": "catalog_images/american-apparel-2003cvc/model_black-white_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/model_black-white_back.jpg"
+        },
+        {
+          "color": "Heather Charcoal/Black",
+          "front": "catalog_images/american-apparel-2003cvc/model_heather-charcoal-black_front.jpg",
+          "back": "catalog_images/american-apparel-2003cvc/model_heather-charcoal-black_back.jpg"
+        }
+      ]
     }
   ]
 }

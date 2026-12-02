@@ -66301,6 +66301,46 @@
           "back": "catalog_images/carhartt-ct102199/model_moss_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct106438",
+      "name": "Rain Defender Soft Shell Jacket",
+      "brand": "Carhartt",
+      "style": "CT106438",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Steel",
+          "hex": "#686b6a",
+          "front": "catalog_images/carhartt-ct106438/steel_front.jpg",
+          "back": "catalog_images/carhartt-ct106438/steel_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#262827",
+          "front": "catalog_images/carhartt-ct106438/black_front.jpg",
+          "back": "catalog_images/carhartt-ct106438/black_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#2b3645",
+          "front": "catalog_images/carhartt-ct106438/navy_front.jpg",
+          "back": "catalog_images/carhartt-ct106438/navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct106438/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct106438/model_black_back.jpg"
+        },
+        {
+          "color": "Steel",
+          "front": "catalog_images/carhartt-ct106438/model_steel_front.jpg",
+          "back": "catalog_images/carhartt-ct106438/model_steel_back.jpg"
+        }
+      ]
     }
   ]
 }

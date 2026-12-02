@@ -66413,6 +66413,52 @@
           "back": "catalog_images/carhartt-ct106432/model_carhartt-brown-coffee_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct105534",
+      "name": "Super Dux Soft Shell Jacket",
+      "brand": "Carhartt",
+      "style": "CT105534",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Greige",
+          "hex": "#b6aea1",
+          "front": "catalog_images/carhartt-ct105534/greige_front.jpg",
+          "back": "catalog_images/carhartt-ct105534/greige_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#2a2a2a",
+          "front": "catalog_images/carhartt-ct105534/black_front.jpg",
+          "back": "catalog_images/carhartt-ct105534/black_back.jpg"
+        },
+        {
+          "name": "Gravel",
+          "hex": "#565350",
+          "front": "catalog_images/carhartt-ct105534/gravel_front.jpg",
+          "back": "catalog_images/carhartt-ct105534/gravel_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#192733",
+          "front": "catalog_images/carhartt-ct105534/navy_front.jpg",
+          "back": "catalog_images/carhartt-ct105534/navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct105534/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct105534/model_black_back.jpg"
+        },
+        {
+          "color": "Greige",
+          "front": "catalog_images/carhartt-ct105534/model_greige_front.jpg",
+          "back": "catalog_images/carhartt-ct105534/model_greige_back.jpg"
+        }
+      ]
     }
   ]
 }

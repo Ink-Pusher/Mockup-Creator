@@ -67311,6 +67311,29 @@
           "back": "catalog_images/dri-duck-9416/model_black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dri-duck-5318",
+      "name": "Men's Summit Soft Shell Puffer Vest",
+      "brand": "DRI DUCK",
+      "style": "5318",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#2e2d2e",
+          "front": "catalog_images/dri-duck-5318/black_front.jpg",
+          "back": "catalog_images/dri-duck-5318/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dri-duck-5318/model_black_front.jpg",
+          "back": "catalog_images/dri-duck-5318/model_black_back.jpg"
+        }
+      ]
     }
   ]
 }

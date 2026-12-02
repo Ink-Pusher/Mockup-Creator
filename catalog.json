@@ -63908,6 +63908,36 @@
           "back": "catalog_images/bella-canvas-3200y/model_white-heather-peach_back.jpg"
         }
       ]
+    },
+    {
+      "id": "bella-canvas-3200t",
+      "name": "Toddler Three-Quarter Sleeve Baseball Tee",
+      "brand": "Bella/Canvas",
+      "style": "3200T",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White/Heather Peach",
+          "hex": "#eeecf0",
+          "front": "catalog_images/bella-canvas-3200t/white-heather-peach_front.jpg",
+          "back": "catalog_images/bella-canvas-3200t/white-heather-peach_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#eac4af"
+          ]
+        },
+        {
+          "name": "White/Red",
+          "hex": "#ececf5",
+          "front": "catalog_images/bella-canvas-3200t/white-red_front.jpg",
+          "back": "catalog_images/bella-canvas-3200t/white-red_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#b7182e"
+          ]
+        }
+      ]
     }
   ]
 }

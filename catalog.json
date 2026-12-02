@@ -64513,6 +64513,68 @@
           "back": "catalog_images/lat-6130/model_white-solid-black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "rabbit-skins-3330",
+      "name": "Toddler Baseball Fine Jersey Three-Quarter Sleeve Tee",
+      "brand": "Rabbit Skins",
+      "style": "3330",
+      "kind": "longsleeve",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Vintage Heather/Vintage Hot Pink",
+          "hex": "#bebec2",
+          "front": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-hot-pink_front.jpg",
+          "back": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-hot-pink_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Red",
+          "hex": "#b8b9bd",
+          "front": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-red_front.jpg",
+          "back": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-red_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Royal",
+          "hex": "#b2b3b7",
+          "front": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-royal_front.jpg",
+          "back": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-royal_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage Smoke",
+          "hex": "#b1b0b5",
+          "front": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-smoke_front.jpg",
+          "back": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-smoke_back.jpg"
+        },
+        {
+          "name": "Vintage Heather/Vintage True Navy",
+          "hex": "#b1b0b5",
+          "front": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-true-navy_front.jpg",
+          "back": "catalog_images/rabbit-skins-3330/vintage-heather-vintage-true-navy_back.jpg"
+        },
+        {
+          "name": "White Solid/Black",
+          "hex": "#ede9e8",
+          "front": "catalog_images/rabbit-skins-3330/white-solid-black_front.jpg",
+          "back": "catalog_images/rabbit-skins-3330/white-solid-black_back.jpg",
+          "hexes": [
+            "#ededef",
+            "#222123"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Vintage Heather/Vintage Smoke",
+          "front": "catalog_images/rabbit-skins-3330/model_vintage-heather-vintage-smoke_front.jpg",
+          "back": "catalog_images/rabbit-skins-3330/model_vintage-heather-vintage-smoke_back.jpg"
+        },
+        {
+          "color": "Vintage Heather/Vintage True Navy",
+          "front": "catalog_images/rabbit-skins-3330/model_vintage-heather-vintage-true-navy_front.jpg",
+          "back": "catalog_images/rabbit-skins-3330/model_vintage-heather-vintage-true-navy_back.jpg"
+        }
+      ]
     }
   ]
 }

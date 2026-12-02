@@ -65917,6 +65917,46 @@
           "back": "catalog_images/carhartt-ct106674/model_carhartt-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct104293",
+      "name": "Sherpa-Lined Coat",
+      "brand": "Carhartt",
+      "style": "CT104293",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#121617",
+          "front": "catalog_images/carhartt-ct104293/black_front.jpg",
+          "back": "catalog_images/carhartt-ct104293/black_back.jpg"
+        },
+        {
+          "name": "Carhartt Brown",
+          "hex": "#723f11",
+          "front": "catalog_images/carhartt-ct104293/carhartt-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct104293/carhartt-brown_back.jpg"
+        },
+        {
+          "name": "Gravel",
+          "hex": "#424849",
+          "front": "catalog_images/carhartt-ct104293/gravel_front.jpg",
+          "back": "catalog_images/carhartt-ct104293/gravel_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct104293/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct104293/model_black_back.jpg"
+        },
+        {
+          "color": "Gravel",
+          "front": "catalog_images/carhartt-ct104293/model_gravel_front.jpg",
+          "back": "catalog_images/carhartt-ct104293/model_gravel_back.jpg"
+        }
+      ]
     }
   ]
 }

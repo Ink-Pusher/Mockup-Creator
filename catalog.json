@@ -68081,6 +68081,64 @@
           "back": "catalog_images/port-authority-j754/model_khaki-true-black_back.jpg"
         }
       ]
+    },
+    {
+      "id": "port-authority-jp56",
+      "name": "Team Jacket",
+      "brand": "Port Authority",
+      "style": "JP56",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black/Light Oxford",
+          "hex": "#1f2120",
+          "front": "catalog_images/port-authority-jp56/black-light-oxford_front.jpg",
+          "back": "catalog_images/port-authority-jp56/black-light-oxford_back.jpg"
+        },
+        {
+          "name": "Bright Navy/Light Oxford",
+          "hex": "#1c2c3b",
+          "front": "catalog_images/port-authority-jp56/bright-navy-light-oxford_front.jpg",
+          "back": "catalog_images/port-authority-jp56/bright-navy-light-oxford_back.jpg"
+        },
+        {
+          "name": "Hunter/Light Oxford",
+          "hex": "#263a31",
+          "front": "catalog_images/port-authority-jp56/hunter-light-oxford_front.jpg",
+          "back": "catalog_images/port-authority-jp56/hunter-light-oxford_back.jpg"
+        },
+        {
+          "name": "Maroon/Light Oxford",
+          "hex": "#4b1e28",
+          "front": "catalog_images/port-authority-jp56/maroon-light-oxford_front.jpg",
+          "back": "catalog_images/port-authority-jp56/maroon-light-oxford_back.jpg"
+        },
+        {
+          "name": "Royal/Light Oxford",
+          "hex": "#17386e",
+          "front": "catalog_images/port-authority-jp56/royal-light-oxford_front.jpg",
+          "back": "catalog_images/port-authority-jp56/royal-light-oxford_back.jpg"
+        },
+        {
+          "name": "Red/Light Oxford",
+          "hex": "#9e1c2a",
+          "front": "catalog_images/port-authority-jp56/red-light-oxford_front.jpg",
+          "back": "catalog_images/port-authority-jp56/red-light-oxford_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black/Light Oxford",
+          "front": "catalog_images/port-authority-jp56/model_black-light-oxford_front.jpg",
+          "back": "catalog_images/port-authority-jp56/model_black-light-oxford_back.jpg"
+        },
+        {
+          "color": "Red/Light Oxford",
+          "front": "catalog_images/port-authority-jp56/model_red-light-oxford_front.jpg",
+          "back": "catalog_images/port-authority-jp56/model_red-light-oxford_back.jpg"
+        }
+      ]
     }
   ]
 }

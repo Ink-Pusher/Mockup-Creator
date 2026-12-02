@@ -66858,7 +66858,7 @@
           "back": "catalog_images/dri-duck-5089/tobacco-field-khaki_back.jpg",
           "hexes": [
             "#5c483d",
-            "#8e6b54"
+            "#8d6a52"
           ]
         }
       ],
@@ -66986,6 +66986,28 @@
           "color": "Saddle",
           "front": "catalog_images/dri-duck-5057/model_saddle_front.jpg",
           "back": "catalog_images/dri-duck-5057/model_saddle_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dri-duck-5066",
+      "name": "Men's Sequoia StormShield Canvas Jacket",
+      "brand": "DRI DUCK",
+      "style": "5066",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#3a3538",
+          "front": "catalog_images/dri-duck-5066/black_front.jpg",
+          "back": "catalog_images/dri-duck-5066/black_back.jpg"
+        },
+        {
+          "name": "Field Khaki",
+          "hex": "#7f624c",
+          "front": "catalog_images/dri-duck-5066/field-khaki_front.jpg",
+          "back": "catalog_images/dri-duck-5066/field-khaki_back.jpg"
         }
       ]
     }

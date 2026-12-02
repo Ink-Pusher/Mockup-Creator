@@ -68603,6 +68603,64 @@
           "back": "catalog_images/port-authority-j854/model_true-navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "sport-tek-jst90",
+      "name": "Tricot Track Jacket",
+      "brand": "Sport-Tek",
+      "style": "JST90",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black/Black",
+          "hex": "#202425",
+          "front": "catalog_images/sport-tek-jst90/black-black_front.jpg",
+          "back": "catalog_images/sport-tek-jst90/black-black_back.jpg",
+          "hexes": [
+            "#232223",
+            "#232223"
+          ]
+        },
+        {
+          "name": "True Royal/White",
+          "hex": "#2d4f85",
+          "front": "catalog_images/sport-tek-jst90/true-royal-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst90/true-royal-white_back.jpg",
+          "hexes": [
+            "#1a4999",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "True Navy/White",
+          "hex": "#323c51",
+          "front": "catalog_images/sport-tek-jst90/true-navy-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst90/true-navy-white_back.jpg",
+          "hexes": [
+            "#242d3e",
+            "#ededef"
+          ]
+        },
+        {
+          "name": "True Red/White",
+          "hex": "#b7363d",
+          "front": "catalog_images/sport-tek-jst90/true-red-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst90/true-red-white_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black/Black",
+          "front": "catalog_images/sport-tek-jst90/model_black-black_front.jpg",
+          "back": "catalog_images/sport-tek-jst90/model_black-black_back.jpg"
+        },
+        {
+          "color": "True Red/White",
+          "front": "catalog_images/sport-tek-jst90/model_true-red-white_front.jpg",
+          "back": "catalog_images/sport-tek-jst90/model_true-red-white_back.jpg"
+        }
+      ]
     }
   ]
 }

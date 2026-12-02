@@ -820,7 +820,7 @@
           "front": "catalog_images/independent-trading-co-ind4000/charcoal-heather-black_front.jpg",
           "back": "catalog_images/independent-trading-co-ind4000/charcoal-heather-black_back.jpg",
           "hexes": [
-            "#3a3d40",
+            "#3a3e41",
             "#222123"
           ]
         },
@@ -17493,7 +17493,7 @@
           "front": "catalog_images/tultex-246/heather-denim-navy_front.jpg",
           "back": "catalog_images/tultex-246/heather-denim-navy_back.jpg",
           "hexes": [
-            "#49566e",
+            "#5b6580",
             "#263041"
           ]
         },
@@ -17514,7 +17514,7 @@
           "back": "catalog_images/tultex-246/heather-grey-heather-charcoal_back.jpg",
           "hexes": [
             "#b4b1b3",
-            "#3a3d40"
+            "#3a3e41"
           ]
         },
         {
@@ -17533,7 +17533,7 @@
           "front": "catalog_images/tultex-246/heather-royal-navy_front.jpg",
           "back": "catalog_images/tultex-246/heather-royal-navy_back.jpg",
           "hexes": [
-            "#456eb4",
+            "#456eb3",
             "#263041"
           ]
         },
@@ -31616,7 +31616,7 @@
           "hexes": [
             "#252525",
             "#91242b",
-            "#3a3d40"
+            "#3a3e41"
           ]
         },
         {
@@ -31646,7 +31646,7 @@
           "hexes": [
             "#565959",
             "#f1f1e9",
-            "#3a3d40"
+            "#3a3e41"
           ]
         }
       ]
@@ -49071,7 +49071,7 @@
           "front": "catalog_images/port-co-pc54r/heather-royal-navy_front.jpg",
           "back": "catalog_images/port-co-pc54r/heather-royal-navy_back.jpg",
           "hexes": [
-            "#456eb4",
+            "#456eb3",
             "#263041"
           ]
         },
@@ -59023,7 +59023,7 @@
           "front": "catalog_images/richardson-511/heather-charcoal-white_front.jpg",
           "back": "catalog_images/richardson-511/heather-charcoal-white_back.jpg",
           "hexes": [
-            "#3a3d40",
+            "#3a3e41",
             "#ededef"
           ]
         },
@@ -61013,7 +61013,7 @@
           "back": "catalog_images/tultex-245/black-heather-charcoal_back.jpg",
           "hexes": [
             "#222123",
-            "#3a3d40"
+            "#3a3e41"
           ]
         },
         {
@@ -61052,7 +61052,7 @@
           "front": "catalog_images/tultex-245/heather-denim-navy_front.jpg",
           "back": "catalog_images/tultex-245/heather-denim-navy_back.jpg",
           "hexes": [
-            "#49566e",
+            "#5b6580",
             "#263041"
           ]
         },
@@ -61073,7 +61073,7 @@
           "back": "catalog_images/tultex-245/heather-grey-heather-charcoal_back.jpg",
           "hexes": [
             "#b4b1b3",
-            "#3a3d40"
+            "#3a3e41"
           ]
         },
         {
@@ -61161,7 +61161,7 @@
           "back": "catalog_images/tultex-245/white-heather-charcoal_back.jpg",
           "hexes": [
             "#ededef",
-            "#3a3d40"
+            "#3a3e41"
           ]
         },
         {
@@ -61171,7 +61171,7 @@
           "back": "catalog_images/tultex-245/white-heather-denim_back.jpg",
           "hexes": [
             "#ededef",
-            "#49566e"
+            "#5b6580"
           ]
         },
         {
@@ -63609,7 +63609,7 @@
           "front": "catalog_images/richardson-115/heather-royal-light-grey_front.jpg",
           "back": "catalog_images/richardson-115/heather-royal-light-grey_back.jpg",
           "hexes": [
-            "#456eb4",
+            "#456eb3",
             "#aca8a6"
           ]
         },
@@ -64734,7 +64734,7 @@
           "front": "catalog_images/american-apparel-2003cvc/heather-charcoal-black_front.jpg",
           "back": "catalog_images/american-apparel-2003cvc/heather-charcoal-black_back.jpg",
           "hexes": [
-            "#3a3d40",
+            "#3a3e41",
             "#222123"
           ]
         },
@@ -65393,7 +65393,7 @@
           "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-army-heather_front.jpg",
           "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-army-heather_back.jpg",
           "hexes": [
-            "#3a3d40",
+            "#3a3e41",
             "#544f3c"
           ]
         },
@@ -65403,7 +65403,7 @@
           "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-black_front.jpg",
           "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-black_back.jpg",
           "hexes": [
-            "#3a3d40",
+            "#3a3e41",
             "#222123"
           ]
         },
@@ -65413,7 +65413,7 @@
           "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-burgundy-heather_front.jpg",
           "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-burgundy-heather_back.jpg",
           "hexes": [
-            "#3a3d40",
+            "#3a3e41",
             "#974b55"
           ]
         },
@@ -65454,7 +65454,7 @@
           "back": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-charcoal-heather_back.jpg",
           "hexes": [
             "#858789",
-            "#3a3d40"
+            "#3a3e41"
           ]
         },
         {
@@ -65478,6 +65478,64 @@
           "color": "Gunmetal Heather/Army Heather",
           "front": "catalog_images/independent-trading-co-ind40rp/model_gunmetal-heather-army-heather_front.jpg",
           "back": "catalog_images/independent-trading-co-ind40rp/model_gunmetal-heather-army-heather_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lane-seven-ls13004",
+      "name": "French Terry Raglan Crewneck",
+      "brand": "Lane Seven",
+      "style": "LS13004",
+      "kind": "sweatshirt",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#212121",
+          "front": "catalog_images/lane-seven-ls13004/black_front.jpg",
+          "back": "catalog_images/lane-seven-ls13004/black_back.jpg"
+        },
+        {
+          "name": "Charcoal Heather",
+          "hex": "#545351",
+          "front": "catalog_images/lane-seven-ls13004/charcoal-heather_front.jpg",
+          "back": "catalog_images/lane-seven-ls13004/charcoal-heather_back.jpg"
+        },
+        {
+          "name": "Denim Heather",
+          "hex": "#757c98",
+          "front": "catalog_images/lane-seven-ls13004/denim-heather_front.jpg",
+          "back": "catalog_images/lane-seven-ls13004/denim-heather_back.jpg"
+        },
+        {
+          "name": "Graphite Heather",
+          "hex": "#928d93",
+          "front": "catalog_images/lane-seven-ls13004/graphite-heather_front.jpg",
+          "back": "catalog_images/lane-seven-ls13004/graphite-heather_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#283651",
+          "front": "catalog_images/lane-seven-ls13004/navy_front.jpg",
+          "back": "catalog_images/lane-seven-ls13004/navy_back.jpg"
+        },
+        {
+          "name": "Royal Heather",
+          "hex": "#5879af",
+          "front": "catalog_images/lane-seven-ls13004/royal-heather_front.jpg",
+          "back": "catalog_images/lane-seven-ls13004/royal-heather_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/lane-seven-ls13004/model_black_front.jpg",
+          "back": "catalog_images/lane-seven-ls13004/model_black_back.jpg"
+        },
+        {
+          "color": "Navy",
+          "front": "catalog_images/lane-seven-ls13004/model_navy_front.jpg",
+          "back": "catalog_images/lane-seven-ls13004/model_navy_back.jpg"
         }
       ]
     }

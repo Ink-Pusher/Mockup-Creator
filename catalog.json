@@ -67368,6 +67368,40 @@
           "back": "catalog_images/independent-trading-co-exp550z/model_saddle_back.jpg"
         }
       ]
+    },
+    {
+      "id": "independent-trading-co-exp560v",
+      "name": "Men's Insulated Canvas Workwear Vest",
+      "brand": "Independent Trading Co",
+      "style": "EXP560V",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#313338",
+          "front": "catalog_images/independent-trading-co-exp560v/black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp560v/black_back.jpg"
+        },
+        {
+          "name": "Saddle",
+          "hex": "#95693d",
+          "front": "catalog_images/independent-trading-co-exp560v/saddle_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp560v/saddle_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/independent-trading-co-exp560v/model_black_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp560v/model_black_back.jpg"
+        },
+        {
+          "color": "Saddle",
+          "front": "catalog_images/independent-trading-co-exp560v/model_saddle_front.jpg",
+          "back": "catalog_images/independent-trading-co-exp560v/model_saddle_back.jpg"
+        }
+      ]
     }
   ]
 }

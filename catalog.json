@@ -66341,6 +66341,40 @@
           "back": "catalog_images/carhartt-ct106438/model_steel_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct107082",
+      "name": "Montana Insulated Hooded Jacket",
+      "brand": "Carhartt",
+      "style": "CT107082",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Red Duck Brown",
+          "hex": "#66432d",
+          "front": "catalog_images/carhartt-ct107082/red-duck-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct107082/red-duck-brown_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#232524",
+          "front": "catalog_images/carhartt-ct107082/black_front.jpg",
+          "back": "catalog_images/carhartt-ct107082/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct107082/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct107082/model_black_back.jpg"
+        },
+        {
+          "color": "Red Duck Brown",
+          "front": "catalog_images/carhartt-ct107082/model_red-duck-brown_front.jpg",
+          "back": "catalog_images/carhartt-ct107082/model_red-duck-brown_back.jpg"
+        }
+      ]
     }
   ]
 }

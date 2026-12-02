@@ -69031,6 +69031,40 @@
           "back": "catalog_images/sport-tek-jst58/model_deep-red_back.jpg"
         }
       ]
+    },
+    {
+      "id": "sport-tek-jst82",
+      "name": "Insulated Letterman Jacket",
+      "brand": "Sport-Tek",
+      "style": "JST82",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black/Vintage Heather",
+          "hex": "#212024",
+          "front": "catalog_images/sport-tek-jst82/black-vintage-heather_front.jpg",
+          "back": "catalog_images/sport-tek-jst82/black-vintage-heather_back.jpg"
+        },
+        {
+          "name": "True Navy/Vintage Heather",
+          "hex": "#272a3a",
+          "front": "catalog_images/sport-tek-jst82/true-navy-vintage-heather_front.jpg",
+          "back": "catalog_images/sport-tek-jst82/true-navy-vintage-heather_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black/Vintage Heather",
+          "front": "catalog_images/sport-tek-jst82/model_black-vintage-heather_front.jpg",
+          "back": "catalog_images/sport-tek-jst82/model_black-vintage-heather_back.jpg"
+        },
+        {
+          "color": "True Navy/Vintage Heather",
+          "front": "catalog_images/sport-tek-jst82/model_true-navy-vintage-heather_front.jpg",
+          "back": "catalog_images/sport-tek-jst82/model_true-navy-vintage-heather_back.jpg"
+        }
+      ]
     }
   ]
 }

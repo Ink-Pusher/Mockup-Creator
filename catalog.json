@@ -66375,6 +66375,44 @@
           "back": "catalog_images/carhartt-ct107082/model_red-duck-brown_back.jpg"
         }
       ]
+    },
+    {
+      "id": "carhartt-ct106432",
+      "name": "Montana Rugged Flex Duck Jacket",
+      "brand": "Carhartt",
+      "style": "CT106432",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Carhartt Brown/Coffee",
+          "hex": "#976435",
+          "front": "catalog_images/carhartt-ct106432/carhartt-brown-coffee_front.jpg",
+          "back": "catalog_images/carhartt-ct106432/carhartt-brown-coffee_back.jpg",
+          "hexes": [
+            "#8d6036",
+            "#4b3c36"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "#202221",
+          "front": "catalog_images/carhartt-ct106432/black_front.jpg",
+          "back": "catalog_images/carhartt-ct106432/black_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/carhartt-ct106432/model_black_front.jpg",
+          "back": "catalog_images/carhartt-ct106432/model_black_back.jpg"
+        },
+        {
+          "color": "Carhartt Brown/Coffee",
+          "front": "catalog_images/carhartt-ct106432/model_carhartt-brown-coffee_front.jpg",
+          "back": "catalog_images/carhartt-ct106432/model_carhartt-brown-coffee_back.jpg"
+        }
+      ]
     }
   ]
 }

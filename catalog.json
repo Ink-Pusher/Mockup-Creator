@@ -66481,6 +66481,22 @@
           "back": "catalog_images/dickies-lj53/navy_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dickies-lc53",
+      "name": "Men's Duck Chore Coat",
+      "brand": "Dickies",
+      "style": "LC53",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Brown Duck",
+          "hex": "#86653d",
+          "front": "catalog_images/dickies-lc53/brown-duck_front.jpg",
+          "back": "catalog_images/dickies-lc53/brown-duck_back.jpg"
+        }
+      ]
     }
   ]
 }

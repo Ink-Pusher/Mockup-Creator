@@ -8617,7 +8617,11 @@
           "name": "Cobalt Blue/Grey",
           "hex": "#0f8bc7",
           "front": "catalog_images/richardson-112fp/cobalt-blue-grey_front.jpg",
-          "back": "catalog_images/richardson-112fp/cobalt-blue-grey_back.jpg"
+          "back": "catalog_images/richardson-112fp/cobalt-blue-grey_back.jpg",
+          "hexes": [
+            "#394d82",
+            "#9b9899"
+          ]
         },
         {
           "name": "Heather Grey/Birch/Army Olive",
@@ -31608,7 +31612,7 @@
           "hex": "#565859",
           "front": "catalog_images/port-authority-c979/deep-black-gusty-grey-storm-grey_front.jpg",
           "hexes": [
-            "#252525",
+            "#2a2a2a",
             "#9a9d9a",
             "#565959"
           ]
@@ -31618,7 +31622,7 @@
           "hex": "#451820",
           "front": "catalog_images/port-authority-c979/deep-black-rich-red-charcoal-heather_front.jpg",
           "hexes": [
-            "#252525",
+            "#2a2a2a",
             "#93212b",
             "#3e3e42"
           ]
@@ -31628,7 +31632,7 @@
           "hex": "#18315a",
           "front": "catalog_images/port-authority-c979/deep-black-true-royal-storm-grey_front.jpg",
           "hexes": [
-            "#252525",
+            "#2a2a2a",
             "#1a4999",
             "#565959"
           ]
@@ -31709,7 +31713,7 @@
           "front": "catalog_images/port-authority-c991/deep-black-gusty-grey-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/deep-black-gusty-grey-marshmallow_back.jpg",
           "hexes": [
-            "#252525",
+            "#2a2a2a",
             "#9a9d9a",
             "#f1f1e9"
           ]
@@ -31720,7 +31724,7 @@
           "front": "catalog_images/port-authority-c991/deep-black-rich-red-marshmallow_front.jpg",
           "back": "catalog_images/port-authority-c991/deep-black-rich-red-marshmallow_back.jpg",
           "hexes": [
-            "#252525",
+            "#2a2a2a",
             "#93212b",
             "#f1f1e9"
           ]
@@ -68331,6 +68335,58 @@
           "color": "Denim",
           "front": "catalog_images/port-authority-j7620/model_denim_front.jpg",
           "back": "catalog_images/port-authority-j7620/model_denim_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "port-authority-j850",
+      "name": "Packable Puffy Jacket",
+      "brand": "Port Authority",
+      "style": "J850",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Deep Black",
+          "hex": "#303030",
+          "front": "catalog_images/port-authority-j850/deep-black_front.jpg",
+          "back": "catalog_images/port-authority-j850/deep-black_back.jpg"
+        },
+        {
+          "name": "Sterling Grey/Graphite",
+          "hex": "#565552",
+          "front": "catalog_images/port-authority-j850/sterling-grey-graphite_front.jpg",
+          "back": "catalog_images/port-authority-j850/sterling-grey-graphite_back.jpg"
+        },
+        {
+          "name": "Cobalt Blue",
+          "hex": "#394d82",
+          "front": "catalog_images/port-authority-j850/cobalt-blue_front.jpg",
+          "back": "catalog_images/port-authority-j850/cobalt-blue_back.jpg"
+        },
+        {
+          "name": "Tree Green/Marine Green",
+          "hex": "#324f48",
+          "front": "catalog_images/port-authority-j850/tree-green-marine-green_front.jpg",
+          "back": "catalog_images/port-authority-j850/tree-green-marine-green_back.jpg"
+        },
+        {
+          "name": "Fire Red/Graphite",
+          "hex": "#aa3b3a",
+          "front": "catalog_images/port-authority-j850/fire-red-graphite_front.jpg",
+          "back": "catalog_images/port-authority-j850/fire-red-graphite_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Deep Black",
+          "front": "catalog_images/port-authority-j850/model_deep-black_front.jpg",
+          "back": "catalog_images/port-authority-j850/model_deep-black_back.jpg"
+        },
+        {
+          "color": "Fire Red/Graphite",
+          "front": "catalog_images/port-authority-j850/model_fire-red-graphite_front.jpg",
+          "back": "catalog_images/port-authority-j850/model_fire-red-graphite_back.jpg"
         }
       ]
     }

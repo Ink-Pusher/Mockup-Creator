@@ -65378,6 +65378,108 @@
           "back": "catalog_images/independent-trading-co-prm33sbp/model_nickel_back.jpg"
         }
       ]
+    },
+    {
+      "id": "independent-trading-co-ind40rp",
+      "name": "Unisex Raglan Hooded Sweatshirt",
+      "brand": "Independent Trading Co",
+      "style": "IND40RP",
+      "kind": "hoodie",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Charcoal Heather/Army Heather",
+          "hex": "#343730",
+          "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-army-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-army-heather_back.jpg",
+          "hexes": [
+            "#3a3d40",
+            "#544f3c"
+          ]
+        },
+        {
+          "name": "Charcoal Heather/Black",
+          "hex": "#2e2e2a",
+          "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-black_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-black_back.jpg",
+          "hexes": [
+            "#3a3d40",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Charcoal Heather/Burgundy Heather",
+          "hex": "#363133",
+          "front": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-burgundy-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/charcoal-heather-burgundy-heather_back.jpg",
+          "hexes": [
+            "#3a3d40",
+            "#974b55"
+          ]
+        },
+        {
+          "name": "Gunmetal Heather/Army Heather",
+          "hex": "#808076",
+          "front": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-army-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-army-heather_back.jpg",
+          "hexes": [
+            "#858789",
+            "#544f3c"
+          ]
+        },
+        {
+          "name": "Gunmetal Heather/Black",
+          "hex": "#7b7c7e",
+          "front": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-black_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-black_back.jpg",
+          "hexes": [
+            "#858789",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Gunmetal Heather/Burgundy Heather",
+          "hex": "#8a8780",
+          "front": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-burgundy-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-burgundy-heather_back.jpg",
+          "hexes": [
+            "#858789",
+            "#974b55"
+          ]
+        },
+        {
+          "name": "Gunmetal Heather/Charcoal Heather",
+          "hex": "#7d7d7f",
+          "front": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-charcoal-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-charcoal-heather_back.jpg",
+          "hexes": [
+            "#858789",
+            "#3a3d40"
+          ]
+        },
+        {
+          "name": "Gunmetal Heather/Classic Navy Heather",
+          "hex": "#827e7b",
+          "front": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-classic-navy-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/gunmetal-heather-classic-navy-heather_back.jpg",
+          "hexes": [
+            "#858789",
+            "#373d4b"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "color": "Charcoal Heather/Army Heather",
+          "front": "catalog_images/independent-trading-co-ind40rp/model_charcoal-heather-army-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/model_charcoal-heather-army-heather_back.jpg"
+        },
+        {
+          "color": "Gunmetal Heather/Army Heather",
+          "front": "catalog_images/independent-trading-co-ind40rp/model_gunmetal-heather-army-heather_front.jpg",
+          "back": "catalog_images/independent-trading-co-ind40rp/model_gunmetal-heather-army-heather_back.jpg"
+        }
+      ]
     }
   ]
 }

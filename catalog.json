@@ -2082,7 +2082,7 @@
           "front": "catalog_images/richardson-112/loden-black_front.jpg",
           "back": "catalog_images/richardson-112/loden-black_back.jpg",
           "hexes": [
-            "#666555",
+            "#656557",
             "#222123"
           ]
         },
@@ -3783,7 +3783,7 @@
           "front": "catalog_images/richardson-112re/loden-black_front.jpg",
           "back": "catalog_images/richardson-112re/loden-black_back.jpg",
           "hexes": [
-            "#666555",
+            "#656557",
             "#222123"
           ]
         },
@@ -3793,7 +3793,7 @@
           "front": "catalog_images/richardson-112re/loden-khaki_front.jpg",
           "back": "catalog_images/richardson-112re/loden-khaki_back.jpg",
           "hexes": [
-            "#666555",
+            "#656557",
             "#b7a585"
           ]
         },
@@ -10060,7 +10060,7 @@
           "front": "catalog_images/richardson-256/loden-amber-gold_front.jpg",
           "back": "catalog_images/richardson-256/loden-amber-gold_back.jpg",
           "hexes": [
-            "#666555",
+            "#656557",
             "#9c7942"
           ]
         },
@@ -26512,118 +26512,6 @@
       ]
     },
     {
-      "id": "lane-seven-ls16005",
-      "name": "Urban Heavy Tee",
-      "brand": "Lane Seven",
-      "style": "LS16005",
-      "kind": "tee",
-      "popular": false,
-      "colors": [
-        {
-          "name": "Forest Green",
-          "hex": "#174332",
-          "front": "catalog_images/lane-seven-ls16005/forest-green_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/forest-green_back.jpg"
-        },
-        {
-          "name": "PFD",
-          "hex": "#ece8e5",
-          "front": "catalog_images/lane-seven-ls16005/pfd_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pfd_back.jpg"
-        },
-        {
-          "name": "Pigment Black",
-          "hex": "#323337",
-          "front": "catalog_images/lane-seven-ls16005/pigment-black_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-black_back.jpg"
-        },
-        {
-          "name": "Pigment Burro",
-          "hex": "#dfc4ae",
-          "front": "catalog_images/lane-seven-ls16005/pigment-burro_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-burro_back.jpg"
-        },
-        {
-          "name": "Pigment French Oak",
-          "hex": "#e6ded0",
-          "front": "catalog_images/lane-seven-ls16005/pigment-french-oak_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-french-oak_back.jpg"
-        },
-        {
-          "name": "Pigment Grape Ice",
-          "hex": "#a2b6db",
-          "front": "catalog_images/lane-seven-ls16005/pigment-grape-ice_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-grape-ice_back.jpg"
-        },
-        {
-          "name": "Pigment Lunar Rock",
-          "hex": "#ececec",
-          "front": "catalog_images/lane-seven-ls16005/pigment-lunar-rock_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-lunar-rock_back.jpg"
-        },
-        {
-          "name": "Pigment Midnight Navy",
-          "hex": "#334b55",
-          "front": "catalog_images/lane-seven-ls16005/pigment-midnight-navy_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-midnight-navy_back.jpg"
-        },
-        {
-          "name": "Pigment Oil Green",
-          "hex": "#c4d2b9",
-          "front": "catalog_images/lane-seven-ls16005/pigment-oil-green_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-oil-green_back.jpg"
-        },
-        {
-          "name": "Pigment Peanut Butter",
-          "hex": "#e6b33f",
-          "front": "catalog_images/lane-seven-ls16005/pigment-peanut-butter_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-peanut-butter_back.jpg"
-        },
-        {
-          "name": "Pigment Pebble Blue",
-          "hex": "#74accb",
-          "front": "catalog_images/lane-seven-ls16005/pigment-pebble-blue_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-pebble-blue_back.jpg"
-        },
-        {
-          "name": "Pigment Pistachio",
-          "hex": "#eae7d4",
-          "front": "catalog_images/lane-seven-ls16005/pigment-pistachio_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-pistachio_back.jpg"
-        },
-        {
-          "name": "Pigment Salmon",
-          "hex": "#f6d6cc",
-          "front": "catalog_images/lane-seven-ls16005/pigment-salmon_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-salmon_back.jpg"
-        },
-        {
-          "name": "Pigment Tornado",
-          "hex": "#7d7878",
-          "front": "catalog_images/lane-seven-ls16005/pigment-tornado_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-tornado_back.jpg"
-        },
-        {
-          "name": "Pigment White",
-          "hex": "#f0eff4",
-          "front": "catalog_images/lane-seven-ls16005/pigment-white_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/pigment-white_back.jpg"
-        }
-      ],
-      "models": [
-        {
-          "color": "Pigment Black",
-          "front": "catalog_images/lane-seven-ls16005/model_pigment-black_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/model_pigment-black_back.jpg"
-        },
-        {
-          "color": "Pigment Pebble Blue",
-          "front": "catalog_images/lane-seven-ls16005/model_pigment-pebble-blue_front.jpg",
-          "back": "catalog_images/lane-seven-ls16005/model_pigment-pebble-blue_back.jpg"
-        }
-      ]
-    },
-    {
       "id": "lane-seven-ls17005",
       "name": "Heavy Core Tee",
       "brand": "Lane Seven",
@@ -32747,7 +32635,7 @@
           "front": "catalog_images/richardson-110/loden-black_front.jpg",
           "back": "catalog_images/richardson-110/loden-black_back.jpg",
           "hexes": [
-            "#666555",
+            "#656557",
             "#222123"
           ]
         },
@@ -32817,7 +32705,7 @@
           "back": "catalog_images/richardson-112wf/khaki-loden_back.jpg",
           "hexes": [
             "#b7a585",
-            "#666555"
+            "#656557"
           ]
         },
         {
@@ -59380,7 +59268,7 @@
           "front": "catalog_images/richardson-511/loden-black_front.jpg",
           "back": "catalog_images/richardson-511/loden-black_back.jpg",
           "hexes": [
-            "#666555",
+            "#656557",
             "#222123"
           ]
         },
@@ -63070,6 +62958,228 @@
         {
           "front": "catalog_images/as-colour-1125/model_front.jpg"
         }
+      ]
+    },
+    {
+      "id": "lane-seven-ls16005",
+      "name": "Unisex Urban Heavyweight Tee",
+      "brand": "Lane Seven",
+      "style": "LS16005",
+      "kind": "tee",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Forest Green",
+          "hex": "#174332",
+          "front": "catalog_images/lane-seven-ls16005/forest-green_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/forest-green_back.jpg"
+        },
+        {
+          "name": "PFD",
+          "hex": "#ece8e5",
+          "front": "catalog_images/lane-seven-ls16005/pfd_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pfd_back.jpg"
+        },
+        {
+          "name": "Pigment Black",
+          "hex": "#323337",
+          "front": "catalog_images/lane-seven-ls16005/pigment-black_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-black_back.jpg"
+        },
+        {
+          "name": "Pigment Burro",
+          "hex": "#dfc4ae",
+          "front": "catalog_images/lane-seven-ls16005/pigment-burro_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-burro_back.jpg"
+        },
+        {
+          "name": "Pigment French Oak",
+          "hex": "#e6ded0",
+          "front": "catalog_images/lane-seven-ls16005/pigment-french-oak_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-french-oak_back.jpg"
+        },
+        {
+          "name": "Pigment Grape Ice",
+          "hex": "#a2b6db",
+          "front": "catalog_images/lane-seven-ls16005/pigment-grape-ice_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-grape-ice_back.jpg"
+        },
+        {
+          "name": "Pigment Lunar Rock",
+          "hex": "#ececec",
+          "front": "catalog_images/lane-seven-ls16005/pigment-lunar-rock_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-lunar-rock_back.jpg"
+        },
+        {
+          "name": "Pigment Midnight Navy",
+          "hex": "#334b55",
+          "front": "catalog_images/lane-seven-ls16005/pigment-midnight-navy_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-midnight-navy_back.jpg"
+        },
+        {
+          "name": "Pigment Oil Green",
+          "hex": "#c4d2b9",
+          "front": "catalog_images/lane-seven-ls16005/pigment-oil-green_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-oil-green_back.jpg"
+        },
+        {
+          "name": "Pigment Peanut Butter",
+          "hex": "#e6b33f",
+          "front": "catalog_images/lane-seven-ls16005/pigment-peanut-butter_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-peanut-butter_back.jpg"
+        },
+        {
+          "name": "Pigment Pebble Blue",
+          "hex": "#74accb",
+          "front": "catalog_images/lane-seven-ls16005/pigment-pebble-blue_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-pebble-blue_back.jpg"
+        },
+        {
+          "name": "Pigment Pistachio",
+          "hex": "#eae7d4",
+          "front": "catalog_images/lane-seven-ls16005/pigment-pistachio_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-pistachio_back.jpg"
+        },
+        {
+          "name": "Pigment Salmon",
+          "hex": "#f6d6cc",
+          "front": "catalog_images/lane-seven-ls16005/pigment-salmon_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-salmon_back.jpg"
+        },
+        {
+          "name": "Pigment Tornado",
+          "hex": "#7d7878",
+          "front": "catalog_images/lane-seven-ls16005/pigment-tornado_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-tornado_back.jpg"
+        },
+        {
+          "name": "Pigment White",
+          "hex": "#f0eff4",
+          "front": "catalog_images/lane-seven-ls16005/pigment-white_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/pigment-white_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Pigment Black",
+          "front": "catalog_images/lane-seven-ls16005/model_pigment-black_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/model_pigment-black_back.jpg"
+        },
+        {
+          "color": "Pigment Pebble Blue",
+          "front": "catalog_images/lane-seven-ls16005/model_pigment-pebble-blue_front.jpg",
+          "back": "catalog_images/lane-seven-ls16005/model_pigment-pebble-blue_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "richardson-112fpc",
+      "name": "Five-Panel Champ Trucker Cap",
+      "brand": "Richardson",
+      "style": "112FPC",
+      "kind": "hat",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#f1f1f1",
+          "front": "catalog_images/richardson-112fpc/white_front.jpg",
+          "back": "catalog_images/richardson-112fpc/white_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#1e1e1e",
+          "front": "catalog_images/richardson-112fpc/black_front.jpg",
+          "back": "catalog_images/richardson-112fpc/black_back.jpg"
+        },
+        {
+          "name": "Black/ Birch",
+          "hex": "#212121",
+          "front": "catalog_images/richardson-112fpc/black-birch_front.jpg",
+          "back": "catalog_images/richardson-112fpc/black-birch_back.jpg",
+          "hexes": [
+            "#222123",
+            "#d5c6a7"
+          ]
+        },
+        {
+          "name": "Birch/ Brown/ Loden",
+          "hex": "#d6d1c2",
+          "front": "catalog_images/richardson-112fpc/birch-brown-loden_front.jpg",
+          "back": "catalog_images/richardson-112fpc/birch-brown-loden_back.jpg",
+          "hexes": [
+            "#d5c6a7",
+            "#4c3831",
+            "#656557"
+          ]
+        },
+        {
+          "name": "Caramel/ Black",
+          "hex": "#8c633f",
+          "front": "catalog_images/richardson-112fpc/caramel-black_front.jpg",
+          "back": "catalog_images/richardson-112fpc/caramel-black_back.jpg",
+          "hexes": [
+            "#935e31",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Charcoal/ Ice Grey",
+          "hex": "#505054",
+          "front": "catalog_images/richardson-112fpc/charcoal-ice-grey_front.jpg",
+          "back": "catalog_images/richardson-112fpc/charcoal-ice-grey_back.jpg"
+        },
+        {
+          "name": "Heather Grey/ Black",
+          "hex": "#7c7f81",
+          "front": "catalog_images/richardson-112fpc/heather-grey-black_front.jpg",
+          "back": "catalog_images/richardson-112fpc/heather-grey-black_back.jpg",
+          "hexes": [
+            "#b4b2b3",
+            "#222123"
+          ]
+        },
+        {
+          "name": "Khaki/ Coffee",
+          "hex": "#b2a58e",
+          "front": "catalog_images/richardson-112fpc/khaki-coffee_front.jpg",
+          "back": "catalog_images/richardson-112fpc/khaki-coffee_back.jpg",
+          "hexes": [
+            "#b7a585",
+            "#4b3c36"
+          ]
+        },
+        {
+          "name": "Loden",
+          "hex": "#646659",
+          "front": "catalog_images/richardson-112fpc/loden_front.jpg",
+          "back": "catalog_images/richardson-112fpc/loden_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#181f30",
+          "front": "catalog_images/richardson-112fpc/navy_front.jpg",
+          "back": "catalog_images/richardson-112fpc/navy_back.jpg"
+        },
+        {
+          "name": "Navy/ Birch/ Red",
+          "hex": "#282130",
+          "front": "catalog_images/richardson-112fpc/navy-birch-red_front.jpg",
+          "back": "catalog_images/richardson-112fpc/navy-birch-red_back.jpg",
+          "hexes": [
+            "#263041",
+            "#d5c6a7",
+            "#b7182e"
+          ]
+        }
+      ],
+      "hatTags": [
+        "trucker",
+        "structured",
+        "5-panel",
+        "snapback",
+        "cotton-twill",
+        "mesh"
       ]
     }
   ]

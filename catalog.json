@@ -67218,6 +67218,76 @@
           "back": "catalog_images/dri-duck-5323/model_graphite_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dri-duck-5350",
+      "name": "Men's Motion Soft Shell Jacket",
+      "brand": "DRI DUCK",
+      "style": "5350",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#232325",
+          "front": "catalog_images/dri-duck-5350/black_front.jpg",
+          "back": "catalog_images/dri-duck-5350/black_back.jpg"
+        },
+        {
+          "name": "Black Heather/Black",
+          "hex": "#787879",
+          "front": "catalog_images/dri-duck-5350/black-heather-black_front.jpg",
+          "back": "catalog_images/dri-duck-5350/black-heather-black_back.jpg",
+          "hexes": [
+            "#2f2e30",
+            "#232223"
+          ]
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#303032",
+          "front": "catalog_images/dri-duck-5350/charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5350/charcoal_back.jpg"
+        },
+        {
+          "name": "Deep Blue/Charcoal",
+          "hex": "#23334c",
+          "front": "catalog_images/dri-duck-5350/deep-blue-charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5350/deep-blue-charcoal_back.jpg",
+          "hexes": [
+            "#273673",
+            "#4c4a4c"
+          ]
+        },
+        {
+          "name": "Red/Charcoal",
+          "hex": "#c40422",
+          "front": "catalog_images/dri-duck-5350/red-charcoal_front.jpg",
+          "back": "catalog_images/dri-duck-5350/red-charcoal_back.jpg",
+          "hexes": [
+            "#b7182e",
+            "#4c4a4c"
+          ]
+        },
+        {
+          "name": "Saddle",
+          "hex": "#9d6735",
+          "front": "catalog_images/dri-duck-5350/saddle_front.jpg",
+          "back": "catalog_images/dri-duck-5350/saddle_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dri-duck-5350/model_black_front.jpg",
+          "back": "catalog_images/dri-duck-5350/model_black_back.jpg"
+        },
+        {
+          "color": "Saddle",
+          "front": "catalog_images/dri-duck-5350/model_saddle_front.jpg",
+          "back": "catalog_images/dri-duck-5350/model_saddle_back.jpg"
+        }
+      ]
     }
   ]
 }

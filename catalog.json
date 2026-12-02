@@ -66497,6 +66497,40 @@
           "back": "catalog_images/dickies-lc53/brown-duck_back.jpg"
         }
       ]
+    },
+    {
+      "id": "dickies-tj55",
+      "name": "Unisex Insulated Industrial Eisenhower Jacket",
+      "brand": "Dickies",
+      "style": "TJ55",
+      "kind": "jacket",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#27282d",
+          "front": "catalog_images/dickies-tj55/black_front.jpg",
+          "back": "catalog_images/dickies-tj55/black_back.jpg"
+        },
+        {
+          "name": "Dark Navy",
+          "hex": "#333a47",
+          "front": "catalog_images/dickies-tj55/dark-navy_front.jpg",
+          "back": "catalog_images/dickies-tj55/dark-navy_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "color": "Black",
+          "front": "catalog_images/dickies-tj55/model_black_front.jpg",
+          "back": "catalog_images/dickies-tj55/model_black_back.jpg"
+        },
+        {
+          "color": "Dark Navy",
+          "front": "catalog_images/dickies-tj55/model_dark-navy_front.jpg",
+          "back": "catalog_images/dickies-tj55/model_dark-navy_back.jpg"
+        }
+      ]
     }
   ]
 }

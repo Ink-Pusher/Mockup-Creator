@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <style>
   /* ---------- Design tokens ----------
      Deliberately identical to the Mockup Studio's tokens (same hex values,
@@ -163,6 +163,20 @@
     grid-column:1/-1; text-align:center; padding:48px 10px; color:var(--grey); font-size:14px;
   }
   .product-grid-error{color:#b33;}
+  /* loading animation: blanks in the site's colors slide along a clothing rack (shown until the catalog draws) */
+  .ipl{grid-column:1/-1;display:grid;justify-items:center;gap:10px;padding:48px 10px 64px;text-align:center}
+  .ipl svg{width:min(380px,100%);height:auto;overflow:visible;margin-bottom:8px}
+  .ipl svg *{transform-box:fill-box}
+  .ipl .ipl-track{animation:ipl-track 4.8s linear infinite}
+  @keyframes ipl-track{to{transform:translateX(-240px)}}
+  .ipl .ipl-swing{transform-origin:center top;animation:ipl-swing 1.6s ease-in-out infinite alternate}
+  .ipl .ipl-swing.d1{animation-delay:-.4s}.ipl .ipl-swing.d2{animation-delay:-.8s}.ipl .ipl-swing.d3{animation-delay:-1.2s}
+  @keyframes ipl-swing{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+  .ipl b{font:800 15px Poppins,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--ink)}
+  .ipl .ipl-sub{font-size:13px;color:var(--grey);max-width:34ch;line-height:1.45}
+  .ipl-retry{margin-top:12px;font:800 14px Poppins,sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--ink);background:var(--mint);border:3px solid var(--ink);border-radius:12px;padding:11px 18px;box-shadow:4px 4px 0 var(--ink);cursor:pointer}
+  .ipl-retry:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+  @media (prefers-reduced-motion:reduce){.ipl .ipl-track,.ipl .ipl-swing{animation:none}}
 
   @media (max-width:640px){
     .product-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;}
@@ -508,14 +522,14 @@
         </div>
         <span class="hint" id="viewHint">Switch to see every product in one list</span>
       </div>
-      <div id="featuredView"></div>
+      <div id="featuredView"><div class="ipl" role="status"><svg viewBox="0 -6 240 84" aria-hidden="true"><defs><linearGradient id="iplFade"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="iplMask" maskUnits="userSpaceOnUse" x="0" y="-10" width="240" height="150"><rect x="0" y="-10" width="240" height="150" fill="url(#iplFade)"/></mask><g id="iplShirt"><path d="M38 8L20 14L4 34L18 46L28 38V102H92V38L102 46L116 34L100 14L82 8C78 18 70 22 60 22C50 22 42 18 38 8Z" stroke="#0d0d0d" stroke-width="6" stroke-linejoin="round"/></g><g id="iplHanger"><path d="M60 -4c0-6 8-6 8 0s-8 4-8 10l-22 12h44l-22-12" fill="none" stroke="#0d0d0d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></defs><line x1="0" y1="14" x2="240" y2="14" stroke="#0d0d0d" stroke-width="4" stroke-linecap="round"/><g mask="url(#iplMask)"><g class="ipl-track"><g transform="translate(6 12) scale(.46)"><g class="ipl-swing d0"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#2ee6a8"/></g></g><g transform="translate(66 12) scale(.46)"><g class="ipl-swing d1"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#4b7bff"/></g></g><g transform="translate(126 12) scale(.46)"><g class="ipl-swing d2"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#ff8a3d"/></g></g><g transform="translate(186 12) scale(.46)"><g class="ipl-swing d3"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#ff6fb5"/></g></g><g transform="translate(246 12) scale(.46)"><g class="ipl-swing d0"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#2ee6a8"/></g></g><g transform="translate(306 12) scale(.46)"><g class="ipl-swing d1"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#4b7bff"/></g></g><g transform="translate(366 12) scale(.46)"><g class="ipl-swing d2"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#ff8a3d"/></g></g><g transform="translate(426 12) scale(.46)"><g class="ipl-swing d3"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#ff6fb5"/></g></g></g></g></svg><b>Loading the catalog</b><span class="ipl-sub">Racking up every style&#x2026;</span></div></div>
       <div class="search-banner" id="searchBanner" style="display:none"></div>
       <div class="sortbar" id="sortBar" style="display:none">
         <span class="sort-label">Sort</span>
         <div class="view-seg" role="group" aria-label="Sort products" id="sortSeg"></div>
       </div>
       <div class="product-grid" id="productGrid" style="display:none">
-        <div class="product-grid-loading">Loading catalog&#x2026;</div>
+        <div class="ipl" role="status"><svg viewBox="0 -6 240 84" aria-hidden="true"><defs><linearGradient id="iplFade"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="iplMask" maskUnits="userSpaceOnUse" x="0" y="-10" width="240" height="150"><rect x="0" y="-10" width="240" height="150" fill="url(#iplFade)"/></mask><g id="iplShirt"><path d="M38 8L20 14L4 34L18 46L28 38V102H92V38L102 46L116 34L100 14L82 8C78 18 70 22 60 22C50 22 42 18 38 8Z" stroke="#0d0d0d" stroke-width="6" stroke-linejoin="round"/></g><g id="iplHanger"><path d="M60 -4c0-6 8-6 8 0s-8 4-8 10l-22 12h44l-22-12" fill="none" stroke="#0d0d0d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></defs><line x1="0" y1="14" x2="240" y2="14" stroke="#0d0d0d" stroke-width="4" stroke-linecap="round"/><g mask="url(#iplMask)"><g class="ipl-track"><g transform="translate(6 12) scale(.46)"><g class="ipl-swing d0"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#2ee6a8"/></g></g><g transform="translate(66 12) scale(.46)"><g class="ipl-swing d1"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#4b7bff"/></g></g><g transform="translate(126 12) scale(.46)"><g class="ipl-swing d2"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#ff8a3d"/></g></g><g transform="translate(186 12) scale(.46)"><g class="ipl-swing d3"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#ff6fb5"/></g></g><g transform="translate(246 12) scale(.46)"><g class="ipl-swing d0"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#2ee6a8"/></g></g><g transform="translate(306 12) scale(.46)"><g class="ipl-swing d1"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#4b7bff"/></g></g><g transform="translate(366 12) scale(.46)"><g class="ipl-swing d2"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#ff8a3d"/></g></g><g transform="translate(426 12) scale(.46)"><g class="ipl-swing d3"><use href="#iplHanger"/><use href="#iplShirt" transform="translate(0 16)" fill="#ff6fb5"/></g></g></g></g></svg><b>Loading the catalog</b><span class="ipl-sub">Racking up every style&#x2026;</span></div>
       </div>
     </main>
   </div>
@@ -583,7 +597,7 @@ const PRODUCT_DETAIL_PAGE_URL = "/product-detail";
 const SUPABASE_URL = "https://wkmwqqtwijimkqfijjrc.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_1ik4UyMIim4n-3FbWCzRRA_kHCy0N5G";
 let supabaseClient = null;
-if(SUPABASE_URL && SUPABASE_ANON_KEY){
+if(SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase && window.supabase.createClient){
   supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 }
 async function loadOverrides(){
@@ -815,21 +829,43 @@ const pendingBrandParam = new URLSearchParams(location.search).get("brand");   /
 const pendingSearchParam = new URLSearchParams(location.search).get("q");
 
 // ---------- Load catalog ----------
+// The loading animation (also in the page markup above, so it shows from the first paint)
+const LOADER_HTML = document.querySelector("#featuredView .ipl") ? document.querySelector("#featuredView .ipl").outerHTML : "";
+// After 8 seconds, say it's still coming rather than leaving people guessing
+setTimeout(() => document.querySelectorAll(".ipl .ipl-sub").forEach(el => { el.textContent = "Still loading. This can take a little longer on a slow connection."; }), 8000);
+// A request that never answers must not hold the page forever: give up after ms and use fallback
+function withTimeout(p, ms, fallback){ return Promise.race([p, new Promise(ok => setTimeout(() => ok(fallback), ms))]); }
+// jsDelivr serves the same GitHub file from its own CDN: used only if GitHub is slow or down
+const CATALOG_MIRROR = "https://cdn.jsdelivr.net/gh/Ink-Pusher/Mockup-Creator@main/catalog.json";
+async function getJSON(url, ms){
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), ms);
+  try {
+    const r = await fetch(url, { signal: ctl.signal });
+    if(!r.ok) throw new Error(`HTTP ${r.status}`);
+    return await r.json();
+  } finally { clearTimeout(t); }
+}
+async function fetchCatalog(){
+  // The query string changes every 2 minutes: new products still show within a couple of minutes
+  // (GitHub's own CDN caches for about 5 anyway), but a repeat visit reuses the browser's copy
+  // instead of downloading the whole 2.4 MB catalog again every time.
+  const v = Math.floor(Date.now() / 120000);
+  try { return await getJSON(`${CATALOG_URL}?t=${v}`, 12000); }
+  catch(err){
+    console.warn("[apparel-catalog] GitHub copy slow or failed, trying the mirror:", err);
+    return await getJSON(`${CATALOG_MIRROR}?t=${v}`, 15000);
+  }
+}
 async function loadCatalog(){
   const grid = document.getElementById("productGrid");
   try {
-    // Cache-busting query param for the same reason as the Mockup Studio:
-    // GitHub's own CDN caches raw.githubusercontent.com responses for a
-    // few minutes independently of the browser, so a plain fetch can
-    // still serve a stale catalog right after a product is added.
-    const [res, overridesById] = await Promise.all([
-      fetch(`${CATALOG_URL}?t=${Date.now()}`, { cache: "no-store" }),
-      loadOverrides(),
-      loadSortData(),
+    // catalog.json (see fetchCatalog), hidden products and sort data, all at once
+    const [data, overridesById] = await Promise.all([
+      fetchCatalog(),
+      withTimeout(loadOverrides(), 15000, new Map()),   // hidden products: worth waiting a while for
+      withTimeout(loadSortData(), 8000),                // sort data: the page works without it
     ]);
-    featuredDataPromise = loadFeaturedData();
-    if(!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
+    featuredDataPromise = featuredDataPromise || loadFeaturedData();
     if(!data.products || !data.products.length){
       grid.innerHTML = `<div class="product-grid-error">The catalog loaded but listed zero products.</div>`;
       return;
@@ -903,7 +939,13 @@ async function loadCatalog(){
     maybeRestoreScroll();
   } catch (err) {
     console.error("[apparel-catalog] failed to load catalog:", err);
-    grid.innerHTML = `<div class="product-grid-error">Couldn't load the catalog right now. Please refresh, or check back shortly.</div>`;
+    // say so where people are looking (the Featured view hides the grid), with a way to try again
+    const msg = `<div class="ipl" role="alert"><b>The catalog didn't load</b><span class="ipl-sub">That's usually a slow or dropped connection. Give it another go.</span><button type="button" class="ipl-retry">Try again</button></div>`;
+    grid.innerHTML = msg;
+    const fv = document.getElementById("featuredView"); if(fv) fv.innerHTML = msg;
+    document.querySelectorAll(".ipl-retry").forEach(b => b.addEventListener("click", () => {
+      grid.innerHTML = LOADER_HTML; if(fv) fv.innerHTML = LOADER_HTML; loadCatalog();
+    }));
   }
 }
 
@@ -1842,7 +1884,7 @@ function distributorsHTML(){
 function renderFeatured(){
   const root = document.getElementById("featuredView");
   if(!featuredData){
-    root.innerHTML = `<div class="product-grid-loading">Loading&#x2026;</div>`;
+    root.innerHTML = LOADER_HTML;
     (featuredDataPromise || (featuredDataPromise = loadFeaturedData())).then(d => { featuredData = d; if(state.view === "featured") renderFeatured(); });
     return;
   }

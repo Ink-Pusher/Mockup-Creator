@@ -69417,6 +69417,99 @@
         "snapback",
         "cotton-twill"
       ]
+    },
+    {
+      "id": "valucap-sp510",
+      "name": "Pigment-Dyed Trucker Cap",
+      "brand": "Valucap",
+      "style": "SP510",
+      "kind": "hat",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Aqua/Stone",
+          "hex": "#83c4cc",
+          "front": "catalog_images/valucap-sp510/aqua-stone_front.jpg",
+          "back": "catalog_images/valucap-sp510/aqua-stone_back.jpg",
+          "hexes": [
+            "#5fbfd4",
+            "#cbc3b5"
+          ]
+        },
+        {
+          "name": "Black/Stone",
+          "hex": "#494a4e",
+          "front": "catalog_images/valucap-sp510/black-stone_front.jpg",
+          "back": "catalog_images/valucap-sp510/black-stone_back.jpg",
+          "hexes": [
+            "#232223",
+            "#cbc3b5"
+          ]
+        },
+        {
+          "name": "Brown/Stone",
+          "hex": "#675349",
+          "front": "catalog_images/valucap-sp510/brown-stone_front.jpg",
+          "back": "catalog_images/valucap-sp510/brown-stone_back.jpg",
+          "hexes": [
+            "#4b372e",
+            "#cbc3b5"
+          ]
+        },
+        {
+          "name": "Forest/Stone",
+          "hex": "#4d5654",
+          "front": "catalog_images/valucap-sp510/forest-stone_front.jpg",
+          "back": "catalog_images/valucap-sp510/forest-stone_back.jpg",
+          "hexes": [
+            "#233c32",
+            "#cbc3b5"
+          ]
+        },
+        {
+          "name": "Navy/Stone",
+          "hex": "#53657c",
+          "front": "catalog_images/valucap-sp510/navy-stone_front.jpg",
+          "back": "catalog_images/valucap-sp510/navy-stone_back.jpg",
+          "hexes": [
+            "#263040",
+            "#cbc3b5"
+          ]
+        },
+        {
+          "name": "Navy/Texas/Stone",
+          "hex": "#686468",
+          "front": "catalog_images/valucap-sp510/navy-texas-stone_front.jpg",
+          "back": "catalog_images/valucap-sp510/navy-texas-stone_back.jpg"
+        },
+        {
+          "name": "Royal/Stone",
+          "hex": "#405372",
+          "front": "catalog_images/valucap-sp510/royal-stone_front.jpg",
+          "back": "catalog_images/valucap-sp510/royal-stone_back.jpg",
+          "hexes": [
+            "#27569a",
+            "#cbc3b5"
+          ]
+        },
+        {
+          "name": "Stone/Stone",
+          "hex": "#cac7be",
+          "front": "catalog_images/valucap-sp510/stone-stone_front.jpg",
+          "back": "catalog_images/valucap-sp510/stone-stone_back.jpg",
+          "hexes": [
+            "#cbc3b5",
+            "#cbc3b5"
+          ]
+        }
+      ],
+      "hatTags": [
+        "trucker",
+        "dad",
+        "unstructured",
+        "6-panel",
+        "snapback"
+      ]
     }
   ]
 }

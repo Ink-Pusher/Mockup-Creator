@@ -69141,6 +69141,84 @@
           "back": "catalog_images/sport-tek-jst66/model_purple_back.jpg"
         }
       ]
+    },
+    {
+      "id": "richardson-323fpc",
+      "name": "Full Fabric Five-Panel Champ Cap",
+      "brand": "Richardson",
+      "style": "323FPC",
+      "kind": "hat",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#292929",
+          "front": "catalog_images/richardson-323fpc/black_front.jpg",
+          "back": "catalog_images/richardson-323fpc/black_back.jpg"
+        },
+        {
+          "name": "Cream/Black",
+          "hex": "#c7bdaf",
+          "front": "catalog_images/richardson-323fpc/cream-black_front.jpg",
+          "back": "catalog_images/richardson-323fpc/cream-black_back.jpg",
+          "hexes": [
+            "#d9c9be",
+            "#232223"
+          ]
+        },
+        {
+          "name": "Cream/Caramel",
+          "hex": "#d2c3b0",
+          "front": "catalog_images/richardson-323fpc/cream-caramel_front.jpg",
+          "back": "catalog_images/richardson-323fpc/cream-caramel_back.jpg",
+          "hexes": [
+            "#d9c9be",
+            "#935e31"
+          ]
+        },
+        {
+          "name": "Cream/Dark Green",
+          "hex": "#cac2b4",
+          "front": "catalog_images/richardson-323fpc/cream-dark-green_front.jpg",
+          "back": "catalog_images/richardson-323fpc/cream-dark-green_back.jpg",
+          "hexes": [
+            "#d9c9be",
+            "#253f38"
+          ]
+        },
+        {
+          "name": "Cream/Navy",
+          "hex": "#c6bdb1",
+          "front": "catalog_images/richardson-323fpc/cream-navy_front.jpg",
+          "back": "catalog_images/richardson-323fpc/cream-navy_back.jpg",
+          "hexes": [
+            "#d9c9be",
+            "#263040"
+          ]
+        },
+        {
+          "name": "Cream/Red",
+          "hex": "#d8bcaf",
+          "front": "catalog_images/richardson-323fpc/cream-red_front.jpg",
+          "back": "catalog_images/richardson-323fpc/cream-red_back.jpg",
+          "hexes": [
+            "#d9c9be",
+            "#b7182e"
+          ]
+        },
+        {
+          "name": "Navy",
+          "hex": "#232a3a",
+          "front": "catalog_images/richardson-323fpc/navy_front.jpg",
+          "back": "catalog_images/richardson-323fpc/navy_back.jpg"
+        }
+      ],
+      "hatTags": [
+        "structured",
+        "5-panel",
+        "snapback",
+        "cotton-twill"
+      ]
     }
   ]
 }

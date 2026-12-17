@@ -1012,7 +1012,7 @@
   </div>
   <div class="toprow">
     <div class="brand-header">
-      <img id="headerLogo" alt="Ink Pusher Print Co." />
+      <img id="headerLogo" alt="Ink Pusher" />
       <h1>Mockup Studio</h1>
     </div>
     <button type="button" class="layout-switch" id="switchToMobileBtn" title="Switch to the simplified mobile layout">
@@ -1315,7 +1315,7 @@
 //     catalogBaseUrl: string,   // base path product photos are resolved against
 //   }
 const DEFAULT_CONFIG = {
-  companyName: "Ink Pusher Print Co.",
+  companyName: "Ink Pusher",
   logoUrl: null,
   colors: { mint: "#8FF0C8", mintDeep: "#5FE0AE" },
   catalogUrl: "https://raw.githubusercontent.com/Ink-Pusher/Mockup-Creator/main/catalog.json",
@@ -1327,7 +1327,9 @@ CONFIG.colors = Object.assign({}, DEFAULT_CONFIG.colors, (window.MOCKUP_STUDIO_C
 // default-branded UI on a customer's page.
 document.documentElement.style.setProperty("--mint", CONFIG.colors.mint);
 document.documentElement.style.setProperty("--mint-deep", CONFIG.colors.mintDeep);
-document.title = `${CONFIG.companyName} \u2014 Mockup Studio`;
+// Only when the studio is its own page: on inkpusher.com the Squarespace page already has its SEO title, and
+// replacing it would show Google a different title from the one set for the page.
+if (!document.querySelector('[id^="ip-"]')) document.title = `${CONFIG.companyName} \u2014 Mockup Studio`;
 
 const CATALOG_URL = CONFIG.catalogUrl;
 const CATALOG_BASE_URL = CONFIG.catalogBaseUrl;
@@ -5463,15 +5465,16 @@ function roundRect(ctx, x, y, w, h, r){
 }
 
 function drawLogoFallbackText(octx, cx, topY, scale){
-  const name = CONFIG.companyName || "Ink Pusher Print Co.";
+  const name = CONFIG.companyName || "Ink Pusher";
   const parts = name.split(" ");
   // If the name has a natural split point (e.g. "Ink Pusher Print Co."),
   // draw it as a bold line + a smaller subtitle line, matching the two-tier
   // look of the original logo. Otherwise just draw the whole name once --
   // simpler and never garbles a name that doesn't fit that pattern.
   const mid = Math.ceil(parts.length / 2);
-  const line1 = parts.length > 1 ? parts.slice(0, mid).join(" ") : name;
-  const line2 = parts.length > 1 ? parts.slice(mid).join(" ") : "";
+  // two-word names ("Ink Pusher") stay on one line
+  const line1 = parts.length > 2 ? parts.slice(0, mid).join(" ") : name;
+  const line2 = parts.length > 2 ? parts.slice(mid).join(" ") : "";
   octx.fillStyle="#0d0d0d";
   octx.font=`900 ${20*scale}px -apple-system,Arial,sans-serif`;
   octx.textAlign="center";

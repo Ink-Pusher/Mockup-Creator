@@ -552,10 +552,32 @@ async function loadAndRender(){
   }
 }
 
+// The Squarespace page is one template for every product, so its own title says nothing about the shirt on
+// screen. Name the product in the tab title, the description and the share preview once it loads.
+function setPageMeta(p, content){
+  if (!p) return;
+  const name = String(p.name || "").trim();
+  const style = [p.brand, p.style].filter(Boolean).join(" ").trim();   // "Bella/Canvas 3010": what people search for
+  document.title = `Custom ${style ? style + " " : ""}${name} | Ink Pusher`;
+  const first = String((content && content.description) || "").replace(/\s+/g, " ").trim();
+  let desc = first ? first.split(/(?<=[.!?])\s/)[0] : "";
+  desc = (desc ? desc + " " : "") + `Get the ${style ? style + " " : ""}${name} screen printed or embroidered with your logo by Ink Pusher.`;
+  if (desc.length > 158) desc = desc.slice(0, 155).replace(/\s+\S*$/, "") + "...";
+  const set = (sel, attr, key, val) => {
+    let m = document.head.querySelector(sel);
+    if (!m) { m = document.createElement("meta"); m.setAttribute(attr, key); document.head.appendChild(m); }
+    m.setAttribute("content", val);
+  };
+  set('meta[name="description"]', "name", "description", desc);
+  set('meta[property="og:title"]', "property", "og:title", document.title);
+  set('meta[property="og:description"]', "property", "og:description", desc);
+}
+
 function renderPage(){
   const root = document.getElementById("pageContent");
   const p = currentProduct;
   const content = currentContent;
+  setPageMeta(p, content);
 
   root.innerHTML = `
     <div class="pd-backrow">

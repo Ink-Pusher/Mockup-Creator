@@ -69999,6 +69999,76 @@
           "back": "catalog_images/as-colour-4001g/white_back.jpg"
         }
       ]
+    },
+    {
+      "id": "as-colour-4006",
+      "name": "Women's Martina Tee",
+      "brand": "As Colour",
+      "style": "4006",
+      "kind": "tee",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1d1d1d",
+          "front": "catalog_images/as-colour-4006/black_front.jpg",
+          "back": "catalog_images/as-colour-4006/black_back.jpg"
+        },
+        {
+          "name": "Butter",
+          "hex": "#ece5cb",
+          "front": "catalog_images/as-colour-4006/butter_front.jpg",
+          "back": "catalog_images/as-colour-4006/butter_back.jpg"
+        },
+        {
+          "name": "Hazy Pink",
+          "hex": "#b58a7d",
+          "front": "catalog_images/as-colour-4006/hazy-pink_front.jpg",
+          "back": "catalog_images/as-colour-4006/hazy-pink_back.jpg"
+        },
+        {
+          "name": "Ink Blue",
+          "hex": "#26252c",
+          "front": "catalog_images/as-colour-4006/ink-blue_front.jpg",
+          "back": "catalog_images/as-colour-4006/ink-blue_back.jpg"
+        },
+        {
+          "name": "Orchid",
+          "hex": "#e1d7dc",
+          "front": "catalog_images/as-colour-4006/orchid_front.jpg",
+          "back": "catalog_images/as-colour-4006/orchid_back.jpg"
+        },
+        {
+          "name": "Powder",
+          "hex": "#b5b9c4",
+          "front": "catalog_images/as-colour-4006/powder_front.jpg",
+          "back": "catalog_images/as-colour-4006/powder_back.jpg"
+        },
+        {
+          "name": "Shadow",
+          "hex": "#868783",
+          "front": "catalog_images/as-colour-4006/shadow_front.jpg",
+          "back": "catalog_images/as-colour-4006/shadow_back.jpg"
+        },
+        {
+          "name": "Storm",
+          "hex": "#b6b6b2",
+          "front": "catalog_images/as-colour-4006/storm_front.jpg",
+          "back": "catalog_images/as-colour-4006/storm_back.jpg"
+        },
+        {
+          "name": "White",
+          "hex": "#f1f1f3",
+          "front": "catalog_images/as-colour-4006/white_front.jpg",
+          "back": "catalog_images/as-colour-4006/white_back.jpg"
+        }
+      ],
+      "models": [
+        {
+          "front": "catalog_images/as-colour-4006/model_front.jpg",
+          "back": "catalog_images/as-colour-4006/model_back.jpg"
+        }
+      ]
     }
   ]
 }

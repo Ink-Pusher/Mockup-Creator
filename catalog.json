@@ -69971,6 +69971,34 @@
         "snapback",
         "wool"
       ]
+    },
+    {
+      "id": "as-colour-4001g",
+      "name": "Women's Maple Organic Tee",
+      "brand": "As Colour",
+      "style": "4001G",
+      "kind": "tee",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#212121",
+          "front": "catalog_images/as-colour-4001g/black_front.jpg",
+          "back": "catalog_images/as-colour-4001g/black_back.jpg"
+        },
+        {
+          "name": "Natural",
+          "hex": "#f7f4ef",
+          "front": "catalog_images/as-colour-4001g/natural_front.jpg",
+          "back": "catalog_images/as-colour-4001g/natural_back.jpg"
+        },
+        {
+          "name": "White",
+          "hex": "#f1f1f3",
+          "front": "catalog_images/as-colour-4001g/white_front.jpg",
+          "back": "catalog_images/as-colour-4001g/white_back.jpg"
+        }
+      ]
     }
   ]
 }

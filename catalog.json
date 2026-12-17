@@ -888,7 +888,7 @@
           "front": "catalog_images/independent-trading-co-ind4000/grey-heather-black_front.jpg",
           "back": "catalog_images/independent-trading-co-ind4000/grey-heather-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -1311,7 +1311,7 @@
           "front": "catalog_images/richardson-168/heather-grey-black_front.jpg",
           "back": "catalog_images/richardson-168/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -1351,7 +1351,7 @@
           "front": "catalog_images/richardson-168/red-black_front.jpg",
           "back": "catalog_images/richardson-168/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -1361,7 +1361,7 @@
           "front": "catalog_images/richardson-168/royal-black_front.jpg",
           "back": "catalog_images/richardson-168/royal-black_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#232223"
           ]
         }
@@ -1436,7 +1436,7 @@
           "back": "catalog_images/richardson-112/white-red-cmb_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -1446,7 +1446,7 @@
           "back": "catalog_images/richardson-112/white-royal-cmb_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -1521,7 +1521,7 @@
           "hexes": [
             "#232223",
             "#ededef",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         },
         {
@@ -1532,7 +1532,7 @@
           "hexes": [
             "#232223",
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -1700,7 +1700,7 @@
           "back": "catalog_images/richardson-112/charcoal-red_back.jpg",
           "hexes": [
             "#4c4a4c",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -1710,7 +1710,7 @@
           "back": "catalog_images/richardson-112/charcoal-royal_back.jpg",
           "hexes": [
             "#4c4a4c",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -1852,7 +1852,7 @@
           "front": "catalog_images/richardson-112/heather-grey-birch-amber-gold_front.jpg",
           "back": "catalog_images/richardson-112/heather-grey-birch-amber-gold_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#d5c6a7",
             "#997940"
           ]
@@ -1869,7 +1869,7 @@
           "front": "catalog_images/richardson-112/heather-grey-black_front.jpg",
           "back": "catalog_images/richardson-112/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -1885,7 +1885,7 @@
           "front": "catalog_images/richardson-112/heather-grey-charcoal-maroon_front.jpg",
           "back": "catalog_images/richardson-112/heather-grey-charcoal-maroon_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#4c4a4c",
             "#58212f"
           ]
@@ -1896,7 +1896,7 @@
           "front": "catalog_images/richardson-112/heather-grey-dark-green_front.jpg",
           "back": "catalog_images/richardson-112/heather-grey-dark-green_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#253f38"
           ]
         },
@@ -1906,7 +1906,7 @@
           "front": "catalog_images/richardson-112/heather-grey-light-grey_front.jpg",
           "back": "catalog_images/richardson-112/heather-grey-light-grey_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#aca8a6"
           ]
         },
@@ -1916,7 +1916,7 @@
           "front": "catalog_images/richardson-112/heather-grey-navy_front.jpg",
           "back": "catalog_images/richardson-112/heather-grey-navy_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#263040"
           ]
         },
@@ -1926,8 +1926,8 @@
           "front": "catalog_images/richardson-112/heather-grey-royal_front.jpg",
           "back": "catalog_images/richardson-112/heather-grey-royal_back.jpg",
           "hexes": [
-            "#b4b1b3",
-            "#27569a"
+            "#b2b0b3",
+            "#285699"
           ]
         },
         {
@@ -1936,7 +1936,7 @@
           "front": "catalog_images/richardson-112/heather-grey-white_front.jpg",
           "back": "catalog_images/richardson-112/heather-grey-white_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#ededef"
           ]
         },
@@ -2178,7 +2178,7 @@
           "hexes": [
             "#263040",
             "#ededef",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         },
         {
@@ -2189,7 +2189,7 @@
           "hexes": [
             "#263040",
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -2257,7 +2257,7 @@
           "front": "catalog_images/richardson-112/red-black_front.jpg",
           "back": "catalog_images/richardson-112/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -2267,7 +2267,7 @@
           "front": "catalog_images/richardson-112/red-white_front.jpg",
           "back": "catalog_images/richardson-112/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -2277,7 +2277,7 @@
           "front": "catalog_images/richardson-112/red-white-black_front.jpg",
           "back": "catalog_images/richardson-112/red-white-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef",
             "#232223"
           ]
@@ -2288,9 +2288,9 @@
           "front": "catalog_images/richardson-112/red-white-heather-grey_front.jpg",
           "back": "catalog_images/richardson-112/red-white-heather-grey_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         },
         {
@@ -2299,7 +2299,7 @@
           "front": "catalog_images/richardson-112/red-white-navy_front.jpg",
           "back": "catalog_images/richardson-112/red-white-navy_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef",
             "#263040"
           ]
@@ -2316,7 +2316,7 @@
           "front": "catalog_images/richardson-112/royal-black_front.jpg",
           "back": "catalog_images/richardson-112/royal-black_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#232223"
           ]
         },
@@ -2326,7 +2326,7 @@
           "front": "catalog_images/richardson-112/royal-white_front.jpg",
           "back": "catalog_images/richardson-112/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         },
@@ -2336,9 +2336,9 @@
           "front": "catalog_images/richardson-112/royal-white-heather-grey_front.jpg",
           "back": "catalog_images/richardson-112/royal-white-heather-grey_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         },
         {
@@ -2347,9 +2347,9 @@
           "front": "catalog_images/richardson-112/royal-white-red_front.jpg",
           "back": "catalog_images/richardson-112/royal-white-red_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -7247,7 +7247,7 @@
           "back": "catalog_images/q-tees-qtb6000/natural-red_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -7257,7 +7257,7 @@
           "back": "catalog_images/q-tees-qtb6000/natural-royal_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -7914,7 +7914,7 @@
           "front": "catalog_images/yupoong-6606/heather-grey-black_front.jpg",
           "back": "catalog_images/yupoong-6606/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -7924,7 +7924,7 @@
           "front": "catalog_images/yupoong-6606/heather-grey-white_front.jpg",
           "back": "catalog_images/yupoong-6606/heather-grey-white_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#ededef"
           ]
         },
@@ -8160,7 +8160,7 @@
           "front": "catalog_images/yupoong-6606/red-black_front.jpg",
           "back": "catalog_images/yupoong-6606/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -8170,7 +8170,7 @@
           "front": "catalog_images/yupoong-6606/red-white_front.jpg",
           "back": "catalog_images/yupoong-6606/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -8180,7 +8180,7 @@
           "front": "catalog_images/yupoong-6606/royal-white_front.jpg",
           "back": "catalog_images/yupoong-6606/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         },
@@ -8490,7 +8490,7 @@
           "front": "catalog_images/yupoong-6006/red-black_front.jpg",
           "back": "catalog_images/yupoong-6006/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -8500,9 +8500,9 @@
           "front": "catalog_images/yupoong-6006/red-white-red_front.jpg",
           "back": "catalog_images/yupoong-6006/red-white-red_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -8511,7 +8511,7 @@
           "front": "catalog_images/yupoong-6006/royal-white_front.jpg",
           "back": "catalog_images/yupoong-6006/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         },
@@ -8521,9 +8521,9 @@
           "front": "catalog_images/yupoong-6006/royal-white-royal_front.jpg",
           "back": "catalog_images/yupoong-6006/royal-white-royal_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -8635,7 +8635,7 @@
           "front": "catalog_images/richardson-112fp/heather-grey-black_front.jpg",
           "back": "catalog_images/richardson-112fp/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -10089,7 +10089,7 @@
           "back": "catalog_images/richardson-256/navy-red_back.jpg",
           "hexes": [
             "#263040",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -10114,7 +10114,7 @@
           "front": "catalog_images/richardson-256/red-white_front.jpg",
           "back": "catalog_images/richardson-256/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -11519,7 +11519,7 @@
           "front": "catalog_images/bella-canvas-3480/dark-grey-black_front.jpg",
           "back": "catalog_images/bella-canvas-3480/dark-grey-black_back.jpg",
           "hexes": [
-            "#3b393e",
+            "#3c3a3e",
             "#232223"
           ]
         },
@@ -17511,7 +17511,7 @@
           "front": "catalog_images/tultex-246/heather-grey-black_front.jpg",
           "back": "catalog_images/tultex-246/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -17521,7 +17521,7 @@
           "front": "catalog_images/tultex-246/heather-grey-heather-charcoal_front.jpg",
           "back": "catalog_images/tultex-246/heather-grey-heather-charcoal_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#3e3e42"
           ]
         },
@@ -17531,7 +17531,7 @@
           "front": "catalog_images/tultex-246/heather-grey-navy_front.jpg",
           "back": "catalog_images/tultex-246/heather-grey-navy_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#263040"
           ]
         },
@@ -17561,7 +17561,7 @@
           "front": "catalog_images/tultex-246/red-black_front.jpg",
           "back": "catalog_images/tultex-246/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -17630,7 +17630,7 @@
           "back": "catalog_images/tultex-246/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -17640,7 +17640,7 @@
           "back": "catalog_images/tultex-246/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ],
@@ -17691,7 +17691,7 @@
           "front": "catalog_images/next-level-3604/heather-grey-black_front.jpg",
           "back": "catalog_images/next-level-3604/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -18466,7 +18466,7 @@
           "back": "catalog_images/bella-canvas-1200/white-red_back.png",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -18594,7 +18594,7 @@
           "back": "catalog_images/bella-canvas-3200/black-red_back.jpg",
           "hexes": [
             "#232223",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -18654,7 +18654,7 @@
           "back": "catalog_images/bella-canvas-3200/grey-red-triblend_back.jpg",
           "hexes": [
             "#9b9899",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -18754,7 +18754,7 @@
           "back": "catalog_images/bella-canvas-3200/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -20612,7 +20612,7 @@
           "back": "catalog_images/bella-canvas-1201/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -29383,7 +29383,7 @@
           "front": "catalog_images/sportsman-sp60/red-white-grey-black_front.jpg",
           "back": "catalog_images/sportsman-sp60/red-white-grey-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef",
             "#9b9899"
           ]
@@ -29394,7 +29394,7 @@
           "front": "catalog_images/sportsman-sp60/royal-white-grey_front.jpg",
           "back": "catalog_images/sportsman-sp60/royal-white-grey_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef",
             "#9b9899"
           ]
@@ -29744,7 +29744,7 @@
           "hex": "#43557d",
           "front": "catalog_images/adam-s-ol102/royal-tan_front.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#bfa890"
           ]
         },
@@ -30468,7 +30468,7 @@
           "back": "catalog_images/liberty-bags-7002/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -30478,7 +30478,7 @@
           "back": "catalog_images/liberty-bags-7002/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ]
@@ -30528,7 +30528,7 @@
           "back": "catalog_images/liberty-bags-7006/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ]
@@ -31152,7 +31152,7 @@
           "front": "catalog_images/oad-oad102/natural-red_front.jpg",
           "hexes": [
             "#eae3d5",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -31161,7 +31161,7 @@
           "front": "catalog_images/oad-oad102/natural-royal_front.jpg",
           "hexes": [
             "#eae3d5",
-            "#27569a"
+            "#285699"
           ]
         }
       ]
@@ -31200,7 +31200,7 @@
           "front": "catalog_images/oad-oad103/natural-royal_front.jpg",
           "hexes": [
             "#eae3d5",
-            "#27569a"
+            "#285699"
           ]
         }
       ]
@@ -31230,7 +31230,7 @@
           "back": "catalog_images/oad-oad105/natural-royal_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#27569a"
+            "#285699"
           ]
         }
       ]
@@ -32184,7 +32184,7 @@
           "back": "catalog_images/q-tees-q1100/natural-red_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#b7182e"
+            "#b8182e"
           ]
         }
       ]
@@ -32394,7 +32394,7 @@
           "front": "catalog_images/richardson-110/heather-grey-black_front.jpg",
           "back": "catalog_images/richardson-110/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -32404,7 +32404,7 @@
           "front": "catalog_images/richardson-110/heather-grey-navy_front.jpg",
           "back": "catalog_images/richardson-110/heather-grey-navy_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#263040"
           ]
         },
@@ -32414,7 +32414,7 @@
           "front": "catalog_images/richardson-110/heather-grey-white_front.jpg",
           "back": "catalog_images/richardson-110/heather-grey-white_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#ededef"
           ]
         },
@@ -32460,7 +32460,7 @@
           "front": "catalog_images/richardson-110/royal-white_front.jpg",
           "back": "catalog_images/richardson-110/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         }
@@ -32721,7 +32721,7 @@
           "front": "catalog_images/richardson-172/red-charcoal-black-tri_front.jpg",
           "back": "catalog_images/richardson-172/red-charcoal-black-tri_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#4c4a4c",
             "#3d393a"
           ]
@@ -32732,7 +32732,7 @@
           "front": "catalog_images/richardson-172/royal-charcoal-black-tri_front.jpg",
           "back": "catalog_images/richardson-172/royal-charcoal-black-tri_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#4c4a4c",
             "#3d393a"
           ]
@@ -33125,7 +33125,7 @@
           "front": "catalog_images/richardson-258/dark-grey-white_front.jpg",
           "back": "catalog_images/richardson-258/dark-grey-white_back.jpg",
           "hexes": [
-            "#3b393e",
+            "#3c3a3e",
             "#ededef"
           ]
         },
@@ -33181,7 +33181,7 @@
           "front": "catalog_images/richardson-258/red-white_front.jpg",
           "back": "catalog_images/richardson-258/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -33279,7 +33279,7 @@
           "back": "catalog_images/richardson-134/navy-red-white_back.jpg",
           "hexes": [
             "#263040",
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         }
@@ -33616,7 +33616,7 @@
           "front": "catalog_images/sportsman-sp1450/heather-grey-charcoal-black_front.jpg",
           "back": "catalog_images/sportsman-sp1450/heather-grey-charcoal-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#4c4a4c",
             "#232223"
           ]
@@ -33627,7 +33627,7 @@
           "front": "catalog_images/sportsman-sp1450/heather-grey-charcoal-charcoal_front.jpg",
           "back": "catalog_images/sportsman-sp1450/heather-grey-charcoal-charcoal_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#4c4a4c",
             "#4c4a4c"
           ]
@@ -33638,7 +33638,7 @@
           "front": "catalog_images/sportsman-sp1450/heather-grey-charcoal-forest-green_front.jpg",
           "back": "catalog_images/sportsman-sp1450/heather-grey-charcoal-forest-green_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#4c4a4c",
             "#254334"
           ]
@@ -33649,7 +33649,7 @@
           "front": "catalog_images/sportsman-sp1450/heather-grey-charcoal-navy_front.jpg",
           "back": "catalog_images/sportsman-sp1450/heather-grey-charcoal-navy_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#4c4a4c",
             "#263040"
           ]
@@ -33660,7 +33660,7 @@
           "front": "catalog_images/sportsman-sp1450/heather-grey-charcoal-orange_front.jpg",
           "back": "catalog_images/sportsman-sp1450/heather-grey-charcoal-orange_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#4c4a4c",
             "#ed532b"
           ]
@@ -33671,9 +33671,9 @@
           "front": "catalog_images/sportsman-sp1450/heather-grey-charcoal-red_front.jpg",
           "back": "catalog_images/sportsman-sp1450/heather-grey-charcoal-red_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#4c4a4c",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -33682,9 +33682,9 @@
           "front": "catalog_images/sportsman-sp1450/heather-grey-charcoal-royal_front.jpg",
           "back": "catalog_images/sportsman-sp1450/heather-grey-charcoal-royal_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#4c4a4c",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -33735,7 +33735,7 @@
           "back": "catalog_images/sportsman-sp03/black-dark-grey_back.jpg",
           "hexes": [
             "#232223",
-            "#3b393e"
+            "#3c3a3e"
           ]
         },
         {
@@ -33755,7 +33755,7 @@
           "back": "catalog_images/sportsman-sp03/navy-dark-grey_back.jpg",
           "hexes": [
             "#263040",
-            "#3b393e"
+            "#3c3a3e"
           ]
         },
         {
@@ -33770,7 +33770,7 @@
           "front": "catalog_images/sportsman-sp03/red-maroon_front.jpg",
           "back": "catalog_images/sportsman-sp03/red-maroon_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#58212f"
           ]
         },
@@ -33780,7 +33780,7 @@
           "front": "catalog_images/sportsman-sp03/royal-navy_front.jpg",
           "back": "catalog_images/sportsman-sp03/royal-navy_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#263040"
           ]
         }
@@ -33817,7 +33817,7 @@
           "back": "catalog_images/sportsman-sp15/black-red_back.jpg",
           "hexes": [
             "#232223",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -33853,7 +33853,7 @@
           "back": "catalog_images/sportsman-sp15/dark-heather-grey-red_back.jpg",
           "hexes": [
             "#464546",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -33955,7 +33955,7 @@
           "back": "catalog_images/sportsman-sp15/navy-red_back.jpg",
           "hexes": [
             "#263040",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -33988,7 +33988,7 @@
           "front": "catalog_images/sportsman-sp15/red-black_front.jpg",
           "back": "catalog_images/sportsman-sp15/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -33998,7 +33998,7 @@
           "front": "catalog_images/sportsman-sp15/red-gold_front.jpg",
           "back": "catalog_images/sportsman-sp15/red-gold_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#f9a21c"
           ]
         },
@@ -34014,7 +34014,7 @@
           "front": "catalog_images/sportsman-sp15/royal-light-heather-grey_front.jpg",
           "back": "catalog_images/sportsman-sp15/royal-light-heather-grey_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#aeafb3"
           ]
         },
@@ -34024,8 +34024,8 @@
           "front": "catalog_images/sportsman-sp15/royal-red_front.jpg",
           "back": "catalog_images/sportsman-sp15/royal-red_back.jpg",
           "hexes": [
-            "#27569a",
-            "#b7182e"
+            "#285699",
+            "#b8182e"
           ]
         }
       ]
@@ -34241,7 +34241,7 @@
           "front": "catalog_images/valucap-ah80/red-white_front.jpg",
           "back": "catalog_images/valucap-ah80/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         }
@@ -34352,7 +34352,7 @@
           "back": "catalog_images/valucap-s102/black-red_back.jpg",
           "hexes": [
             "#232223",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -34442,7 +34442,7 @@
           "back": "catalog_images/valucap-s102/charcoal-royal_back.jpg",
           "hexes": [
             "#4c4a4c",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -34529,7 +34529,7 @@
           "front": "catalog_images/valucap-s102/red-white_front.jpg",
           "back": "catalog_images/valucap-s102/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -34545,7 +34545,7 @@
           "front": "catalog_images/valucap-s102/royal-white_front.jpg",
           "back": "catalog_images/valucap-s102/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         },
@@ -34556,8 +34556,8 @@
           "back": "catalog_images/valucap-s102/white-royal-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a",
-            "#b7182e"
+            "#285699",
+            "#b8182e"
           ]
         },
         {
@@ -34904,7 +34904,7 @@
           "hexes": [
             "#263040",
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -34925,7 +34925,7 @@
           "front": "catalog_images/valucap-vc400/red-black_front.jpg",
           "back": "catalog_images/valucap-vc400/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -34935,7 +34935,7 @@
           "front": "catalog_images/valucap-vc400/red-white_front.jpg",
           "back": "catalog_images/valucap-vc400/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -34945,7 +34945,7 @@
           "front": "catalog_images/valucap-vc400/royal-white_front.jpg",
           "back": "catalog_images/valucap-vc400/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         },
@@ -34955,9 +34955,9 @@
           "front": "catalog_images/valucap-vc400/royal-white-red_front.jpg",
           "back": "catalog_images/valucap-vc400/royal-white-red_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -35016,8 +35016,8 @@
           "front": "catalog_images/valucap-vc700/red-red_front.jpg",
           "back": "catalog_images/valucap-vc700/red-red_back.jpg",
           "hexes": [
-            "#b7182e",
-            "#b7182e"
+            "#b8182e",
+            "#b8182e"
           ]
         },
         {
@@ -35026,8 +35026,8 @@
           "front": "catalog_images/valucap-vc700/royal-royal_front.jpg",
           "back": "catalog_images/valucap-vc700/royal-royal_back.jpg",
           "hexes": [
-            "#27569a",
-            "#27569a"
+            "#285699",
+            "#285699"
           ]
         },
         {
@@ -35087,7 +35087,7 @@
           "back": "catalog_images/valucap-vc700/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -35097,7 +35097,7 @@
           "back": "catalog_images/valucap-vc700/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -35107,8 +35107,8 @@
           "back": "catalog_images/valucap-vc700/white-royal-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a",
-            "#b7182e"
+            "#285699",
+            "#b8182e"
           ]
         },
         {
@@ -35270,7 +35270,7 @@
           "back": "catalog_images/yupoong-110f/black-red_back.jpg",
           "hexes": [
             "#232223",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -35468,7 +35468,7 @@
           "front": "catalog_images/yupoong-110m/heather-grey-black_front.jpg",
           "back": "catalog_images/yupoong-110m/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -35478,7 +35478,7 @@
           "front": "catalog_images/yupoong-110m/heather-grey-white_front.jpg",
           "back": "catalog_images/yupoong-110m/heather-grey-white_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#ededef"
           ]
         },
@@ -35578,7 +35578,7 @@
           "front": "catalog_images/yupoong-110m/red-white_front.jpg",
           "back": "catalog_images/yupoong-110m/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -35588,7 +35588,7 @@
           "front": "catalog_images/yupoong-110m/royal-white_front.jpg",
           "back": "catalog_images/yupoong-110m/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         },
@@ -36289,7 +36289,7 @@
           "front": "catalog_images/yupoong-6311/heather-grey-navy_front.jpg",
           "back": "catalog_images/yupoong-6311/heather-grey-navy_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#263040"
           ]
         }
@@ -45994,7 +45994,7 @@
           "back": "catalog_images/next-level-3633/black-heather-grey_back.jpg",
           "hexes": [
             "#232223",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         },
         {
@@ -46009,7 +46009,7 @@
           "front": "catalog_images/next-level-3633/heather-grey-cancun_front.jpg",
           "back": "catalog_images/next-level-3633/heather-grey-cancun_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#8bcad4"
           ]
         },
@@ -46280,7 +46280,7 @@
           "back": "catalog_images/next-level-9301/black-heather-grey_back.jpg",
           "hexes": [
             "#232223",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         },
         {
@@ -46290,7 +46290,7 @@
           "back": "catalog_images/next-level-9301/black-red_back.jpg",
           "hexes": [
             "#232223",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -46330,7 +46330,7 @@
           "back": "catalog_images/next-level-9301/midnight-navy-heather-grey_back.jpg",
           "hexes": [
             "#262d40",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         },
         {
@@ -46349,7 +46349,7 @@
           "front": "catalog_images/next-level-9301/red-black_front.jpg",
           "back": "catalog_images/next-level-9301/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -46360,7 +46360,7 @@
           "back": "catalog_images/next-level-9301/white-heather-grey_back.jpg",
           "hexes": [
             "#ededef",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         }
       ],
@@ -49077,7 +49077,7 @@
           "front": "catalog_images/port-co-pc54r/red-jet-black_front.jpg",
           "back": "catalog_images/port-co-pc54r/red-jet-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#1d1e1d"
           ]
         },
@@ -49128,7 +49128,7 @@
           "back": "catalog_images/port-co-pc54r/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         }
       ],
@@ -50500,7 +50500,7 @@
           "back": "catalog_images/port-co-pc145/black-red_back.jpg",
           "hexes": [
             "#232223",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -54214,7 +54214,7 @@
           "back": "catalog_images/port-co-pc144/black-red_back.jpg",
           "hexes": [
             "#232223",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -58945,7 +58945,7 @@
           "back": "catalog_images/richardson-356/cream-red_back.jpg",
           "hexes": [
             "#d9c9be",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -59055,7 +59055,7 @@
           "front": "catalog_images/richardson-511/heather-grey-black_front.jpg",
           "back": "catalog_images/richardson-511/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -59105,7 +59105,7 @@
           "front": "catalog_images/richardson-511/red-black_front.jpg",
           "back": "catalog_images/richardson-511/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         }
@@ -60559,7 +60559,7 @@
           "hexes": [
             "#ededef",
             "#263040",
-            "#b7182e"
+            "#b8182e"
           ]
         }
       ],
@@ -60620,7 +60620,7 @@
           "front": "catalog_images/lat-3832/red-white_front.jpg",
           "back": "catalog_images/lat-3832/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -60787,7 +60787,7 @@
           "back": "catalog_images/augusta-sportswear-710/athletic-heather-red_back.jpg",
           "hexes": [
             "#a5a7ad",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -60797,7 +60797,7 @@
           "back": "catalog_images/augusta-sportswear-710/athletic-heather-royal_back.jpg",
           "hexes": [
             "#a5a7ad",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -60867,7 +60867,7 @@
           "back": "catalog_images/augusta-sportswear-710/navy-red_back.jpg",
           "hexes": [
             "#263040",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -60886,7 +60886,7 @@
           "front": "catalog_images/augusta-sportswear-710/red-black_front.jpg",
           "back": "catalog_images/augusta-sportswear-710/red-black_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#232223"
           ]
         },
@@ -60967,7 +60967,7 @@
           "back": "catalog_images/augusta-sportswear-710/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -60977,7 +60977,7 @@
           "back": "catalog_images/augusta-sportswear-710/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ],
@@ -61039,7 +61039,7 @@
           "back": "catalog_images/tultex-245/black-red_back.jpg",
           "hexes": [
             "#232223",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -61078,7 +61078,7 @@
           "front": "catalog_images/tultex-245/heather-grey-black_front.jpg",
           "back": "catalog_images/tultex-245/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -61088,7 +61088,7 @@
           "front": "catalog_images/tultex-245/heather-grey-heather-charcoal_front.jpg",
           "back": "catalog_images/tultex-245/heather-grey-heather-charcoal_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#3e3e42"
           ]
         },
@@ -61098,7 +61098,7 @@
           "front": "catalog_images/tultex-245/heather-grey-heather-maroon_front.jpg",
           "back": "catalog_images/tultex-245/heather-grey-heather-maroon_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#6b4453"
           ]
         },
@@ -61108,7 +61108,7 @@
           "front": "catalog_images/tultex-245/heather-grey-heather-red_front.jpg",
           "back": "catalog_images/tultex-245/heather-grey-heather-red_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#d2424d"
           ]
         },
@@ -61118,7 +61118,7 @@
           "front": "catalog_images/tultex-245/heather-grey-navy_front.jpg",
           "back": "catalog_images/tultex-245/heather-grey-navy_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#263040"
           ]
         },
@@ -61237,7 +61237,7 @@
           "back": "catalog_images/tultex-245/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -61247,7 +61247,7 @@
           "back": "catalog_images/tultex-245/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ],
@@ -61498,7 +61498,7 @@
           "back": "catalog_images/augusta-sportswear-711/athletic-heather-royal_back.jpg",
           "hexes": [
             "#a5a7ad",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -61568,7 +61568,7 @@
           "back": "catalog_images/augusta-sportswear-711/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -61578,7 +61578,7 @@
           "back": "catalog_images/augusta-sportswear-711/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ]
@@ -62942,7 +62942,7 @@
           "front": "catalog_images/richardson-112fpc/heather-grey-black_front.jpg",
           "back": "catalog_images/richardson-112fpc/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -62976,7 +62976,7 @@
           "hexes": [
             "#263040",
             "#d5c6a7",
-            "#b7182e"
+            "#b8182e"
           ]
         }
       ],
@@ -63133,7 +63133,7 @@
           "front": "catalog_images/richardson-111/red-charcoal_front.jpg",
           "back": "catalog_images/richardson-111/red-charcoal_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#4c4a4c"
           ]
         },
@@ -63143,7 +63143,7 @@
           "front": "catalog_images/richardson-111/red-white_front.jpg",
           "back": "catalog_images/richardson-111/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -63153,7 +63153,7 @@
           "front": "catalog_images/richardson-111/royal-charcoal_front.jpg",
           "back": "catalog_images/richardson-111/royal-charcoal_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#4c4a4c"
           ]
         },
@@ -63163,7 +63163,7 @@
           "front": "catalog_images/richardson-111/royal-white_front.jpg",
           "back": "catalog_images/richardson-111/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         },
@@ -63273,7 +63273,7 @@
           "front": "catalog_images/richardson-112fpr/heather-grey-black_front.jpg",
           "back": "catalog_images/richardson-112fpr/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -63283,7 +63283,7 @@
           "front": "catalog_images/richardson-112fpr/heather-grey-white_front.jpg",
           "back": "catalog_images/richardson-112fpr/heather-grey-white_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#ededef"
           ]
         },
@@ -63397,7 +63397,7 @@
           "hexes": [
             "#ededef",
             "#263040",
-            "#b7182e"
+            "#b8182e"
           ]
         }
       ],
@@ -63505,7 +63505,7 @@
           "back": "catalog_images/richardson-115/charcoal-red_back.jpg",
           "hexes": [
             "#4c4a4c",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -63566,7 +63566,7 @@
           "front": "catalog_images/richardson-115/heather-grey-birch-amber-gold_front.jpg",
           "back": "catalog_images/richardson-115/heather-grey-birch-amber-gold_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#d5c6a7",
             "#997940"
           ]
@@ -63577,7 +63577,7 @@
           "front": "catalog_images/richardson-115/heather-grey-birch-army_front.jpg",
           "back": "catalog_images/richardson-115/heather-grey-birch-army_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#d5c6a7",
             "#4f4e39"
           ]
@@ -63588,7 +63588,7 @@
           "front": "catalog_images/richardson-115/heather-grey-birch-cardinal_front.jpg",
           "back": "catalog_images/richardson-115/heather-grey-birch-cardinal_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#d5c6a7",
             "#7e1d31"
           ]
@@ -63703,7 +63703,7 @@
           "front": "catalog_images/richardson-115/red-white_front.jpg",
           "back": "catalog_images/richardson-115/red-white_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#ededef"
           ]
         },
@@ -63713,7 +63713,7 @@
           "front": "catalog_images/richardson-115/royal-white_front.jpg",
           "back": "catalog_images/richardson-115/royal-white_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#ededef"
           ]
         },
@@ -63950,7 +63950,7 @@
           "back": "catalog_images/bella-canvas-3200t/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         }
       ]
@@ -64177,7 +64177,7 @@
           "back": "catalog_images/next-level-3650/black-heather-grey_back.jpg",
           "hexes": [
             "#232223",
-            "#b4b1b3"
+            "#b2b0b3"
           ]
         },
         {
@@ -64237,7 +64237,7 @@
           "back": "catalog_images/next-level-3650/natural-red_back.jpg",
           "hexes": [
             "#eae3d5",
-            "#b7182e"
+            "#b8182e"
           ]
         }
       ]
@@ -64307,7 +64307,7 @@
           "back": "catalog_images/gildan-5700/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -64317,7 +64317,7 @@
           "back": "catalog_images/gildan-5700/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ],
@@ -64873,7 +64873,7 @@
           "back": "catalog_images/augusta-sportswear-4420/athletic-heather-red_back.jpg",
           "hexes": [
             "#a5a7ad",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -64883,7 +64883,7 @@
           "back": "catalog_images/augusta-sportswear-4420/athletic-heather-royal_back.jpg",
           "hexes": [
             "#a5a7ad",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -64943,7 +64943,7 @@
           "back": "catalog_images/augusta-sportswear-4420/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -64953,7 +64953,7 @@
           "back": "catalog_images/augusta-sportswear-4420/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ]
@@ -65003,7 +65003,7 @@
           "back": "catalog_images/augusta-sportswear-4421/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         }
       ]
@@ -65063,7 +65063,7 @@
           "back": "catalog_images/augusta-sportswear-423/athletic-heather-red_back.jpg",
           "hexes": [
             "#a5a7ad",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -65073,7 +65073,7 @@
           "back": "catalog_images/augusta-sportswear-423/athletic-heather-royal_back.jpg",
           "hexes": [
             "#a5a7ad",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -65163,7 +65163,7 @@
           "back": "catalog_images/augusta-sportswear-423/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -65173,7 +65173,7 @@
           "back": "catalog_images/augusta-sportswear-423/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ]
@@ -65263,7 +65263,7 @@
           "back": "catalog_images/port-co-pc55rs/white-red_back.jpg",
           "hexes": [
             "#ededef",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -65273,7 +65273,7 @@
           "back": "catalog_images/port-co-pc55rs/white-royal_back.jpg",
           "hexes": [
             "#ededef",
-            "#27569a"
+            "#285699"
           ]
         }
       ],
@@ -67281,7 +67281,7 @@
           "front": "catalog_images/dri-duck-5350/red-charcoal_front.jpg",
           "back": "catalog_images/dri-duck-5350/red-charcoal_back.jpg",
           "hexes": [
-            "#b7182e",
+            "#b8182e",
             "#4c4a4c"
           ]
         },
@@ -67542,7 +67542,7 @@
           "back": "catalog_images/independent-trading-co-exp54lwz/classic-navy-royal_back.jpg",
           "hexes": [
             "#2f313e",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -69203,7 +69203,7 @@
           "back": "catalog_images/richardson-323fpc/cream-red_back.jpg",
           "hexes": [
             "#d9c9be",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -69309,7 +69309,7 @@
           "back": "catalog_images/richardson-312/charcoal-red_back.jpg",
           "hexes": [
             "#4c4a4c",
-            "#b7182e"
+            "#b8182e"
           ]
         },
         {
@@ -69319,7 +69319,7 @@
           "back": "catalog_images/richardson-312/charcoal-royal_back.jpg",
           "hexes": [
             "#4c4a4c",
-            "#27569a"
+            "#285699"
           ]
         },
         {
@@ -69355,7 +69355,7 @@
           "front": "catalog_images/richardson-312/heather-grey-birch-amber-gold_front.jpg",
           "back": "catalog_images/richardson-312/heather-grey-birch-amber-gold_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#d5c6a7",
             "#997940"
           ]
@@ -69366,7 +69366,7 @@
           "front": "catalog_images/richardson-312/heather-grey-birch-loden_front.jpg",
           "back": "catalog_images/richardson-312/heather-grey-birch-loden_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#d5c6a7",
             "#6b6c5d"
           ]
@@ -69377,7 +69377,7 @@
           "front": "catalog_images/richardson-312/heather-grey-black_front.jpg",
           "back": "catalog_images/richardson-312/heather-grey-black_back.jpg",
           "hexes": [
-            "#b4b1b3",
+            "#b2b0b3",
             "#232223"
           ]
         },
@@ -69488,7 +69488,7 @@
           "front": "catalog_images/valucap-sp510/royal-stone_front.jpg",
           "back": "catalog_images/valucap-sp510/royal-stone_back.jpg",
           "hexes": [
-            "#27569a",
+            "#285699",
             "#cbc3b5"
           ]
         },
@@ -69509,6 +69509,64 @@
         "unstructured",
         "6-panel",
         "snapback"
+      ]
+    },
+    {
+      "id": "yupoong-5089m",
+      "name": "Premium Five-Panel Snapback Cap",
+      "brand": "Yupoong",
+      "style": "5089M",
+      "kind": "hat",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#efeae9",
+          "front": "catalog_images/yupoong-5089m/white_front.jpg",
+          "back": "catalog_images/yupoong-5089m/white_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#1f1c1b",
+          "front": "catalog_images/yupoong-5089m/black_front.jpg",
+          "back": "catalog_images/yupoong-5089m/black_back.jpg"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "#474747",
+          "front": "catalog_images/yupoong-5089m/dark-grey_front.jpg",
+          "back": "catalog_images/yupoong-5089m/dark-grey_back.jpg"
+        },
+        {
+          "name": "Heather Grey",
+          "hex": "#9e988e",
+          "front": "catalog_images/yupoong-5089m/heather-grey_front.jpg",
+          "back": "catalog_images/yupoong-5089m/heather-grey_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1d1e2e",
+          "front": "catalog_images/yupoong-5089m/navy_front.jpg",
+          "back": "catalog_images/yupoong-5089m/navy_back.jpg"
+        },
+        {
+          "name": "Red",
+          "hex": "#bd0f2d",
+          "front": "catalog_images/yupoong-5089m/red_front.jpg",
+          "back": "catalog_images/yupoong-5089m/red_back.jpg"
+        },
+        {
+          "name": "Royal",
+          "hex": "#2a3b73",
+          "front": "catalog_images/yupoong-5089m/royal_front.jpg",
+          "back": "catalog_images/yupoong-5089m/royal_back.jpg"
+        }
+      ],
+      "hatTags": [
+        "structured",
+        "5-panel",
+        "snapback",
+        "wool"
       ]
     }
   ]

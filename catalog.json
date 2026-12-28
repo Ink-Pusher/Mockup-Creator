@@ -18584,7 +18584,7 @@
           "back": "catalog_images/bella-canvas-3200/black-deep-heather_back.jpg",
           "hexes": [
             "#232223",
-            "#787778"
+            "#7a7778"
           ]
         },
         {
@@ -18613,7 +18613,7 @@
           "front": "catalog_images/bella-canvas-3200/deep-heather-black_front.jpg",
           "back": "catalog_images/bella-canvas-3200/deep-heather-black_back.jpg",
           "hexes": [
-            "#787778",
+            "#7a7778",
             "#232223"
           ]
         },
@@ -18694,7 +18694,7 @@
           "back": "catalog_images/bella-canvas-3200/white-deep-heather_back.jpg",
           "hexes": [
             "#ededef",
-            "#787778"
+            "#7a7778"
           ]
         },
         {
@@ -63974,7 +63974,7 @@
           "front": "catalog_images/bella-canvas-2000/deep-heather-black_front.jpg",
           "back": "catalog_images/bella-canvas-2000/deep-heather-black_back.jpg",
           "hexes": [
-            "#787778",
+            "#7a7778",
             "#232223"
           ]
         },
@@ -64086,7 +64086,7 @@
           "front": "catalog_images/bella-canvas-3000/deep-heather-black_front.jpg",
           "back": "catalog_images/bella-canvas-3000/deep-heather-black_back.jpg",
           "hexes": [
-            "#787778",
+            "#7a7778",
             "#232223"
           ]
         },
@@ -64096,7 +64096,7 @@
           "front": "catalog_images/bella-canvas-3000/deep-heather-cardinal_front.jpg",
           "back": "catalog_images/bella-canvas-3000/deep-heather-cardinal_back.jpg",
           "hexes": [
-            "#787778",
+            "#7a7778",
             "#7e1d31"
           ]
         },
@@ -70432,6 +70432,70 @@
           "hex": "#252838",
           "front": "catalog_images/bella-canvas-1501/solid-navy-blend_front.jpg",
           "back": "catalog_images/bella-canvas-1501/solid-navy-blend_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bella-canvas-6500",
+      "name": "Women's Jersey Long Sleeve Tee",
+      "brand": "Bella/Canvas",
+      "style": "6500",
+      "kind": "tee",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#d7d7d5",
+          "front": "catalog_images/bella-canvas-6500/white_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/white_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#2a2a2c",
+          "front": "catalog_images/bella-canvas-6500/black_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/black_back.jpg"
+        },
+        {
+          "name": "Dark Grey Heather",
+          "hex": "#46454a",
+          "front": "catalog_images/bella-canvas-6500/dark-grey-heather_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/dark-grey-heather_back.jpg"
+        },
+        {
+          "name": "Deep Heather",
+          "hex": "#868588",
+          "front": "catalog_images/bella-canvas-6500/deep-heather_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/deep-heather_back.jpg"
+        },
+        {
+          "name": "Heather Deep Teal",
+          "hex": "#408098",
+          "front": "catalog_images/bella-canvas-6500/heather-deep-teal_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/heather-deep-teal_back.jpg"
+        },
+        {
+          "name": "Heather Dust",
+          "hex": "#ded5cc",
+          "front": "catalog_images/bella-canvas-6500/heather-dust_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/heather-dust_back.jpg"
+        },
+        {
+          "name": "Heather Mauve",
+          "hex": "#d09192",
+          "front": "catalog_images/bella-canvas-6500/heather-mauve_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/heather-mauve_back.jpg"
+        },
+        {
+          "name": "Heather Slate",
+          "hex": "#478094",
+          "front": "catalog_images/bella-canvas-6500/heather-slate_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/heather-slate_back.jpg"
+        },
+        {
+          "name": "Red",
+          "hex": "#ee043c",
+          "front": "catalog_images/bella-canvas-6500/red_front.jpg",
+          "back": "catalog_images/bella-canvas-6500/red_back.jpg"
         }
       ]
     }

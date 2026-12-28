@@ -70584,6 +70584,70 @@
           "back": "catalog_images/bella-canvas-8512/solid-white-triblend_back.jpg"
         }
       ]
+    },
+    {
+      "id": "bella-canvas-3911",
+      "name": "Unisex Sponge Fleece Classic Crewneck Sweatshirt",
+      "brand": "Bella/Canvas",
+      "style": "3911",
+      "kind": "sweatshirt",
+      "popular": false,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#f0eff4",
+          "front": "catalog_images/bella-canvas-3911/white_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/white_back.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#181818",
+          "front": "catalog_images/bella-canvas-3911/black_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/black_back.jpg"
+        },
+        {
+          "name": "Athletic Heather",
+          "hex": "#bcbcbc",
+          "front": "catalog_images/bella-canvas-3911/athletic-heather_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/athletic-heather_back.jpg"
+        },
+        {
+          "name": "Dark Grey Heather",
+          "hex": "#3d3c41",
+          "front": "catalog_images/bella-canvas-3911/dark-grey-heather_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/dark-grey-heather_back.jpg"
+        },
+        {
+          "name": "Dark Lavender",
+          "hex": "#bbabd1",
+          "front": "catalog_images/bella-canvas-3911/dark-lavender_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/dark-lavender_back.jpg"
+        },
+        {
+          "name": "Heather Dust",
+          "hex": "#cfc8bd",
+          "front": "catalog_images/bella-canvas-3911/heather-dust_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/heather-dust_back.jpg"
+        },
+        {
+          "name": "Heather Forest",
+          "hex": "#33433c",
+          "front": "catalog_images/bella-canvas-3911/heather-forest_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/heather-forest_back.jpg"
+        },
+        {
+          "name": "Mauve",
+          "hex": "#c48989",
+          "front": "catalog_images/bella-canvas-3911/mauve_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/mauve_back.jpg"
+        },
+        {
+          "name": "Navy",
+          "hex": "#313247",
+          "front": "catalog_images/bella-canvas-3911/navy_front.jpg",
+          "back": "catalog_images/bella-canvas-3911/navy_back.jpg"
+        }
+      ]
     }
   ]
 }

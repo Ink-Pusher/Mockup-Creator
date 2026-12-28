@@ -70568,6 +70568,22 @@
           "back": "catalog_images/bella-canvas-1012/solid-vintage-navy-blend_back.jpg"
         }
       ]
+    },
+    {
+      "id": "bella-canvas-8512",
+      "name": "Women's Triblend Crop Long Sleeve Hoodie Tee",
+      "brand": "Bella/Canvas",
+      "style": "8512",
+      "kind": "hoodie",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Solid White Triblend",
+          "hex": "#f2f2f6",
+          "front": "catalog_images/bella-canvas-8512/solid-white-triblend_front.jpg",
+          "back": "catalog_images/bella-canvas-8512/solid-white-triblend_back.jpg"
+        }
+      ]
     }
   ]
 }

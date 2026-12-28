@@ -18573,7 +18573,7 @@
           "front": "catalog_images/bella-canvas-3200/black-marble-black_front.jpg",
           "back": "catalog_images/bella-canvas-3200/black-marble-black_back.jpg",
           "hexes": [
-            "#3b3839",
+            "#3d3c3b",
             "#232223"
           ]
         },
@@ -70191,6 +70191,83 @@
           "hex": "#dcdddb",
           "front": "catalog_images/bella-canvas-3415/white-fleck-triblend_front.jpg",
           "back": "catalog_images/bella-canvas-3415/white-fleck-triblend_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bella-canvas-3655",
+      "name": "Unisex Textured Jersey V-Neck Tee",
+      "brand": "Bella/Canvas",
+      "style": "3655",
+      "kind": "tee",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Black Marble",
+          "hex": "#3f403d",
+          "front": "catalog_images/bella-canvas-3655/black-marble_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/black-marble_back.jpg"
+        },
+        {
+          "name": "Black Mineral Wash",
+          "hex": "#2d2c31",
+          "front": "catalog_images/bella-canvas-3655/black-mineral-wash_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/black-mineral-wash_back.jpg",
+          "swatch": "catalog_images/bella-canvas-3655/black-mineral-wash_swatch.jpg"
+        },
+        {
+          "name": "Charcoal Marble",
+          "hex": "#4d4e49",
+          "front": "catalog_images/bella-canvas-3655/charcoal-marble_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/charcoal-marble_back.jpg"
+        },
+        {
+          "name": "Denim Slub",
+          "hex": "#80a3b9",
+          "front": "catalog_images/bella-canvas-3655/denim-slub_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/denim-slub_back.jpg"
+        },
+        {
+          "name": "Maroon Marble",
+          "hex": "#873d50",
+          "front": "catalog_images/bella-canvas-3655/maroon-marble_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/maroon-marble_back.jpg"
+        },
+        {
+          "name": "Navy Marble",
+          "hex": "#2b3245",
+          "front": "catalog_images/bella-canvas-3655/navy-marble_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/navy-marble_back.jpg"
+        },
+        {
+          "name": "Navy Slub",
+          "hex": "#414659",
+          "front": "catalog_images/bella-canvas-3655/navy-slub_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/navy-slub_back.jpg"
+        },
+        {
+          "name": "Olive Slub",
+          "hex": "#6f6d60",
+          "front": "catalog_images/bella-canvas-3655/olive-slub_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/olive-slub_back.jpg"
+        },
+        {
+          "name": "Stone Marble",
+          "hex": "#ccc4b9",
+          "front": "catalog_images/bella-canvas-3655/stone-marble_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/stone-marble_back.jpg"
+        },
+        {
+          "name": "True Royal Marble",
+          "hex": "#33598d",
+          "front": "catalog_images/bella-canvas-3655/true-royal-marble_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/true-royal-marble_back.jpg"
+        },
+        {
+          "name": "White Marble",
+          "hex": "#c7cabf",
+          "front": "catalog_images/bella-canvas-3655/white-marble_front.jpg",
+          "back": "catalog_images/bella-canvas-3655/white-marble_back.jpg"
         }
       ]
     }

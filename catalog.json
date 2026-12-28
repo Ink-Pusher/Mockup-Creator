@@ -3016,7 +3016,7 @@
           "back": "catalog_images/adam-s-lp101/khaki-forest_back.jpg",
           "hexes": [
             "#b7a585",
-            "#233c32"
+            "#223c31"
           ]
         },
         {
@@ -3146,7 +3146,7 @@
           "back": "catalog_images/adam-s-lp101/stone-forest_back.jpg",
           "hexes": [
             "#cbc3b5",
-            "#233c32"
+            "#223c31"
           ]
         },
         {
@@ -7147,7 +7147,7 @@
           "back": "catalog_images/q-tees-qtb6000/natural-forest_back.jpg",
           "hexes": [
             "#ebe3d5",
-            "#233c32"
+            "#223c31"
           ]
         },
         {
@@ -8473,9 +8473,9 @@
           "front": "catalog_images/yupoong-6006/pink-white-pink_front.jpg",
           "back": "catalog_images/yupoong-6006/pink-white-pink_back.jpg",
           "hexes": [
-            "#f2c4c9",
+            "#f2c4ca",
             "#ededef",
-            "#f2c4c9"
+            "#f2c4ca"
           ]
         },
         {
@@ -20572,7 +20572,7 @@
           "back": "catalog_images/bella-canvas-1201/white-baby-blue_back.jpg",
           "hexes": [
             "#ededef",
-            "#bad6e9"
+            "#bad0e3"
           ]
         },
         {
@@ -20602,7 +20602,7 @@
           "back": "catalog_images/bella-canvas-1201/white-pink_back.jpg",
           "hexes": [
             "#ededef",
-            "#f2c4c9"
+            "#f2c4ca"
           ]
         },
         {
@@ -30448,7 +30448,7 @@
           "back": "catalog_images/liberty-bags-7002/white-forest_back.jpg",
           "hexes": [
             "#ededef",
-            "#233c32"
+            "#223c31"
           ]
         },
         {
@@ -33868,7 +33868,7 @@
           "front": "catalog_images/sportsman-sp15/forest-gold_front.jpg",
           "back": "catalog_images/sportsman-sp15/forest-gold_back.jpg",
           "hexes": [
-            "#233c32",
+            "#223c31",
             "#f9a21c"
           ]
         },
@@ -34513,7 +34513,7 @@
           "front": "catalog_images/valucap-s102/pink-white_front.jpg",
           "back": "catalog_images/valucap-s102/pink-white_back.jpg",
           "hexes": [
-            "#f2c4c9",
+            "#f2c4ca",
             "#ededef"
           ]
         },
@@ -35037,7 +35037,7 @@
           "back": "catalog_images/valucap-vc700/white-baby-blue_back.jpg",
           "hexes": [
             "#ededef",
-            "#bad6e9"
+            "#bad0e3"
           ]
         },
         {
@@ -35077,7 +35077,7 @@
           "back": "catalog_images/valucap-vc700/white-pink_back.jpg",
           "hexes": [
             "#ededef",
-            "#f2c4c9"
+            "#f2c4ca"
           ]
         },
         {
@@ -63128,7 +63128,7 @@
           "front": "catalog_images/richardson-111/pink-white_front.jpg",
           "back": "catalog_images/richardson-111/pink-white_back.jpg",
           "hexes": [
-            "#f2c4c9",
+            "#f2c4ca",
             "#ededef"
           ]
         },
@@ -63802,7 +63802,7 @@
           "back": "catalog_images/mv-sport-26425/vintage-white-forest_back.jpg",
           "hexes": [
             "#e8e5e0",
-            "#233c32"
+            "#223c31"
           ]
         },
         {
@@ -69467,7 +69467,7 @@
           "front": "catalog_images/valucap-sp510/forest-stone_front.jpg",
           "back": "catalog_images/valucap-sp510/forest-stone_back.jpg",
           "hexes": [
-            "#233c32",
+            "#223c31",
             "#cbc3b5"
           ]
         },
@@ -70496,6 +70496,76 @@
           "hex": "#ee043c",
           "front": "catalog_images/bella-canvas-6500/red_front.jpg",
           "back": "catalog_images/bella-canvas-6500/red_back.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bella-canvas-1012",
+      "name": "Women's Micro Rib Spaghetti Strap Tank",
+      "brand": "Bella/Canvas",
+      "style": "1012",
+      "kind": "tank",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Solid Black Blend",
+          "hex": "#242529",
+          "front": "catalog_images/bella-canvas-1012/solid-black-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-black-blend_back.jpg"
+        },
+        {
+          "name": "Solid Baby Blue Blend",
+          "hex": "#bacbdd",
+          "front": "catalog_images/bella-canvas-1012/solid-baby-blue-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-baby-blue-blend_back.jpg"
+        },
+        {
+          "name": "Solid Cocoa Blend",
+          "hex": "#725349",
+          "front": "catalog_images/bella-canvas-1012/solid-cocoa-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-cocoa-blend_back.jpg"
+        },
+        {
+          "name": "Solid Forest Blend",
+          "hex": "#1d372c",
+          "front": "catalog_images/bella-canvas-1012/solid-forest-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-forest-blend_back.jpg"
+        },
+        {
+          "name": "Solid Maroon Blend",
+          "hex": "#59202e",
+          "front": "catalog_images/bella-canvas-1012/solid-maroon-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-maroon-blend_back.jpg"
+        },
+        {
+          "name": "Solid Natural Blend",
+          "hex": "#ede8dc",
+          "front": "catalog_images/bella-canvas-1012/solid-natural-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-natural-blend_back.jpg"
+        },
+        {
+          "name": "Solid Navy Blend",
+          "hex": "#171a2b",
+          "front": "catalog_images/bella-canvas-1012/solid-navy-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-navy-blend_back.jpg"
+        },
+        {
+          "name": "Solid Pink Blend",
+          "hex": "#fec9ce",
+          "front": "catalog_images/bella-canvas-1012/solid-pink-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-pink-blend_back.jpg"
+        },
+        {
+          "name": "Solid Red Blend",
+          "hex": "#c60123",
+          "front": "catalog_images/bella-canvas-1012/solid-red-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-red-blend_back.jpg"
+        },
+        {
+          "name": "Solid Vintage Navy Blend",
+          "hex": "#3a4653",
+          "front": "catalog_images/bella-canvas-1012/solid-vintage-navy-blend_front.jpg",
+          "back": "catalog_images/bella-canvas-1012/solid-vintage-navy-blend_back.jpg"
         }
       ]
     }

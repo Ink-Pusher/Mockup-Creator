@@ -1690,13 +1690,33 @@ function loadColorPhoto(product, color, key, src, priority){
   if(!src || color[key]) return Promise.resolve(null);
   const pendKey = "_" + key + "Pending";
   if(color[pendKey]) return color[pendKey];
+  // A failed request used to be final: one network blip or a brief CDN
+  // hiccup left that color's canvas blank until a full page reload
+  // (reported on 3501 Natural, 2026-12-29 -- the image itself was fine).
+  // Now it retries twice with a pause and a cache-busting query so the
+  // retry can't be served the same bad response, and a color picked
+  // again later gets a fresh attempt either way (see renderAll's
+  // missing-photo rescue).
   const pr = new Promise(resolve=>{
-    const im = new Image();
-    im.crossOrigin = "anonymous"; // required to read pixel data (content detection + export)
-    if("fetchPriority" in im) im.fetchPriority = priority || "auto";
-    im.onload = ()=>{ color[key] = im; delete color[pendKey]; resolve(im); };
-    im.onerror = ()=>{ console.error(`[mockup] failed to load ${key==="backImg"?"back":"front"} photo for ${product.name} / ${color.name}`); delete color[pendKey]; resolve(null); };
-    im.src = src;
+    let attempt = 0;
+    const go = ()=>{
+      const im = new Image();
+      im.crossOrigin = "anonymous"; // required to read pixel data (content detection + export)
+      if("fetchPriority" in im) im.fetchPriority = priority || "auto";
+      im.onload = ()=>{ color[key] = im; delete color[pendKey]; resolve(im); };
+      im.onerror = ()=>{
+        attempt += 1;
+        if(attempt <= 2){
+          setTimeout(go, attempt === 1 ? 1500 : 4000);
+        } else {
+          console.error(`[mockup] failed to load ${key==="backImg"?"back":"front"} photo for ${product.name} / ${color.name} after ${attempt} attempts`);
+          delete color[pendKey];
+          resolve(null);
+        }
+      };
+      im.src = attempt === 0 ? src : src + (src.includes("?") ? "&" : "?") + "r=" + attempt + "-" + Date.now();
+    };
+    go();
   });
   color[pendKey] = pr;
   return pr;
@@ -2022,6 +2042,21 @@ function renderGarment(opts={}){
     return { product, pending:true };
   }
   const color = product.colors[state.colorIndex];
+
+  // Missing-photo rescue: if the color on screen has a src but no loaded
+  // image and no request in flight (its earlier attempts failed), ask
+  // again at high priority. Guarded by the per-color pending flags, so
+  // this never duplicates an in-flight request.
+  if(!isExport){
+    if(color.frontSrc && !color.frontImg && !color._frontImgPending){
+      loadColorPhoto(product, color, "frontImg", color.frontSrc, "high")
+        .then(im=>{ if(im && state.productId===product.id) renderAll(); });
+    }
+    if(color.backSrc && !color.backImg && !color._backImgPending){
+      loadColorPhoto(product, color, "backImg", color.backSrc, "high")
+        .then(im=>{ if(im && state.productId===product.id) renderAll(); });
+    }
+  }
 
   let gf, gb, frontBox = null, backBox = null;
   // Custom ("Create Your Own") products start with no garment photos at
@@ -6178,7 +6213,7 @@ initTheme();
    of guessable -- Squarespace caches Code Blocks and browsers cache
    pages, and a stale paste is indistinguishable from a real bug without
    this. */
-const STUDIO_BUILD = "2026-12-02.2";
+const STUDIO_BUILD = "2026-12-29.1";
 document.getElementById("studioBuild").textContent = "Studio build " + STUDIO_BUILD;
 
 /* ---------- init ---------- */

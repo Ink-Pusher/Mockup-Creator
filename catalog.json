@@ -70972,6 +70972,82 @@
         "hook-loop",
         "cotton-twill"
       ]
+    },
+    {
+      "id": "core365-ce002",
+      "name": "Drive Performance Visor",
+      "brand": "CORE365",
+      "style": "CE002",
+      "kind": "hat",
+      "popular": false,
+      "colors": [
+        {
+          "name": "Acid Green/Carbon",
+          "hex": "#90c147",
+          "front": "catalog_images/core365-ce002/acid-green-carbon_front.jpg",
+          "back": "catalog_images/core365-ce002/acid-green-carbon_back.jpg",
+          "hexes": [
+            "#c4e296",
+            "#3b383b"
+          ]
+        },
+        {
+          "name": "Campus Gold/Carbon",
+          "hex": "#fdd161",
+          "front": "catalog_images/core365-ce002/campus-gold-carbon_front.jpg",
+          "back": "catalog_images/core365-ce002/campus-gold-carbon_back.jpg"
+        },
+        {
+          "name": "Campus Purple/Carbon",
+          "hex": "#654f96",
+          "front": "catalog_images/core365-ce002/campus-purple-carbon_front.jpg",
+          "back": "catalog_images/core365-ce002/campus-purple-carbon_back.jpg"
+        },
+        {
+          "name": "Charity Pink/Carbon",
+          "hex": "#fbb1da",
+          "front": "catalog_images/core365-ce002/charity-pink-carbon_front.jpg",
+          "back": "catalog_images/core365-ce002/charity-pink-carbon_back.jpg",
+          "hexes": [
+            "#f7779f",
+            "#3b383b"
+          ]
+        },
+        {
+          "name": "Platinum/Carbon",
+          "hex": "#d2d6d9",
+          "front": "catalog_images/core365-ce002/platinum-carbon_front.jpg",
+          "back": "catalog_images/core365-ce002/platinum-carbon_back.jpg",
+          "hexes": [
+            "#e2e5ef",
+            "#3b383b"
+          ]
+        },
+        {
+          "name": "Safety Yellow/Carbon",
+          "hex": "#d5f44a",
+          "front": "catalog_images/core365-ce002/safety-yellow-carbon_front.jpg",
+          "back": "catalog_images/core365-ce002/safety-yellow-carbon_back.jpg",
+          "hexes": [
+            "#d2f051",
+            "#3b383b"
+          ]
+        },
+        {
+          "name": "True Royal/Carbon",
+          "hex": "#166ad3",
+          "front": "catalog_images/core365-ce002/true-royal-carbon_front.jpg",
+          "back": "catalog_images/core365-ce002/true-royal-carbon_back.jpg",
+          "hexes": [
+            "#1b4999",
+            "#3b383b"
+          ]
+        }
+      ],
+      "hatTags": [
+        "hook-loop",
+        "mesh"
+      ]
     }
   ]
 }

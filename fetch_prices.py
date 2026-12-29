@@ -279,7 +279,14 @@ def lookup(products, quiet=False):
             reasons = []
             for src, fn in (("S&S", (lambda: ss.price(p)) if ss else None), ("SanMar", (lambda: sm.price(p, wanted)) if sm else None)):
                 if not fn: continue
-                pv, pn = fn()
+                # One vendor hiccup (a 404 for a style the vendor dropped, a
+                # timeout) must cost ONE product its price lookup, not crash
+                # a whole --all sweep -- that happened 2026-12-29 when an S&S
+                # styleid lookup 404ed mid-run.
+                try:
+                    pv, pn = fn()
+                except Exception as e:
+                    pv, pn = None, f"{src} lookup failed: {e}"
                 (got if pv else reasons).append((pv, pn) if pv else pn)
             if got:
                 v = max(x[0] for x in got)
